@@ -431,7 +431,7 @@ class DogoblockWebApp extends React.Component {
                 }));
         }
         if (route.name === 'projects' || route.name === 'explore') {
-            this.setState({loading: true});
+            this.setState({loading: true, error: null});
             const loader = this.props.user && route.name === 'projects' ? listProjects : listPublicProjects;
             loader()
                 .then(projects => this.setState({projects, loading: false}))
@@ -1555,7 +1555,7 @@ class DogoblockWebApp extends React.Component {
 
     renderProjects () {
         const publicList = !this.props.user || this.state.route.name === 'explore';
-        const {searchQuery, projects} = this.state;
+        const {error, loading, searchQuery, projects} = this.state;
         
         const filteredProjects = projects.filter(project => {
             if (!searchQuery.trim()) return true;
@@ -1601,10 +1601,11 @@ class DogoblockWebApp extends React.Component {
                         </div>
                     )}
                 </div>
-                {this.state.error ? <div className={styles.error}>{this.state.error}</div> : null}
-                {this.state.loading ? <p>{'Carregando...'}</p> : null}
-                {this.renderProjectCards(filteredProjects, !publicList)}
-                {!this.state.loading && !filteredProjects.length ? (
+                {error ? <div className={styles.error}>{error}</div> : null}
+                {loading ? <p>{'Carregando...'}</p> : null}
+                {!loading && !error && filteredProjects.length > 0 ?
+                    this.renderProjectCards(filteredProjects, !publicList) : null}
+                {!loading && !error && !filteredProjects.length ? (
                     <div className={styles.emptyState}>
                         {publicList ?
                             'Nenhum projeto publico encontrado.' :

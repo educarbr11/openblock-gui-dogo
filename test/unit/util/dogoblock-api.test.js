@@ -1,9 +1,12 @@
 import {
-    getProjectDetails,
     getMyProfile,
+    getProjectDetails,
+    isApiUnavailableError,
     listProjects,
     listPublicProjects,
+    login,
     logout,
+    register,
     setAuthSessionChangeHandler,
     uploadProjectCover
 } from '../../../src/lib/dogoblock-api';
@@ -40,6 +43,38 @@ describe('Dogoblock API authentication', () => {
 
     afterEach(() => {
         delete global.fetch;
+    });
+
+    test('explains a WebKit network failure in projects, login and registration', () => {
+        const credentials = {email: 'test@example.com', password: 'sample-password'};
+        const session = {accessToken: 'access', user: {id: 'user-1'}};
+        writeAuthSession(session);
+        global.fetch.mockImplementation(() => Promise.reject(new TypeError('Load failed')));
+
+        return Promise.all([
+            listPublicProjects(),
+            login(credentials),
+            register({...credentials, name: 'Test', username: 'test'})
+        ].map(request => request.then(() => {
+            throw new Error('Expected the network request to fail');
+        }, error => {
+            expect(error.message).toContain('Confira sua conexão e tente novamente.');
+            expect(isApiUnavailableError(error)).toBe(true);
+        }))).then(() => expect(readAuthSession()).toEqual(session));
+    });
+
+    test('keeps the server validation message and status for a rejected registration', () => {
+        const message = 'E-mail já cadastrado';
+        global.fetch.mockImplementation(() => Promise.resolve(response(409, {message})));
+
+        return register({email: 'test@example.com'}).then(() => {
+            throw new Error('Expected the registration to be rejected');
+        }, error => {
+            expect(error.message).toBe(message);
+            expect(error.status).toBe(409);
+            expect(isApiUnavailableError(error)).toBe(false);
+            expect(readAuthSession()).toBe(null);
+        });
     });
 
     test('renews an expired session and retries the original request', () => {
@@ -92,6 +127,62 @@ describe('Dogoblock API authentication', () => {
 
         return Promise.all([getMyProfile(), listProjects()]).then(() => {
             expect(refreshCalls).toBe(1);
+        });
+    });
+
+    test('keeps the session after a network error renewing it and allows a later retry', () => {
+        const session = {accessToken: 'expired', refreshToken: 'r'.repeat(96), user: {id: 'user-1'}};
+        writeAuthSession(session);
+        const renewed = {...session, accessToken: 'renewed'};
+        const onSessionChange = jest.fn();
+        setAuthSessionChangeHandler(onSessionChange);
+        global.fetch.mockImplementationOnce(() => Promise.resolve(response(401, {message: 'Unauthorized'})))
+            .mockImplementationOnce(() => Promise.reject(new TypeError('Load failed')))
+            .mockImplementationOnce(() => Promise.resolve(response(401, {message: 'Unauthorized'})))
+            .mockImplementationOnce(() => Promise.resolve(response(200, renewed)))
+            .mockImplementationOnce(() => Promise.resolve(response(200, {id: 'profile-1'})));
+
+        return getMyProfile()
+            .then(() => {
+                throw new Error('Expected the refresh to fail');
+            }, error => {
+                expect(error.message).toContain('Confira sua conexão');
+                expect(readAuthSession()).toEqual(session);
+                expect(onSessionChange).not.toHaveBeenCalled();
+                return getMyProfile();
+            })
+            .then(profile => {
+                expect(profile).toEqual({id: 'profile-1'});
+                expect(readAuthSession()).toEqual(renewed);
+            });
+    });
+
+    test('keeps the session after a server error renewing it', () => {
+        const session = {accessToken: 'expired', refreshToken: 'r'.repeat(96), user: {id: 'user-1'}};
+        writeAuthSession(session);
+        global.fetch.mockImplementationOnce(() => Promise.resolve(response(401, {message: 'Unauthorized'})))
+            .mockImplementationOnce(() => Promise.resolve(response(503, {message: 'Service unavailable'})));
+
+        return getMyProfile().then(() => {
+            throw new Error('Expected the refresh to fail');
+        }, error => {
+            expect(error.status).toBe(503);
+            expect(readAuthSession()).toEqual(session);
+        });
+    });
+
+    test('clears the session when the API rejects its refresh token', () => {
+        writeAuthSession({accessToken: 'expired', refreshToken: 'r'.repeat(96), user: {id: 'user-1'}});
+        const onSessionChange = jest.fn();
+        setAuthSessionChangeHandler(onSessionChange);
+        global.fetch.mockImplementation(() => Promise.resolve(response(401, {message: 'Unauthorized'})));
+
+        return getMyProfile().then(() => {
+            throw new Error('Expected the refresh to fail');
+        }, error => {
+            expect(error.status).toBe(401);
+            expect(readAuthSession()).toBe(null);
+            expect(onSessionChange).toHaveBeenCalledWith(null);
         });
     });
 

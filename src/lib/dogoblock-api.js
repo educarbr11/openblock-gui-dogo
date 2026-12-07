@@ -17,6 +17,14 @@ class ApiError extends Error {
     }
 }
 
+/**
+ * Whether the API could not be reached or did not finish processing a request.
+ * @param {Error} error - error rejected by a request in this module.
+ * @returns {boolean} whether the failure is temporary or a local fallback should be tried.
+ */
+const isApiUnavailableError = error => error instanceof TypeError ||
+    (error instanceof ApiError && error.status >= 500);
+
 const parseJson = response => response.text().then(text => {
     if (!text) return null;
     return JSON.parse(text);
@@ -38,7 +46,11 @@ const fetchApi = (path, options = {}) => {
     const fetchOptions = Object.assign({}, options, {headers});
     delete fetchOptions.skipAuth;
     delete fetchOptions.skipRefresh;
-    return fetch(`${getApiHost()}${path}`, fetchOptions);
+    return fetch(`${getApiHost()}${path}`, fetchOptions).catch(error => {
+        if (!(error instanceof TypeError)) throw error;
+        throw new TypeError('Não foi possível acessar o serviço online do DoGoBlock. ' +
+            'Confira sua conexão e tente novamente.');
+    });
 };
 
 const notifyAuthSessionChange = session => {
@@ -103,7 +115,8 @@ const fetchWithSession = (path, options = {}, retried = false) => fetchApi(path,
 
         return refreshAuthSession().then(
             () => fetchWithSession(path, options, true),
-            () => {
+            error => {
+                if (isApiUnavailableError(error)) throw error;
                 expireAuthSession();
                 return response;
             }
@@ -310,15 +323,6 @@ const getMicrobitCompileJob = jobId => request(`/compiler/microbit/jobs/${jobId}
 const downloadMicrobitCompileArtifact = jobId => requestRaw(`/compiler/microbit/jobs/${jobId}/artifact`, {
     skipAuth: true
 }).then(response => response.text());
-
-/**
- * True when a request failed because Dogoblock API could not be reached (offline, DNS, server down),
- * as opposed to the API answering with a validation or compilation error.
- * @param {Error} error - error rejected by a request in this module.
- * @returns {boolean} whether a local fallback should be tried.
- */
-const isApiUnavailableError = error => error instanceof TypeError ||
-    (error instanceof ApiError && error.status >= 500);
 
 // Copies of openblock-api/firmwares/arduino, bundled so realtime mode also works offline.
 const BUNDLED_ARDUINO_REALTIME_FIRMWARES = {
