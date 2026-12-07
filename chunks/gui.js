@@ -1,11 +1,11 @@
 var GUI =
 (window["webpackJsonpGUI"] = window["webpackJsonpGUI"] || []).push([[7],{
 
-/***/ 1029:
+/***/ 1030:
 /***/ (function(module, exports, __webpack_require__) {
 
 
-var content = __webpack_require__(1735);
+var content = __webpack_require__(1736);
 
 if(typeof content === 'string') content = [[module.i, content, '']];
 
@@ -31,7 +31,7 @@ if(false) {}
 /***/ (function(module, exports, __webpack_require__) {
 
 
-var content = __webpack_require__(2142);
+var content = __webpack_require__(2143);
 
 if(typeof content === 'string') content = [[module.i, content, '']];
 
@@ -53,14 +53,14 @@ if(false) {}
 
 /***/ }),
 
-/***/ 1278:
+/***/ 1279:
 /***/ (function(module, exports, __webpack_require__) {
 
 module.exports = __webpack_require__.p + "static/assets/4c6a5e88d07eebfe480ecb247d793925.png";
 
 /***/ }),
 
-/***/ 1319:
+/***/ 1320:
 /***/ (function(module, exports) {
 
 /* (ignored) */
@@ -93,7 +93,7 @@ if(false) {}
 
 /***/ }),
 
-/***/ 1735:
+/***/ 1736:
 /***/ (function(module, exports, __webpack_require__) {
 
 exports = module.exports = __webpack_require__(21)(false);
@@ -110,7 +110,7 @@ exports.locals = {
 
 /***/ }),
 
-/***/ 2142:
+/***/ 2143:
 /***/ (function(module, exports, __webpack_require__) {
 
 exports = module.exports = __webpack_require__(21)(false);
@@ -179,7 +179,7 @@ exports.locals = {
 
 /***/ }),
 
-/***/ 2143:
+/***/ 2144:
 /***/ (function(module, exports, __webpack_require__) {
 
 exports = module.exports = __webpack_require__(21)(false);
@@ -220,7 +220,7 @@ exports.locals = {
 
 /***/ }),
 
-/***/ 2144:
+/***/ 2145:
 /***/ (function(module, exports, __webpack_require__) {
 
 exports = module.exports = __webpack_require__(21)(false);
@@ -250,118 +250,16 @@ exports.locals = {
 
 /***/ }),
 
-/***/ 2145:
-/***/ (function(module, exports, __webpack_require__) {
-
-exports = module.exports = __webpack_require__(21)(false);
-// imports
-
-
-// module
-exports.push([module.i, ".project-page_page_1Wbb7 {\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    color: #182b63;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n}\n\n.project-page_panel_2Q9q6 {\n    width: 100%;\n}\n\n.project-page_header_3kFLm {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1.25rem;\n    margin-bottom: 1rem;\n}\n\n.project-page_thumbnail_2k3iF,\n.project-page_thumbnailPlaceholder_3SgYt {\n    width: 5.25rem;\n    height: 5.25rem;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    overflow: hidden;\n    border: 0.18rem solid #182b63;\n    border-radius: 0.75rem;\n    background: #d8e4ff;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n}\n\n.project-page_thumbnail_2k3iF {\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.project-page_thumbnailWrap_36kdU {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    gap: 0.45rem;\n}\n\n.project-page_coverInput_B94Bd {\n    display: none;\n}\n\n.project-page_coverButton_Fa8rm,\n.project-page_titleEditButton_1fEXY {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 0.3rem;\n    border: 0;\n    border-radius: 0.42rem;\n    padding: 0.45rem 0.65rem;\n    color: #ffffff;\n    background: #243f8f;\n    -webkit-box-shadow: 0 0.18rem 0 #182b63;\n            box-shadow: 0 0.18rem 0 #182b63;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.55rem;\n    line-height: 1;\n    cursor: pointer;\n}\n\n.project-page_coverButton_Fa8rm:disabled {\n    cursor: default;\n    opacity: 0.65;\n}\n\n.project-page_thumbnailPlaceholder_3SgYt {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    color: #d800ff;\n    background:\n        radial-gradient(circle at 82% 12%, #ff8a1d 0 12%, transparent 13%),\n        linear-gradient(135deg, #bcc8dd 0 45%, #7e8da8 46% 100%);\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.6rem;\n    text-shadow: 0.08rem 0.08rem 0 #182b63;\n}\n\n.project-page_meta_2vh4S {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    min-width: 0;\n}\n\n.project-page_title_1ioNB {\n    margin: 0;\n    overflow: hidden;\n    color: #243f8f;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: clamp(1.8rem, 3vw, 3rem);\n    font-weight: 400;\n    letter-spacing: 0;\n    line-height: 1.05;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.project-page_titleRow_lshee {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.7rem;\n    min-width: 0;\n}\n\n.project-page_titleEditButton_1fEXY {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    color: #243f8f;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.18rem 0 #c6d6ff;\n            box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.18rem 0 #c6d6ff;\n}\n\n.project-page_titleEditRow_SzVYH {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.5rem;\n}\n\n.project-page_titleInput_11LDv {\n    min-width: min(26rem, 100%);\n    border: 0.13rem solid #d7e0f5;\n    border-radius: 0.55rem;\n    padding: 0.5rem 0.65rem;\n    color: #243f8f;\n    background: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.25rem;\n    line-height: 1.1;\n    outline: none;\n}\n\n.project-page_titleInput_11LDv:focus {\n    border-color: #7e55d8;\n    -webkit-box-shadow: 0 0 0 0.2rem rgba(126, 85, 216, 0.15);\n            box-shadow: 0 0 0 0.2rem rgba(126, 85, 216, 0.15);\n}\n\n.project-page_authorRow_hCaxE {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n    margin-top: 0.35rem;\n    color: #56648e;\n    font-size: 0.95rem;\n    font-weight: 700;\n}\n\n.project-page_avatar_1IJtx,\n.project-page_commentAvatar_VbgXq {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: hidden;\n    color: #ffffff;\n    background: #7e55d8;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n}\n\n.project-page_avatar_1IJtx {\n    width: 1.85rem;\n    height: 1.85rem;\n    border-radius: 0.5rem;\n    font-size: 0.78rem;\n}\n\n.project-page_authorName_2ztee strong {\n    color: #7e55d8;\n}\n\n.project-page_dateLine_1vSTc {\n    margin-top: 0.35rem;\n    color: #56648e;\n    font-size: 0.82rem;\n    font-weight: 700;\n}\n\n.project-page_visibilityBadge_1tzjs {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    margin-top: 0.7rem;\n    border-radius: 999px;\n    padding: 0.3rem 0.75rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.58rem;\n    font-weight: 400;\n    line-height: 1;\n    text-transform: uppercase;\n}\n\n.project-page_badgeIcon_2mjY2,\n.project-page_buttonIcon_1X05D,\n.project-page_metricIcon_21pgh,\n.project-page_lowerHeaderIcon_nAxp7 {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    stroke-width: 2.5;\n}\n\n.project-page_badgeIcon_2mjY2 {\n    width: 0.78rem;\n    height: 0.78rem;\n}\n\n.project-page_buttonIcon_1X05D {\n    width: 1rem;\n    height: 1rem;\n}\n\n.project-page_metricIcon_21pgh,\n.project-page_lowerHeaderIcon_nAxp7 {\n    width: 1.05rem;\n    height: 1.05rem;\n}\n\n.project-page_badgePublic_3hLam {\n    color: #0d6a2d;\n    background: #dff8e7;\n}\n\n.project-page_badgeUnlisted_1afrX {\n    color: #835600;\n    background: #fff1c6;\n}\n\n.project-page_badgePrivate_3RUiz {\n    color: #8d1111;\n    background: #ffe0e0;\n}\n\n.project-page_actionBar_DZpl2 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.65rem;\n    margin: 1.1rem 0 1.35rem;\n}\n\n.project-page_statBtn_2hEla,\n.project-page_remixBtn_-D20-,\n.project-page_editorLink_11Wot {\n    min-height: 2.15rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 0.35rem;\n    border: 0;\n    border-radius: 0.45rem;\n    padding: 0 0.85rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.62rem;\n    font-weight: 400;\n    letter-spacing: 0;\n    line-height: 1;\n    text-decoration: none;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.project-page_statBtn_2hEla {\n    color: #243f8f;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n            box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n}\n\n.project-page_editorLink_11Wot,\n.project-page_remixBtn_-D20- {\n    color: #ffffff;\n    background: #243f8f;\n    -webkit-box-shadow: 0 0.2rem 0 #182b63;\n            box-shadow: 0 0.2rem 0 #182b63;\n}\n\n.project-page_statBtn_2hEla:hover:not(:disabled),\n.project-page_remixBtn_-D20-:hover:not(:disabled),\n.project-page_editorLink_11Wot:hover {\n    -webkit-transform: translateY(-0.08rem);\n        -ms-transform: translateY(-0.08rem);\n            transform: translateY(-0.08rem);\n}\n\n.project-page_statBtn_2hEla:active:not(:disabled),\n.project-page_remixBtn_-D20-:active:not(:disabled),\n.project-page_editorLink_11Wot:active {\n    -webkit-transform: translateY(0.05rem);\n        -ms-transform: translateY(0.05rem);\n            transform: translateY(0.05rem);\n}\n\n.project-page_statBtn_2hEla:disabled {\n    cursor: default;\n    opacity: 0.55;\n}\n\n.project-page_statBtnLiked_1KFkd {\n    color: #ffffff;\n    background: #ff2b2b;\n    -webkit-box-shadow: 0 0.2rem 0 #b51616;\n            box-shadow: 0 0.2rem 0 #b51616;\n}\n\n.project-page_statBtnFavorited_2nsH0 {\n    color: #182b63;\n    background: #ffd84d;\n    -webkit-box-shadow: 0 0.2rem 0 #d6a900;\n            box-shadow: 0 0.2rem 0 #d6a900;\n}\n\n.project-page_deleteProjectBtn_1_P5H {\n    color: #ffffff;\n    background: #ff2b2b;\n    -webkit-box-shadow: 0 0.2rem 0 #b51616;\n            box-shadow: 0 0.2rem 0 #b51616;\n}\n\n.project-page_viewStat_1nEPM {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.3rem;\n    color: #56648e;\n    font-size: 1rem;\n    font-weight: 800;\n}\n\n.project-page_tabs_hgF9n {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n    margin-bottom: 1rem;\n}\n\n.project-page_tab_1DiCC {\n    min-height: 2.1rem;\n    border: 0;\n    border-radius: 999px;\n    padding: 0 0.95rem;\n    color: #243f8f;\n    background: #e7efff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.62rem;\n    font-weight: 400;\n    cursor: pointer;\n}\n\n.project-page_tabActive_1hzjj {\n    color: #ffffff;\n    background: #ff7a1a;\n}\n\n.project-page_body_C8AKw {\n    display: grid;\n    gap: 1rem;\n}\n\n.project-page_mainGrid_1I9rQ {\n    display: grid;\n    grid-template-columns: minmax(22rem, 32rem) minmax(20rem, 1fr);\n    gap: 1.35rem;\n    -webkit-box-align: start;\n    -webkit-align-items: start;\n        -ms-flex-align: start;\n            align-items: start;\n}\n\n.project-page_playerColumn_iZODB,\n.project-page_infoColumn_t5rZ6 {\n    min-width: 0;\n}\n\n.project-page_playerFrame_2rQly {\n    width: 100%;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    overflow: auto;\n    border-radius: 0.8rem;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n}\n\n.project-page_playerFrame_2rQly > img {\n    width: 100%;\n    display: block;\n}\n\n.project-page_playerFrame_2rQly [class*=\"stage-wrapper_stage-wrapper\"] {\n    margin: 0 auto;\n}\n\n.project-page_playerFallback_10Pka {\n    color: #d800ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 2rem;\n    text-shadow: 0.12rem 0.12rem 0 #182b63;\n}\n\n.project-page_lowerBand_1kVWh {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);\n    gap: 2.5rem;\n    margin: 2rem calc((100vw - min(100vw, 79rem)) / -2) -3rem;\n    padding: 2.2rem max(1rem, calc((100vw - 79rem) / 2)) 3rem;\n    background: #eaf2ff;\n}\n\n.project-page_lowerHeader_2fXDr {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 0.75rem;\n    margin-bottom: 1rem;\n}\n\n.project-page_lowerHeader_2fXDr h2 {\n    margin: 0;\n    color: #243f8f;\n    font-size: 1.18rem;\n    font-weight: 800;\n}\n\n.project-page_lowerHeader_2fXDr span {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    color: #7e55d8;\n    font-weight: 800;\n}\n\n.project-page_remixPlaceholder_bhMmA {\n    height: 9.4rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: hidden;\n    border: 0.18rem solid #c6d6ff;\n    border-radius: 0.65rem;\n    color: #d800ff;\n    background: #d8e4ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    text-shadow: 0.08rem 0.08rem 0 #182b63;\n}\n\n.project-page_remixPlaceholder_bhMmA img {\n    width: 100%;\n    height: 100%;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.project-page_section_2WswC,\n.project-page_commentBubble_1zoUg,\n.project-page_commentInput_3W8bO,\n.project-page_loginPrompt_3uGQJ,\n.project-page_noComments_lfEVZ {\n    border: 0.12rem solid #d7e0f5;\n    border-radius: 0.75rem;\n    background: #eaf2ff;\n}\n\n.project-page_section_2WswC {\n    margin-bottom: 1rem;\n    padding: 1rem;\n}\n\n.project-page_sectionTitle_3FVsa {\n    margin: 0 0 0.65rem;\n    color: #243f8f;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 1.08rem;\n    font-weight: 800;\n}\n\n.project-page_sectionText_rXaIH,\n.project-page_emptyText_2HTQR {\n    margin: 0;\n    color: #344473;\n    font-size: 1rem;\n    font-weight: 600;\n    line-height: 1.5;\n    white-space: pre-wrap;\n    word-break: break-word;\n}\n\n.project-page_emptyText_2HTQR {\n    color: #7280a8;\n}\n\n.project-page_editBar_2hbQJ {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.55rem;\n    margin-bottom: 1rem;\n    color: #56648e;\n    font-weight: 800;\n}\n\n.project-page_visibilitySelect_3a5Bg,\n.project-page_editArea_3SHT2,\n.project-page_commentInputField_2IaoT,\n.project-page_replyInputField_3d7f_ {\n    border: 0.14rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    color: #182b63;\n    background: #ffffff;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-weight: 700;\n    outline: none;\n}\n\n.project-page_visibilitySelect_3a5Bg {\n    min-height: 2.35rem;\n    padding: 0 0.7rem;\n}\n\n.project-page_editArea_3SHT2,\n.project-page_commentInputField_2IaoT,\n.project-page_replyInputField_3d7f_ {\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    padding: 0.75rem;\n    font-size: 0.95rem;\n    line-height: 1.45;\n    resize: vertical;\n}\n\n.project-page_visibilitySelect_3a5Bg:focus,\n.project-page_editArea_3SHT2:focus,\n.project-page_commentInputField_2IaoT:focus,\n.project-page_replyInputField_3d7f_:focus {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 0.16rem rgba(36, 63, 143, 0.12);\n            box-shadow: 0 0 0 0.16rem rgba(36, 63, 143, 0.12);\n}\n\n.project-page_saveRow_1Htd2 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.65rem;\n    margin-top: 0.75rem;\n}\n\n.project-page_editBtn_2P_Oq,\n.project-page_saveBtn_2UXdt,\n.project-page_cancelBtn_16Ezz,\n.project-page_loadMoreBtn_2hGBH,\n.project-page_commentSubmitBtn_34U5K,\n.project-page_commentReplyBtn_1maxA,\n.project-page_replyCancelBtn_3d2ZC,\n.project-page_replySubmitBtn_1k3mB {\n    min-height: 2.15rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 0.35rem;\n    border: 0;\n    border-radius: 0.45rem;\n    padding: 0 0.85rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.62rem;\n    font-weight: 400;\n    line-height: 1;\n    text-transform: uppercase;\n    cursor: pointer;\n}\n\n.project-page_editBtn_2P_Oq,\n.project-page_cancelBtn_16Ezz,\n.project-page_loadMoreBtn_2hGBH,\n.project-page_commentReplyBtn_1maxA,\n.project-page_replyCancelBtn_3d2ZC {\n    color: #243f8f;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n            box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n}\n\n.project-page_saveBtn_2UXdt,\n.project-page_commentSubmitBtn_34U5K,\n.project-page_replySubmitBtn_1k3mB {\n    color: #ffffff;\n    background: #243f8f;\n    -webkit-box-shadow: 0 0.2rem 0 #182b63;\n            box-shadow: 0 0.2rem 0 #182b63;\n}\n\n.project-page_editBtn_2P_Oq {\n    margin-top: 0.75rem;\n}\n\n.project-page_commentInput_3W8bO {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr) auto;\n    gap: 0.65rem;\n    margin-bottom: 1rem;\n    padding: 0.75rem;\n}\n\n.project-page_commentSubmitBtn_34U5K {\n    -webkit-align-self: end;\n        -ms-flex-item-align: end;\n            align-self: end;\n    min-width: 2.65rem;\n    padding: 0 0.7rem;\n}\n\n.project-page_commentList_1RCq7 {\n    display: grid;\n    gap: 0.85rem;\n}\n\n.project-page_comment_1GL26 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.65rem;\n}\n\n.project-page_commentReply_1XENR {\n    margin-top: 0.75rem;\n    gap: 0.5rem;\n}\n\n.project-page_commentReply_1XENR .project-page_commentAvatar_VbgXq {\n    width: 1.8rem;\n    height: 1.8rem;\n    border-radius: 0.5rem;\n    font-size: 0.65rem;\n}\n\n.project-page_commentAvatar_VbgXq {\n    width: 2.35rem;\n    height: 2.35rem;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    border-radius: 0.65rem;\n    font-size: 0.8rem;\n}\n\n.project-page_commentAvatar_VbgXq img {\n    width: 100%;\n    height: 100%;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.project-page_commentBubble_1zoUg {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    padding: 0.8rem;\n}\n\n.project-page_commentHeader_3R5J5 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.5rem;\n    margin-bottom: 0.4rem;\n}\n\n.project-page_commentAuthor_2v59M {\n    color: #243f8f;\n    font-weight: 800;\n}\n\n.project-page_commentDate_24PA1 {\n    color: #56648e;\n    font-size: 0.78rem;\n    font-weight: 700;\n}\n\n.project-page_commentDeleteBtn_3h4Eb {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    margin-left: auto;\n    border: 0;\n    border-radius: 0.35rem;\n    color: #8d1111;\n    background: #ffe0e0;\n    cursor: pointer;\n}\n\n.project-page_commentContent_14yaH {\n    color: #344473;\n    font-size: 0.95rem;\n    font-weight: 600;\n    line-height: 1.45;\n    white-space: pre-wrap;\n    word-break: break-word;\n}\n\n.project-page_commentLink_lzqAC {\n    color: #243f8f;\n    font-weight: 800;\n    text-decoration: underline;\n    text-decoration-thickness: 0.12rem;\n    text-underline-offset: 0.16rem;\n}\n\n.project-page_commentLink_lzqAC:hover,\n.project-page_commentLink_lzqAC:focus {\n    color: #7e55d8;\n}\n\n.project-page_commentActions_3JW2k {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n    margin-top: 0.55rem;\n}\n\n.project-page_commentReplyBtn_1maxA {\n    min-height: 1.75rem;\n    padding: 0 0.6rem;\n    font-size: 0.52rem;\n}\n\n.project-page_replyInput_22svb {\n    margin-top: 0.75rem;\n    border-top: 0.12rem solid #d7e0f5;\n    padding-top: 0.75rem;\n}\n\n.project-page_replyInputField_3d7f_ {\n    min-height: 4.25rem;\n    font-size: 0.9rem;\n}\n\n.project-page_replyActions_q0-4D {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.5rem;\n    margin-top: 0.55rem;\n}\n\n.project-page_replyCancelBtn_3d2ZC,\n.project-page_replySubmitBtn_1k3mB {\n    min-height: 1.9rem;\n    padding: 0 0.7rem;\n    font-size: 0.55rem;\n}\n\n.project-page_replySubmitBtn_1k3mB:disabled {\n    cursor: default;\n    opacity: 0.55;\n}\n\n.project-page_replyList_1KEKp {\n    margin-top: 0.8rem;\n    border-left: 0.18rem solid #c6d6ff;\n    padding-left: 0.75rem;\n}\n\n.project-page_replyList_1KEKp .project-page_commentBubble_1zoUg {\n    padding: 0.65rem;\n    background: #ffffff;\n}\n\n.project-page_loginPrompt_3uGQJ,\n.project-page_noComments_lfEVZ {\n    padding: 1rem;\n    color: #56648e;\n    font-weight: 800;\n    text-align: center;\n}\n\n.project-page_loadMoreBtn_2hGBH {\n    width: 100%;\n    margin-top: 1rem;\n}\n\n.project-page_remixBadge_u69PK {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    color: #7e55d8;\n    font-weight: 800;\n    text-decoration: none;\n}\n\n.project-page_loadingWrap_HicOB {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 1rem;\n    min-height: 16rem;\n    color: #56648e;\n    font-weight: 800;\n}\n\n.project-page_spinner_2e7Qd {\n    width: 2.35rem;\n    height: 2.35rem;\n    border: 0.25rem solid #d8e4ff;\n    border-top-color: #243f8f;\n    border-radius: 999px;\n    -webkit-animation: project-page_spin_2zBiE 0.8s linear infinite;\n            animation: project-page_spin_2zBiE 0.8s linear infinite;\n}\n\n@-webkit-keyframes project-page_spin_2zBiE {\n    to { -webkit-transform: rotate(360deg); transform: rotate(360deg); }\n}\n\n@keyframes project-page_spin_2zBiE {\n    to { -webkit-transform: rotate(360deg); transform: rotate(360deg); }\n}\n\n@media (max-width: 640px) {\n    .project-page_header_3kFLm {\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .project-page_title_1ioNB {\n        white-space: normal;\n    }\n\n    .project-page_commentInput_3W8bO {\n        grid-template-columns: 1fr;\n    }\n}\n\n@media (max-width: 900px) {\n    .project-page_mainGrid_1I9rQ,\n    .project-page_lowerBand_1kVWh {\n        grid-template-columns: 1fr;\n    }\n\n    .project-page_lowerBand_1kVWh {\n        margin-right: -1rem;\n        margin-left: -1rem;\n        padding-right: 1rem;\n        padding-left: 1rem;\n    }\n}\n", ""]);
-
-// exports
-exports.locals = {
-	"page": "project-page_page_1Wbb7",
-	"panel": "project-page_panel_2Q9q6",
-	"header": "project-page_header_3kFLm",
-	"thumbnail": "project-page_thumbnail_2k3iF",
-	"thumbnailPlaceholder": "project-page_thumbnailPlaceholder_3SgYt",
-	"thumbnailWrap": "project-page_thumbnailWrap_36kdU",
-	"coverInput": "project-page_coverInput_B94Bd",
-	"coverButton": "project-page_coverButton_Fa8rm",
-	"titleEditButton": "project-page_titleEditButton_1fEXY",
-	"meta": "project-page_meta_2vh4S",
-	"title": "project-page_title_1ioNB",
-	"titleRow": "project-page_titleRow_lshee",
-	"titleEditRow": "project-page_titleEditRow_SzVYH",
-	"titleInput": "project-page_titleInput_11LDv",
-	"authorRow": "project-page_authorRow_hCaxE",
-	"avatar": "project-page_avatar_1IJtx",
-	"commentAvatar": "project-page_commentAvatar_VbgXq",
-	"authorName": "project-page_authorName_2ztee",
-	"dateLine": "project-page_dateLine_1vSTc",
-	"visibilityBadge": "project-page_visibilityBadge_1tzjs",
-	"badgeIcon": "project-page_badgeIcon_2mjY2",
-	"buttonIcon": "project-page_buttonIcon_1X05D",
-	"metricIcon": "project-page_metricIcon_21pgh",
-	"lowerHeaderIcon": "project-page_lowerHeaderIcon_nAxp7",
-	"badgePublic": "project-page_badgePublic_3hLam",
-	"badgeUnlisted": "project-page_badgeUnlisted_1afrX",
-	"badgePrivate": "project-page_badgePrivate_3RUiz",
-	"actionBar": "project-page_actionBar_DZpl2",
-	"statBtn": "project-page_statBtn_2hEla",
-	"remixBtn": "project-page_remixBtn_-D20-",
-	"editorLink": "project-page_editorLink_11Wot",
-	"statBtnLiked": "project-page_statBtnLiked_1KFkd",
-	"statBtnFavorited": "project-page_statBtnFavorited_2nsH0",
-	"deleteProjectBtn": "project-page_deleteProjectBtn_1_P5H",
-	"viewStat": "project-page_viewStat_1nEPM",
-	"tabs": "project-page_tabs_hgF9n",
-	"tab": "project-page_tab_1DiCC",
-	"tabActive": "project-page_tabActive_1hzjj",
-	"body": "project-page_body_C8AKw",
-	"mainGrid": "project-page_mainGrid_1I9rQ",
-	"playerColumn": "project-page_playerColumn_iZODB",
-	"infoColumn": "project-page_infoColumn_t5rZ6",
-	"playerFrame": "project-page_playerFrame_2rQly",
-	"playerFallback": "project-page_playerFallback_10Pka",
-	"lowerBand": "project-page_lowerBand_1kVWh",
-	"lowerHeader": "project-page_lowerHeader_2fXDr",
-	"remixPlaceholder": "project-page_remixPlaceholder_bhMmA",
-	"section": "project-page_section_2WswC",
-	"commentBubble": "project-page_commentBubble_1zoUg",
-	"commentInput": "project-page_commentInput_3W8bO",
-	"loginPrompt": "project-page_loginPrompt_3uGQJ",
-	"noComments": "project-page_noComments_lfEVZ",
-	"sectionTitle": "project-page_sectionTitle_3FVsa",
-	"sectionText": "project-page_sectionText_rXaIH",
-	"emptyText": "project-page_emptyText_2HTQR",
-	"editBar": "project-page_editBar_2hbQJ",
-	"visibilitySelect": "project-page_visibilitySelect_3a5Bg",
-	"editArea": "project-page_editArea_3SHT2",
-	"commentInputField": "project-page_commentInputField_2IaoT",
-	"replyInputField": "project-page_replyInputField_3d7f_",
-	"saveRow": "project-page_saveRow_1Htd2",
-	"editBtn": "project-page_editBtn_2P_Oq",
-	"saveBtn": "project-page_saveBtn_2UXdt",
-	"cancelBtn": "project-page_cancelBtn_16Ezz",
-	"loadMoreBtn": "project-page_loadMoreBtn_2hGBH",
-	"commentSubmitBtn": "project-page_commentSubmitBtn_34U5K",
-	"commentReplyBtn": "project-page_commentReplyBtn_1maxA",
-	"replyCancelBtn": "project-page_replyCancelBtn_3d2ZC",
-	"replySubmitBtn": "project-page_replySubmitBtn_1k3mB",
-	"commentList": "project-page_commentList_1RCq7",
-	"comment": "project-page_comment_1GL26",
-	"commentReply": "project-page_commentReply_1XENR",
-	"commentHeader": "project-page_commentHeader_3R5J5",
-	"commentAuthor": "project-page_commentAuthor_2v59M",
-	"commentDate": "project-page_commentDate_24PA1",
-	"commentDeleteBtn": "project-page_commentDeleteBtn_3h4Eb",
-	"commentContent": "project-page_commentContent_14yaH",
-	"commentLink": "project-page_commentLink_lzqAC",
-	"commentActions": "project-page_commentActions_3JW2k",
-	"replyInput": "project-page_replyInput_22svb",
-	"replyActions": "project-page_replyActions_q0-4D",
-	"replyList": "project-page_replyList_1KEKp",
-	"remixBadge": "project-page_remixBadge_u69PK",
-	"loadingWrap": "project-page_loadingWrap_HicOB",
-	"spinner": "project-page_spinner_2e7Qd",
-	"spin": "project-page_spin_2zBiE"
-};
-
-/***/ }),
-
 /***/ 2146:
 /***/ (function(module, exports, __webpack_require__) {
 
-var escape = __webpack_require__(503);
+var escape = __webpack_require__(504);
 exports = module.exports = __webpack_require__(21)(false);
 // imports
 exports.push([module.i, "@import url(https://fonts.googleapis.com/css2?family=Bungee&family=Montserrat:wght@400;600;700;800&display=swap);", ""]);
 
 // module
-exports.push([module.i, ".dogoblock-web-app_app-shell_2PA39 {\n    min-height: 100vh;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    background: #ffffff;\n    color: #182b63;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n}\n\n.dogoblock-web-app_topbar_3aLHW {\n    width: 100%;\n    background: #182b63;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 rgba(0, 0, 0, 0.25);\n            box-shadow: 0 0.18rem 0 rgba(0, 0, 0, 0.25);\n    padding: 0.35rem 0;\n}\n\n.dogoblock-web-app_topbar-inner_1PVrq {\n    width: min(100% - 2rem, 80rem);\n    margin: 0 auto;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1.25rem;\n    position: relative;\n}\n\n.dogoblock-web-app_brand_25VAQ {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    min-width: 8.5rem;\n    cursor: pointer;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_logo_2DRMj {\n    display: block;\n    width: 7.75rem;\n    height: auto;\n}\n\n.dogoblock-web-app_nav-center_23sFd {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 1.35rem;\n    position: absolute;\n    left: 50%;\n    -webkit-transform: translateX(-50%);\n        -ms-transform: translateX(-50%);\n            transform: translateX(-50%);\n    font-size: 0.78rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_nav-right_1hx6M {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    gap: 1.35rem;\n    font-size: 0.78rem; \n    font-weight: 700;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_nav-button_1dItK,\n.dogoblock-web-app_inline-button_wEmD4 {\n    border: 0;\n    padding: 0;\n    background: transparent;\n    color: inherit;\n    font: inherit;\n    cursor: pointer;\n}\n\n.dogoblock-web-app_nav-button_1dItK {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.32rem;\n    color: #ffffff;\n    line-height: 1.2;\n}\n\n.dogoblock-web-app_nav-icon_27ZE8 {\n    width: 0.9rem;\n    height: 0.9rem;\n    stroke-width: 2.4;\n}\n\n.dogoblock-web-app_icon-wrap_sITAL,\n.dogoblock-web-app_inline-icon_3pGo_ {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_icon-wrap_sITAL {\n    width: 1rem;\n    height: 1rem;\n    margin-right: 0.35rem;\n}\n\n.dogoblock-web-app_icon-wrap_sITAL svg,\n.dogoblock-web-app_inline-icon_3pGo_ {\n    width: 1rem;\n    height: 1rem;\n    stroke-width: 2.6;\n}\n\n.dogoblock-web-app_inline-icon_3pGo_ {\n    margin-right: 0.32rem;\n    vertical-align: -0.18rem;\n}\n\n.dogoblock-web-app_nav-button_1dItK:hover,\n.dogoblock-web-app_inline-button_wEmD4:hover {\n    text-decoration: underline;\n}\n\n.dogoblock-web-app_user-badge_38q0T {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    color: #ffffff;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_user-badge_38q0T::before {\n    content: \"\";\n    width: 0.75rem;\n    height: 0.75rem;\n    border-radius: 999px;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 -0.22rem 0 #c6d6ff;\n            box-shadow: inset 0 -0.22rem 0 #c6d6ff;\n}\n\n.dogoblock-web-app_page_z_onn {\n    width: min(100% - 2rem, 74rem);\n    margin: 0 auto;\n    padding: 2.3rem 0 3rem;\n}\n\n.dogoblock-web-app_home-page_4fkF1 {\n    padding-top: 3.25rem;\n}\n\n.dogoblock-web-app_hero_1xxqp {\n    min-height: 29rem;\n    display: grid;\n    grid-template-columns: minmax(0, 1.1fr) minmax(16rem, 0.9fr);\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 2.5rem;\n}\n\n.dogoblock-web-app_hero-copy_156mN {\n    max-width: 44rem;\n}\n\n.dogoblock-web-app_kicker_1y7vH {\n    margin: 0 0 0.65rem;\n    color: #ff2b2b;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.9rem;\n}\n\n.dogoblock-web-app_hero_1xxqp h1,\n.dogoblock-web-app_page-header_2q-ME h1,\n.dogoblock-web-app_panel_Q0s02 h1 {\n    margin: 0;\n    color: #243f8f;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-weight: 400;\n    letter-spacing: 0;\n    line-height: 1.05;\n}\n\n.dogoblock-web-app_hero_1xxqp h1 {\n    max-width: 40rem;\n    font-size: clamp(2.2rem, 5vw, 4.8rem);\n}\n\n.dogoblock-web-app_hero-text_2OLVS {\n    max-width: 35rem;\n    margin: 1.2rem 0 0;\n    color: #344473;\n    font-size: 1.05rem;\n    font-weight: 600;\n    line-height: 1.55;\n}\n\n.dogoblock-web-app_hero-actions_2Mbfc,\n.dogoblock-web-app_actions_XinWC {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.65rem;\n}\n\n.dogoblock-web-app_hero-actions_2Mbfc {\n    margin-top: 1.5rem;\n}\n\n.dogoblock-web-app_hero-preview_SVneW {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n}\n\n.dogoblock-web-app_preview-card_vDMIu {\n    width: min(100%, 23rem);\n    padding: 0.75rem;\n    border: 0.42rem solid #182b63;\n    border-radius: 1.25rem;\n    background: #0739a5;\n    color: #ffffff;\n    -webkit-box-shadow: 0.6rem 0.7rem 0 #d8e4ff;\n            box-shadow: 0.6rem 0.7rem 0 #d8e4ff;\n}\n\n.dogoblock-web-app_preview-window_3Grs6 {\n    height: 14rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    margin-bottom: 0.75rem;\n    border-radius: 0.65rem;\n    background:\n        radial-gradient(circle at 76% 18%, #ff8a1d 0 10%, transparent 11%),\n        linear-gradient(135deg, #b4c4df 0 42%, #7f8ea8 43% 100%);\n    overflow: hidden;\n}\n\n.dogoblock-web-app_preview-window_3Grs6 span {\n    color: #d800ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 2.1rem;\n    text-shadow: 0.12rem 0.12rem 0 #182b63;\n}\n\n.dogoblock-web-app_preview-card_vDMIu strong,\n.dogoblock-web-app_preview-card_vDMIu small {\n    display: block;\n    padding: 0 0.2rem;\n}\n\n.dogoblock-web-app_preview-card_vDMIu strong {\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1rem;\n    font-weight: 400;\n}\n\n.dogoblock-web-app_preview-card_vDMIu small {\n    margin-top: 0.15rem;\n    font-size: 0.72rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_narrow-page_186pT {\n    width: min(100% - 2rem, 28rem);\n    padding-top: 3.5rem;\n}\n\n.dogoblock-web-app_auth-section_2gv_4 {\n    width: 100%;\n    min-height: calc(100vh - 8rem);\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    padding: 3.5rem 1.5rem;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    background-color: #ffffff;\n    background-image: url(" + escape(__webpack_require__(2147)) + ");\n    background-repeat: no-repeat;\n    background-position: center center;\n    background-size: cover;\n}\n\n.dogoblock-web-app_auth-card-wrap_JtkmG {\n    width: min(100%, 28rem);\n    margin: 0 auto;\n}\n\n.dogoblock-web-app_auth-card-wrap_JtkmG .dogoblock-web-app_panel_Q0s02 {\n    -webkit-box-shadow: 0 0.8rem 2rem rgba(11, 23, 60, 0.4), 0.35rem 0.45rem 0 #d8e4ff;\n            box-shadow: 0 0.8rem 2rem rgba(11, 23, 60, 0.4), 0.35rem 0.45rem 0 #d8e4ff;\n}\n\n.dogoblock-web-app_legal-consent_2eySd {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.6rem;\n    margin: 0.2rem 0 1rem;\n    color: #4d5d88;\n    font-size: 0.76rem;\n    font-weight: 650;\n    line-height: 1.5;\n}\n\n.dogoblock-web-app_legal-consent_2eySd input {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 1rem;\n    height: 1rem;\n    margin-top: 0.12rem;\n    accent-color: #243f8f;\n}\n\n.dogoblock-web-app_legal-consent_2eySd a {\n    color: #244fc7;\n    font-weight: 800;\n    text-underline-offset: 0.12em;\n}\n\n.dogoblock-web-app_panel_Q0s02 {\n    background: #ffffff;\n    border: 0.18rem solid #243f8f;\n    border-radius: 0.85rem;\n    padding: 1.4rem;\n    -webkit-box-shadow: 0.35rem 0.45rem 0 #d8e4ff;\n            box-shadow: 0.35rem 0.45rem 0 #d8e4ff;\n}\n\n.dogoblock-web-app_panel_Q0s02 h1 {\n    margin-bottom: 1rem;\n    font-size: 1.75rem;\n}\n\n.dogoblock-web-app_page-header_2q-ME {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1rem;\n    margin-bottom: 1.25rem;\n}\n\n.dogoblock-web-app_page-header_2q-ME h1 {\n    font-size: 1.9rem;\n    text-transform: uppercase;\n}\n\n.dogoblock-web-app_search-bar_2Winb {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    background-color: #ffffff;\n    border: 2px solid #e0e7ff;\n    border-radius: 99px;\n    padding: 0.4rem 1rem;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    max-width: 400px;\n    margin: 0 1rem;\n    -webkit-transition: border-color 0.2s ease, -webkit-box-shadow 0.2s ease;\n    transition: border-color 0.2s ease, -webkit-box-shadow 0.2s ease;\n    transition: border-color 0.2s ease, box-shadow 0.2s ease;\n    transition: border-color 0.2s ease, box-shadow 0.2s ease, -webkit-box-shadow 0.2s ease;\n}\n\n.dogoblock-web-app_search-bar_2Winb:focus-within {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 3px rgba(36, 63, 143, 0.1);\n            box-shadow: 0 0 0 3px rgba(36, 63, 143, 0.1);\n}\n\n.dogoblock-web-app_search-icon_1Qs5C {\n    color: #8d9ec4;\n    margin-right: 0.5rem;\n}\n\n.dogoblock-web-app_search-input_3D28S {\n    border: none;\n    background: transparent;\n    outline: none;\n    font-size: 0.95rem;\n    font-family: inherit;\n    color: #344473;\n    width: 100%;\n}\n\n.dogoblock-web-app_search-input_3D28S::-webkit-input-placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_search-input_3D28S::-moz-placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_search-input_3D28S:-ms-input-placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_search-input_3D28S::-ms-input-placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_search-input_3D28S::placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_primary-button_J8O77,\n.dogoblock-web-app_secondary-button_1TFxG,\n.dogoblock-web-app_danger-button_1pdOP,\n.dogoblock-web-app_light-button_KaXx_ {\n    min-height: 2.15rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border: 0;\n    border-radius: 0.45rem;\n    padding: 0 0.85rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.62rem;\n    font-weight: 400;\n    letter-spacing: 0;\n    line-height: 1;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_primary-button_J8O77 {\n    color: #ffffff;\n    background: #243f8f;\n    -webkit-box-shadow: 0 0.2rem 0 #182b63;\n            box-shadow: 0 0.2rem 0 #182b63;\n}\n\n.dogoblock-web-app_secondary-button_1TFxG {\n    color: #243f8f;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n            box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n}\n\n.dogoblock-web-app_danger-button_1pdOP {\n    color: #ffffff;\n    background: #ff2b2b;\n    -webkit-box-shadow: 0 0.2rem 0 #b51616;\n            box-shadow: 0 0.2rem 0 #b51616;\n}\n\n.dogoblock-web-app_light-button_KaXx_ {\n    color: #243f8f;\n    background: #e7efff;\n    -webkit-box-shadow: 0 0.2rem 0 #c6d6ff;\n            box-shadow: 0 0.2rem 0 #c6d6ff;\n}\n\n.dogoblock-web-app_primary-button_J8O77:hover,\n.dogoblock-web-app_secondary-button_1TFxG:hover,\n.dogoblock-web-app_danger-button_1pdOP:hover,\n.dogoblock-web-app_light-button_KaXx_:hover,\n.dogoblock-web-app_project-card_2NByI:hover {\n    -webkit-transform: translateY(-0.08rem);\n        -ms-transform: translateY(-0.08rem);\n            transform: translateY(-0.08rem);\n}\n\n.dogoblock-web-app_primary-button_J8O77:active,\n.dogoblock-web-app_secondary-button_1TFxG:active,\n.dogoblock-web-app_danger-button_1pdOP:active,\n.dogoblock-web-app_light-button_KaXx_:active,\n.dogoblock-web-app_project-card_2NByI:active {\n    -webkit-transform: translateY(0.05rem);\n        -ms-transform: translateY(0.05rem);\n            transform: translateY(0.05rem);\n}\n\n.dogoblock-web-app_field_VXAJd {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.4rem;\n    margin-bottom: 0.85rem;\n    color: #243f8f;\n    font-size: 0.78rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_field_VXAJd input,\n.dogoblock-web-app_field_VXAJd textarea {\n    min-height: 2.65rem;\n    border: 0.14rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    padding: 0 0.75rem;\n    color: #182b63;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.95rem;\n    font-weight: 700;\n    outline: none;\n}\n\n.dogoblock-web-app_field_VXAJd textarea {\n    min-height: 5.5rem;\n    padding-top: 0.7rem;\n    padding-bottom: 0.7rem;\n    line-height: 1.4;\n    resize: vertical;\n}\n\n.dogoblock-web-app_field_VXAJd input:focus,\n.dogoblock-web-app_field_VXAJd textarea:focus {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 0.16rem rgba(36, 63, 143, 0.12);\n            box-shadow: 0 0 0 0.16rem rgba(36, 63, 143, 0.12);\n}\n\n.dogoblock-web-app_form-hint_1ve3y {\n    margin: 1rem 0 0;\n    color: #344473;\n    font-size: 0.82rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_inline-button_wEmD4 {\n    color: #243f8f;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_error_3uIrk {\n    margin-bottom: 0.9rem;\n    border-radius: 0.45rem;\n    padding: 0.7rem 0.8rem;\n    color: #8d1111;\n    background: #ffe7e7;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_project-grid_W2vKL {\n    display: grid;\n    grid-template-columns: repeat(auto-fill, minmax(13.9rem, 13.9rem));\n    gap: 1rem;\n}\n\n.dogoblock-web-app_project-card-wrap_3i3y1 {\n    position: relative;\n    width: 13.9rem;\n}\n\n.dogoblock-web-app_project-card_2NByI {\n    width: 13.9rem;\n    min-height: 11rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-align: stretch;\n    -webkit-align-items: stretch;\n        -ms-flex-align: stretch;\n            align-items: stretch;\n    gap: 0;\n    border: 0.35rem solid #182b63;\n    border-radius: 0.85rem;\n    padding: 0;\n    background: #0739a5;\n    color: #ffffff;\n    text-align: left;\n    -webkit-box-shadow: 0 0.18rem 0 rgba(24, 43, 99, 0.35);\n            box-shadow: 0 0.18rem 0 rgba(24, 43, 99, 0.35);\n    cursor: pointer;\n    overflow: hidden;\n}\n\n.dogoblock-web-app_project-delete-button_1ypDz {\n    position: absolute;\n    top: 0.62rem;\n    right: 0.62rem;\n    width: 2rem;\n    height: 2rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border: 0.12rem solid #ffffff;\n    border-radius: 0.55rem;\n    color: #ffffff;\n    background: #ff2b2b;\n    -webkit-box-shadow: 0 0.15rem 0 #b51616;\n            box-shadow: 0 0.15rem 0 #b51616;\n    cursor: pointer;\n}\n\n.dogoblock-web-app_project-delete-button_1ypDz:hover {\n    -webkit-transform: translateY(-0.06rem);\n        -ms-transform: translateY(-0.06rem);\n            transform: translateY(-0.06rem);\n}\n\n.dogoblock-web-app_project-thumbnail_26w0a {\n    height: 7rem;\n    display: block;\n    overflow: hidden;\n    border-radius: 0;\n    background: #d8e4ff;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_project-thumbnail-image_2HJxW {\n    width: 100%;\n    height: 100%;\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.dogoblock-web-app_project-thumbnail-fallback_18iRF {\n    height: 100%;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    background:\n        radial-gradient(circle at 82% 12%, #ff8a1d 0 12%, transparent 13%),\n        linear-gradient(135deg, #bcc8dd 0 45%, #7e8da8 46% 100%);\n}\n\n.dogoblock-web-app_project-thumbnail-fallback_18iRF span {\n    color: #d800ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.05rem;\n    text-shadow: 0.08rem 0.08rem 0 #182b63;\n}\n\n.dogoblock-web-app_project-title_1UyeV {\n    display: block;\n    min-height: 1rem;\n    margin-top: 0.15rem;\n    overflow: hidden;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.74rem;\n    font-weight: 400;\n    line-height: 1.05;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.dogoblock-web-app_project-meta_p_s94 {\n    display: block;\n    position: relative;\n    padding-left: 0.55rem;\n    color: #ffffff;\n    font-size: 0.58rem;\n    font-weight: 800;\n    line-height: 1.05;\n}\n\n.dogoblock-web-app_project-meta_p_s94::before {\n    content: \"\";\n    position: absolute;\n    left: 0.05rem;\n    top: 0.22rem;\n    width: 0.24rem;\n    height: 0.24rem;\n    border-radius: 999px;\n    background: #ffffff;\n}\n\n.dogoblock-web-app_card-body_2RDB_ {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: horizontal;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: row;\n        -ms-flex-direction: row;\n            flex-direction: row;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.65rem;\n    padding: 0.5rem 0.55rem 0.55rem;\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n}\n\n.dogoblock-web-app_featured-card_3hVgO .dogoblock-web-app_card-body_2RDB_ {\n    padding: 0.65rem 0.75rem 0.75rem;\n}\n\n.dogoblock-web-app_card-avatar-col_GPjdL {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_card-avatar-icon_2H8lk {\n    width: 2.15rem;\n    height: 2.15rem;\n    color: #ffffff;\n    fill: #ffffff;\n    stroke-width: 1.8;\n}\n\n.dogoblock-web-app_card-info-col_3pwGi {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    min-width: 0;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    gap: 0.12rem;\n}\n\n.dogoblock-web-app_card-title_1OH15 {\n    display: block;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.85rem;\n    font-weight: 800;\n    color: #ffffff;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    line-height: 1.15;\n}\n\n.dogoblock-web-app_card-author_1lvNV {\n    display: block;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.68rem;\n    font-weight: 700;\n    color: #a8b8ff;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    line-height: 1.15;\n}\n\n.dogoblock-web-app_empty-state_oJImC {\n    width: min(100%, 28rem);\n    margin-top: 1rem;\n    border: 0.18rem dashed #c6d6ff;\n    border-radius: 0.75rem;\n    padding: 1.4rem;\n    color: #344473;\n    font-weight: 800;\n    text-align: center;\n}\n\n.dogoblock-web-app_project-details-page_HYCVs {\n    width: min(100% - 2rem, 79rem);\n}\n\n.dogoblock-web-app_details-header_3-XXe {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1.5rem;\n    margin-bottom: 1.45rem;\n}\n\n.dogoblock-web-app_details-title-area_2N4tl {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    min-width: 0;\n    gap: 1rem;\n}\n\n.dogoblock-web-app_details-title-area_2N4tl h1 {\n    margin: 0;\n    overflow: hidden;\n    color: #243f8f;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: clamp(1.8rem, 3vw, 3rem);\n    font-weight: 400;\n    line-height: 1.05;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.dogoblock-web-app_details-title-area_2N4tl p {\n    margin: 0.2rem 0 0;\n    color: #56648e;\n    font-size: 0.95rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_details-title-area_2N4tl strong {\n    color: #7e55d8;\n}\n\n.dogoblock-web-app_details-avatar_eht0D {\n    width: 4.6rem;\n    height: 4.6rem;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    overflow: hidden;\n    border: 0.18rem solid #182b63;\n    border-radius: 0.7rem;\n    background: #d8e4ff;\n}\n\n.dogoblock-web-app_details-main-grid_3v5Ue {\n    display: grid;\n    grid-template-columns: minmax(22rem, 38rem) minmax(20rem, 1fr);\n    gap: 1.35rem;\n    -webkit-box-align: start;\n    -webkit-align-items: start;\n        -ms-flex-align: start;\n            align-items: start;\n}\n\n.dogoblock-web-app_details-player-column_boimX {\n    min-width: 0;\n}\n\n.dogoblock-web-app_detail-stage-player_1iQg7 {\n    width: 100%;\n    max-width: 100%;\n    min-height: 30.2rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: auto;\n    border: 0.18rem solid #182b63;\n    border-radius: 0.8rem;\n    background: #ffffff;\n}\n\n.dogoblock-web-app_detail-stage-player_1iQg7 [class*=\"stage-wrapper_stage-wrapper\"] {\n    margin: 0 auto;\n}\n\n.dogoblock-web-app_detail-stats_favx8 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 1.4rem;\n    margin-top: 1rem;\n    color: #56648e;\n    font-size: 1.08rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_details-info-column_JMmlU {\n    min-width: 0;\n}\n\n.dogoblock-web-app_detail-text-section_2cGjb {\n    margin-bottom: 1rem;\n}\n\n.dogoblock-web-app_detail-text-section_2cGjb h2,\n.dogoblock-web-app_comments-section_3ZgUT h2,\n.dogoblock-web-app_remix-section_1yYhw h2 {\n    margin: 0 0 0.6rem;\n    color: #243f8f;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 1.18rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_detail-text-box_2PJp4 {\n    min-height: 9.8rem;\n    border: 0.12rem solid #d7e0f5;\n    border-radius: 0.75rem;\n    padding: 1rem;\n    color: #344473;\n    background: #eaf2ff;\n    font-size: 1.05rem;\n    font-weight: 600;\n    line-height: 1.45;\n    white-space: pre-wrap;\n}\n\n.dogoblock-web-app_detail-meta-bar_Wnt9Z {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    gap: 1rem;\n    margin-top: 0.55rem;\n    color: #56648e;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_details-lower-band_1Y7DY {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);\n    gap: 2.5rem;\n    margin: 2rem calc((100vw - min(100vw, 79rem)) / -2) -3rem;\n    padding: 2.2rem max(1rem, calc((100vw - 79rem) / 2)) 3rem;\n    background: #eaf2ff;\n}\n\n.dogoblock-web-app_comment-composer_1fFS2 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.65rem;\n    margin-top: 2rem;\n}\n\n.dogoblock-web-app_comment-avatar_AxAjx {\n    width: 2.5rem;\n    height: 2.5rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border-radius: 0.65rem;\n    color: #ffffff;\n    background: #7e55d8;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1rem;\n}\n\n.dogoblock-web-app_comment-composer_1fFS2 input {\n    width: min(100%, 28rem);\n    min-height: 2.55rem;\n    border: 0.12rem solid #d7e0f5;\n    border-radius: 0.55rem;\n    padding: 0 0.85rem;\n    color: #56648e;\n    background: #ffffff;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_empty-comment_1h0gb {\n    margin-top: 1rem;\n    color: #56648e;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_section-title-row_2aVtI {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 0.75rem;\n}\n\n.dogoblock-web-app_section-title-row_2aVtI span {\n    color: #7e55d8;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_remix-placeholder_1jarv {\n    height: 9.4rem;\n    overflow: hidden;\n    border: 0.18rem solid #c6d6ff;\n    border-radius: 0.65rem;\n    background: #d8e4ff;\n}\n\n.dogoblock-web-app_remix-placeholder_1jarv .dogoblock-web-app_project-thumbnail-image_2HJxW,\n.dogoblock-web-app_remix-placeholder_1jarv .dogoblock-web-app_project-thumbnail-fallback_18iRF {\n    width: 100%;\n    height: 100%;\n}\n\n.dogoblock-web-app_muted_1seQ1 {\n    color: #56648e;\n    font-size: 0.85rem;\n}\n\n.dogoblock-web-app_editor-shell_3Zz5e {\n    height: 100vh;\n}\n\n.dogoblock-web-app_hidden-input_2pI22 {\n    display: none;\n}\n\n.dogoblock-web-app_user-badge-button_2xFBg {\n    font-weight: 800;\n}\n\n.dogoblock-web-app_profile-page_2dR7P {\n    width: min(100% - 2rem, 78rem);\n    padding-top: 2rem;\n    padding-bottom: 3rem;\n}\n\n/* ── TOP ROW ─────────────────────────────────────── */\n\n.dogoblock-web-app_profile-top-row_2pjAA {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 1.2rem;\n    margin-bottom: 1.4rem;\n    -webkit-box-align: stretch;\n    -webkit-align-items: stretch;\n        -ms-flex-align: stretch;\n            align-items: stretch;\n}\n\n/* LEFT — user info card */\n\n.dogoblock-web-app_profile-info-card_3p37B {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0;\n    padding: 0;\n    overflow: hidden;\n}\n\n.dogoblock-web-app_profile-info-header_9XpmA {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 1rem;\n    padding: 0.75rem 1.35rem;\n    background: #182b63;\n}\n\n.dogoblock-web-app_profile-info-body_3BmaB {\n    padding: 1.1rem 1.35rem 1.25rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_profile-avatar_r_K2L {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 4.8rem;\n    height: 4.8rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: hidden;\n    border: 0.22rem solid #182b63;\n    border-radius: 0.85rem;\n    color: #ffffff;\n    background: #7e55d8;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.75rem;\n}\n\n.dogoblock-web-app_profile-avatar_r_K2L img {\n    width: 100%;\n    height: 100%;\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\nh1.dogoblock-web-app_profile-name_xdCx7 {\n    margin: 0;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 2rem;\n    font-weight: 400;\n    line-height: 1.1;\n    text-transform: uppercase;\n}\n\n.dogoblock-web-app_profile-name-stack_dupRO {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.2rem;\n}\n\n.dogoblock-web-app_profile-username_xpxIA {\n    color: #cacaca;\n    font-size: 0.82rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_profile-section_3mhFz {\n    margin-bottom: 1.1rem;\n}\n\n.dogoblock-web-app_profile-section-title_23Dve {\n    margin: 0 0 0.4rem;\n    color: #243f8f;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.2rem;\n    font-weight: 400;\n}\n\n.dogoblock-web-app_profile-section-text_ay6bA {\n    margin: 0.45rem 0 0;\n    color: #344473;\n    font-size: 0.88rem;\n    font-weight: 600;\n    line-height: 1.6;\n}\n\n.dogoblock-web-app_profile-edit-button_2AMzd {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 0.4rem;\n    margin-top: auto;\n    padding: 0.55rem 1.2rem;\n    border: 0;\n    border-radius: 0.55rem;\n    background: #182b63;\n    color: #ffffff;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.78rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: opacity 120ms ease;\n    transition: opacity 120ms ease;\n}\n\n.dogoblock-web-app_profile-edit-button_2AMzd:hover {\n    opacity: 0.85;\n}\n\n/* RIGHT — featured project card */\n\n.dogoblock-web-app_profile-featured-card_2-syp {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0;\n    padding: 0;\n    overflow: hidden;\n}\n\n.dogoblock-web-app_profile-featured-header_wo1pS {\n    padding: 0.6rem 1.5rem;\n    background: #182b63;\n    text-align: center;\n}\n\n.dogoblock-web-app_profile-featured-title_b9KMP {\n    margin: 0;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.8rem;\n    font-weight: 400;\n    text-align: center;\n    text-transform: uppercase;\n    white-space: pre-line;\n    line-height: 1.3;\n    display: block;\n}\n\n.dogoblock-web-app_profile-featured-body_ylNPD {\n    padding: 1.1rem 1.35rem 1.2rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_profile-featured-thumb_B6_VG {\n    display: block;\n    width: 100%;\n    aspect-ratio: 16 / 9;\n    overflow: hidden;\n    border-radius: 0.65rem;\n    border: 0;\n    padding: 0;\n    cursor: pointer;\n    background: #d8e4ff;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_profile-featured-thumb_B6_VG img {\n    width: 100%;\n    height: 100%;\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n    -webkit-transition: -webkit-transform 240ms ease;\n    transition: -webkit-transform 240ms ease;\n    transition: transform 240ms ease;\n    transition: transform 240ms ease, -webkit-transform 240ms ease;\n}\n\n.dogoblock-web-app_profile-featured-thumb_B6_VG:hover img {\n    -webkit-transform: scale(1.06);\n        -ms-transform: scale(1.06);\n            transform: scale(1.06);\n}\n\n.dogoblock-web-app_profile-featured-thumb_B6_VG > div {\n    width: 100%;\n    height: 100%;\n}\n\n.dogoblock-web-app_profile-featured-empty_2VneF {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border-radius: 0.65rem;\n    background: #d8e4ff;\n    color: #56648e;\n    font-weight: 700;\n    font-size: 0.82rem;\n    padding: 2rem;\n    text-align: center;\n}\n\n.dogoblock-web-app_profile-featured-stats_2miVh {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 1.2rem;\n    margin-top: 0.85rem;\n}\n\n.dogoblock-web-app_profile-featured-stat_ylXqE {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.4rem;\n    color: #243f8f;\n    font-size: 1rem;\n    font-weight: 700;\n}\n\n/* ── SECTION BLOCKS (projects / favorites) ──────── */\n\n.dogoblock-web-app_profile-section-2_3aWOC {\n    border: 0.22rem solid #243f8f;\n    border-radius: 0.95rem;\n    padding: 0;\n    background: #ffffff;\n    -webkit-box-shadow: 0.35rem 0.45rem 0 #d8e4ff;\n            box-shadow: 0.35rem 0.45rem 0 #d8e4ff;\n    margin-bottom: 1.4rem;\n    overflow: hidden;\n}\n\n.dogoblock-web-app_profile-section-header_2CEuH {\n    margin: 0;\n    padding: 0.6rem 1.5rem;\n    background: #182b63;\n    text-align: center;\n}\n\n.dogoblock-web-app_profile-section-heading_2Axcz {\n    margin: 0;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.15rem;\n    font-weight: 400;\n    text-align: center;\n    text-transform: uppercase;\n    display: block;\n}\n\n.dogoblock-web-app_profile-section-body_TwpfC {\n    padding: 1.25rem 1.35rem 1.5rem;\n}\n\n/* ── EDIT FORM ───────────────────────────────────── */\n\n.dogoblock-web-app_profile-form_3eCSN {\n    width: 100%;\n    margin-bottom: 1.4rem;\n}\n\n.dogoblock-web-app_profile-form-actions_1GpBH {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    gap: 0.65rem;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n}\n\n/* ── LOGOUT ROW ─────────────────────────────────── */\n\n.dogoblock-web-app_profile-logout-row_1H6A9 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    margin-top: 0.5rem;\n}\n\n/* Legacy classes kept for any remaining references */\n\n.dogoblock-web-app_profile-hero_3T3MG { display: none; }\n\n.dogoblock-web-app_profile-tabs_2hl_k { display: none; }\n\n.dogoblock-web-app_profile-tab_G5MbT { display: none; }\n\n.dogoblock-web-app_profile-tab-active_fjXNE { display: none; }\n\n.dogoblock-web-app_profile-grid_3XVac { display: none; }\n\n.dogoblock-web-app_profile-panel_1O9VV { display: none; }\n\n.dogoblock-web-app_profile-actions_1Jgif { display: none; }\n\n.dogoblock-web-app_profile-stats_2Y3vS { display: none; }\n\n@media (max-width: 900px) {\n    .dogoblock-web-app_topbar_3aLHW {\n        padding: 0.45rem 0;\n    }\n\n    .dogoblock-web-app_topbar-inner_1PVrq {\n        padding: 0 1rem;\n    }\n\n    .dogoblock-web-app_nav_5Hvdh {\n        gap: 0.75rem;\n        font-size: 0.72rem;\n    }\n\n    .dogoblock-web-app_hero_1xxqp {\n        grid-template-columns: 1fr;\n        gap: 1.5rem;\n    }\n\n    .dogoblock-web-app_hero-preview_SVneW {\n        -webkit-box-pack: start;\n        -webkit-justify-content: flex-start;\n            -ms-flex-pack: start;\n                justify-content: flex-start;\n    }\n\n    .dogoblock-web-app_details-header_3-XXe,\n    .dogoblock-web-app_details-main-grid_3v5Ue,\n    .dogoblock-web-app_details-lower-band_1Y7DY {\n        grid-template-columns: 1fr;\n    }\n\n    .dogoblock-web-app_details-header_3-XXe {\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_details-lower-band_1Y7DY {\n        margin-right: -1rem;\n        margin-left: -1rem;\n        padding-right: 1rem;\n        padding-left: 1rem;\n    }\n\n    .dogoblock-web-app_profile-top-row_2pjAA {\n        grid-template-columns: 1fr;\n    }\n}\n\n@media (max-width: 640px) {\n    .dogoblock-web-app_topbar_3aLHW {\n        padding: 0.55rem 0 0.65rem;\n    }\n\n    .dogoblock-web-app_topbar-inner_1PVrq {\n        width: 100%;\n        display: grid;\n        grid-template-columns: minmax(0, 1fr) auto;\n        -webkit-box-align: center;\n        -webkit-align-items: center;\n            -ms-flex-align: center;\n                align-items: center;\n        min-height: auto;\n        padding: 0 0.75rem;\n        gap: 0.55rem 0.75rem;\n        -webkit-box-sizing: border-box;\n                box-sizing: border-box;\n    }\n\n    .dogoblock-web-app_brand_25VAQ {\n        min-width: 0;\n        -webkit-box-flex: 0;\n        -webkit-flex: none;\n            -ms-flex: none;\n                flex: none;\n    }\n\n    .dogoblock-web-app_logo_2DRMj {\n        width: 6.75rem;\n    }\n\n    .dogoblock-web-app_nav-center_23sFd {\n        position: static;\n        grid-column: 1 / -1;\n        grid-row: 2;\n        width: 100%;\n        -webkit-box-pack: start;\n        -webkit-justify-content: flex-start;\n            -ms-flex-pack: start;\n                justify-content: flex-start;\n        gap: 0.9rem;\n        overflow-x: auto;\n        -webkit-transform: none;\n            -ms-transform: none;\n                transform: none;\n        scrollbar-width: none;\n    }\n\n    .dogoblock-web-app_nav-center_23sFd::-webkit-scrollbar {\n        display: none;\n    }\n\n    .dogoblock-web-app_nav-right_1hx6M {\n        min-width: 0;\n        gap: 0.55rem;\n        -webkit-box-flex: 0;\n        -webkit-flex: none;\n            -ms-flex: none;\n                flex: none;\n    }\n\n    .dogoblock-web-app_nav-link_1wf1m,\n    .dogoblock-web-app_nav-btn-editor_kCCmG,\n    .dogoblock-web-app_nav-btn-criar-conta_f8GdL,\n    .dogoblock-web-app_nav-btn-sair_2e95R {\n        -webkit-box-flex: 0;\n        -webkit-flex: 0 0 auto;\n            -ms-flex: 0 0 auto;\n                flex: 0 0 auto;\n        font-size: 0.7rem;\n    }\n\n    .dogoblock-web-app_nav-btn-app_Re9qk {\n        -webkit-box-flex: 0;\n        -webkit-flex: 0 0 auto;\n            -ms-flex: 0 0 auto;\n                flex: 0 0 auto;\n        padding: 0 0.55rem;\n    }\n\n    .dogoblock-web-app_nav-btn-app_Re9qk span {\n        display: none;\n    }\n\n    .dogoblock-web-app_page_z_onn {\n        width: min(100% - 1.25rem, 74rem);\n        padding-top: 1.5rem;\n    }\n\n    .dogoblock-web-app_page-header_2q-ME {\n        -webkit-box-align: start;\n        -webkit-align-items: flex-start;\n            -ms-flex-align: start;\n                align-items: flex-start;\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_project-grid_W2vKL {\n        grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));\n    }\n\n    .dogoblock-web-app_project-card_2NByI,\n    .dogoblock-web-app_project-card-wrap_3i3y1 {\n        width: 100%;\n    }\n\n    .dogoblock-web-app_details-title-area_2N4tl {\n        -webkit-box-align: start;\n        -webkit-align-items: flex-start;\n            -ms-flex-align: start;\n                align-items: flex-start;\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_details-title-area_2N4tl h1 {\n        white-space: normal;\n    }\n\n    .dogoblock-web-app_detail-meta-bar_Wnt9Z {\n        -webkit-box-align: start;\n        -webkit-align-items: flex-start;\n            -ms-flex-align: start;\n                align-items: flex-start;\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_profile-top-row_2pjAA {\n        grid-template-columns: 1fr;\n    }\n}\n\n/* ═══════════════════════════════════════════════════\n   NAVBAR — institutional links\n═══════════════════════════════════════════════════ */\n\n.dogoblock-web-app_nav-link_1wf1m {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.32rem;\n    border: 0;\n    padding: 0;\n    background: transparent;\n    color: #ffffff;\n    font: inherit;\n    font-size: 0.82rem;\n    font-weight: 700;\n    line-height: 1.2;\n    text-decoration: none;\n    cursor: pointer;\n    -webkit-transition: opacity 120ms ease;\n    transition: opacity 120ms ease;\n}\n\n.dogoblock-web-app_nav-link_1wf1m:hover {\n    opacity: 0.8;\n}\n\n/* Botão \"</> Editor\" — borda amarela */\n\n.dogoblock-web-app_nav-btn-editor_kCCmG {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    min-height: 2rem;\n    padding: 0 1.1rem;\n    border: 0.14rem solid #FFB800;\n    border-radius: 999px;\n    background: transparent;\n    color: #FFB800;\n    font: inherit;\n    font-size: 0.78rem;\n    font-weight: 700;\n    cursor: pointer;\n    white-space: nowrap;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_nav-btn-editor_kCCmG:hover {\n    background: rgba(255, 184, 0, 0.12);\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* Botão \"Baixar app\" — instala o PWA; aparece só quando o navegador oferece */\n\n.dogoblock-web-app_nav-btn-app_Re9qk {\n    min-height: 2rem;\n    padding: 0 1rem;\n    border: 0.14rem solid rgba(255, 255, 255, 0.85);\n    border-radius: 999px;\n    color: #ffffff;\n    font-size: 0.78rem;\n    font-weight: 700;\n    white-space: nowrap;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_nav-btn-app_Re9qk:hover {\n    background: rgba(255, 255, 255, 0.12);\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* Botão \"Criar Conta\" — preenchido amarelo */\n\n.dogoblock-web-app_nav-btn-criar-conta_f8GdL {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    min-height: 2rem;\n    padding: 0 1.25rem;\n    border: 0;\n    border-radius: 999px;\n    background: #FFB800;\n    color: #182b63;\n    font: inherit;\n    font-size: 0.78rem;\n    font-weight: 800;\n    cursor: pointer;\n    white-space: nowrap;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    -webkit-box-shadow: 0 0.18rem 0 #b87800;\n            box-shadow: 0 0.18rem 0 #b87800;\n}\n\n.dogoblock-web-app_nav-btn-criar-conta_f8GdL:hover {\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n    -webkit-box-shadow: 0 0.28rem 0 #b87800;\n            box-shadow: 0 0.28rem 0 #b87800;\n}\n\n.dogoblock-web-app_nav-btn-criar-conta_f8GdL:active {\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n    -webkit-box-shadow: 0 0.06rem 0 #b87800;\n            box-shadow: 0 0.06rem 0 #b87800;\n}\n\n/* Botão username e Sair — estilo sutil */\n\n.dogoblock-web-app_nav-btn-user_2a2-x {\n    font-weight: 800;\n}\n\n.dogoblock-web-app_nav-btn-sair_2e95R {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    min-height: 2.1rem;\n    padding: 0 1rem;\n    border: 0;\n    border-radius: 0.55rem;\n    background: #e02020;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #971212;\n            box-shadow: 0 0.18rem 0 #971212;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.72rem;\n    font-weight: 400;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_nav-btn-sair_2e95R:hover {\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n    -webkit-box-shadow: 0 0.28rem 0 #971212;\n            box-shadow: 0 0.28rem 0 #971212;\n}\n\n.dogoblock-web-app_nav-btn-sair_2e95R:active {\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n    -webkit-box-shadow: 0 0.06rem 0 #971212;\n            box-shadow: 0 0.06rem 0 #971212;\n}\n\n.dogoblock-web-app_nav-user-icon-btn_1M-Tc {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    width: 2.1rem;\n    height: 2.1rem;\n    border: 0;\n    border-radius: 50%;\n    background: rgba(255, 255, 255, 0.12);\n    color: #ffffff;\n    cursor: pointer;\n    -webkit-transition: background 150ms ease, -webkit-transform 120ms ease;\n    transition: background 150ms ease, -webkit-transform 120ms ease;\n    transition: background 150ms ease, transform 120ms ease;\n    transition: background 150ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_nav-user-icon-btn_1M-Tc:hover {\n    background: rgba(255, 255, 255, 0.25);\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_nav-user-icon-btn_1M-Tc:active {\n    background: rgba(255, 255, 255, 0.35);\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n}\n\n/* ═══════════════════════════════════════════════════\n   HOME PAGE — full-width layout\n═══════════════════════════════════════════════════ */\n\n.dogoblock-web-app_home-page_4fkF1 {\n    width: 100%;\n    padding: 0;\n}\n\n/* ── HERO ──────────────────────────────────────────── */\n\n.dogoblock-web-app_hero-section_kEmie {\n    position: relative;\n    overflow: hidden;\n    background-color: #182b63;\n    background-image: url(" + escape(__webpack_require__(2148)) + ");\n    background-repeat: no-repeat;\n    background-position: center center;\n    background-size: cover;\n}\n\n.dogoblock-web-app_hero-inner_1BSXF {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    width: 100%;\n    padding: 0;\n    margin: 0 auto;\n    min-height: 25rem;\n    position: relative;\n    z-index: 2;\n}\n\n.dogoblock-web-app_hero-copy-new_1-NFP {\n    padding: 3rem 1rem 3rem max(1rem, calc((100% - 80rem) / 2));\n    max-width: none;\n    position: relative;\n    z-index: 2;\n}\n\n.dogoblock-web-app_hero-title_3vzv9 {\n    margin: 0;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: clamp(1.8rem, 3vw, 3.2rem);\n    font-weight: 400;\n    line-height: 1.12;\n    text-transform: uppercase;\n}\n\n.dogoblock-web-app_hero-accent_fT7jP {\n    color: #FC0006;\n}\n\n.dogoblock-web-app_hero-actions-new_3rUsr {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.75rem;\n    margin-top: 2rem;\n}\n\n.dogoblock-web-app_hero-btn-primary_1OBbc {\n    min-height: 2.4rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    padding: 0 1.4rem;\n    border: 0;\n    border-radius: 0.4rem;\n    background: #e02020;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.68rem;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-box-shadow: 0 0.22rem 0 #9e0f0f;\n            box-shadow: 0 0.22rem 0 #9e0f0f;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_hero-btn-primary_1OBbc:hover {\n    -webkit-transform: translateY(-2px);\n        -ms-transform: translateY(-2px);\n            transform: translateY(-2px);\n    -webkit-box-shadow: 0 0.35rem 0 #9e0f0f;\n            box-shadow: 0 0.35rem 0 #9e0f0f;\n}\n\n.dogoblock-web-app_hero-btn-primary_1OBbc:active {\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n    -webkit-box-shadow: 0 0.1rem 0 #9e0f0f;\n            box-shadow: 0 0.1rem 0 #9e0f0f;\n}\n\n.dogoblock-web-app_hero-btn-outline_344fC {\n    min-height: 2.4rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    padding: 0 1.4rem;\n    border: 0.16rem solid #ffffff;\n    border-radius: 0.4rem;\n    background: transparent;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.68rem;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: transform 120ms ease, background 120ms ease;\n    transition: transform 120ms ease, background 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_hero-btn-outline_344fC:hover {\n    -webkit-transform: translateY(-2px);\n        -ms-transform: translateY(-2px);\n            transform: translateY(-2px);\n    background: rgba(255, 255, 255, 0.1);\n}\n\n.dogoblock-web-app_hero-btn-outline_344fC:active {\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n}\n\n.dogoblock-web-app_hero-illustration_Xpfzt {\n    position: absolute;\n    right: 0;\n    bottom: 0;\n    height: 100%;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: end;\n    -webkit-align-items: flex-end;\n        -ms-flex-align: end;\n            align-items: flex-end;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    z-index: 1;\n    pointer-events: none;\n}\n\n.dogoblock-web-app_hero-illustration_Xpfzt img {\n    display: block;\n    width: auto;\n    height: 100%;\n    max-height: 25rem;\n    -o-object-fit: contain;\n       object-fit: contain;\n    -o-object-position: bottom right;\n       object-position: bottom right;\n}\n\n/* ── PROJETOS EM DESTAQUE ──────────────────────────── */\n\n.dogoblock-web-app_featured-section_3NRT3 {\n    padding: 5rem 0 5rem;\n    width: min(100% - 2rem, 80rem);\n    margin: 0 auto;\n}\n\n.dogoblock-web-app_featured-title_tVGCx {\n    margin: 0 0 1.8rem;\n    color: #182b63;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.6rem;\n    font-weight: 400;\n    text-align: center;\n    text-transform: uppercase;\n}\n\n.dogoblock-web-app_featured-empty_2RA0I {\n    color: #56648e;\n    text-align: center;\n    font-weight: 700;\n    padding: 2rem 0;\n}\n\n.dogoblock-web-app_featured-grid_3At29 {\n    display: grid;\n    grid-template-columns: repeat(4, 1fr);\n    gap: 1.1rem;\n}\n\n.dogoblock-web-app_featured-card_3hVgO {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    border: 0.3rem solid #182b63;\n    border-radius: 0.85rem;\n    overflow: hidden;\n    background: #1a3aad;\n    color: #ffffff;\n    text-align: left;\n    cursor: pointer;\n    padding: 0;\n    -webkit-box-shadow: 0 0.18rem 0 rgba(24, 43, 99, 0.35);\n            box-shadow: 0 0.18rem 0 rgba(24, 43, 99, 0.35);\n    -webkit-transition: -webkit-transform 130ms ease, -webkit-box-shadow 130ms ease;\n    transition: -webkit-transform 130ms ease, -webkit-box-shadow 130ms ease;\n    transition: transform 130ms ease, box-shadow 130ms ease;\n    transition: transform 130ms ease, box-shadow 130ms ease, -webkit-transform 130ms ease, -webkit-box-shadow 130ms ease;\n}\n\n.dogoblock-web-app_featured-card_3hVgO:hover {\n    -webkit-transform: translateY(-4px);\n        -ms-transform: translateY(-4px);\n            transform: translateY(-4px);\n    -webkit-box-shadow: 0 8px 20px rgba(24, 43, 99, 0.28);\n            box-shadow: 0 8px 20px rgba(24, 43, 99, 0.28);\n}\n\n.dogoblock-web-app_featured-card_3hVgO:active {\n    -webkit-transform: translateY(0);\n        -ms-transform: translateY(0);\n            transform: translateY(0);\n}\n\n.dogoblock-web-app_featured-thumbnail_1W30t {\n    height: 9rem;\n    overflow: hidden;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_featured-thumbnail_1W30t img {\n    width: 100%;\n    height: 100%;\n    -o-object-fit: cover;\n       object-fit: cover;\n    display: block;\n}\n\n.dogoblock-web-app_featured-thumbnail_1W30t>div {\n    width: 100%;\n    height: 100%;\n}\n\n.dogoblock-web-app_featured-card-body_3t-kX {\n    padding: 0.6rem 0.7rem 0.75rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.18rem;\n}\n\n.dogoblock-web-app_featured-card-title_2I_HI {\n    display: block;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.8rem;\n    font-weight: 400;\n    color: #ffffff;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n}\n\n.dogoblock-web-app_featured-card-author_fatHU {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.28rem;\n    font-size: 0.6rem;\n    font-weight: 800;\n    color: rgba(255, 255, 255, 0.75);\n}\n\n.dogoblock-web-app_featured-card-author_fatHU::before {\n    content: \"\";\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 0.52rem;\n    height: 0.52rem;\n    border-radius: 999px;\n    border: 0.1rem solid rgba(255, 255, 255, 0.65);\n}\n\n/* ═══════════════════════════════════════════════════\n   SITE FOOTER\n═══════════════════════════════════════════════════ */\n\n.dogoblock-web-app_site-footer_1iprI {\n    margin-top: auto;\n    background: #182b63;\n    color: #ffffff;\n}\n\n.dogoblock-web-app_footer-inner_2qcat {\n    display: grid;\n    grid-template-columns: auto 1fr 1fr 1.4fr;\n    gap: 2.5rem;\n    -webkit-box-align: start;\n    -webkit-align-items: start;\n        -ms-flex-align: start;\n            align-items: start;\n    width: min(100% - 2rem, 80rem);\n    margin: 0 auto;\n    padding: 3rem 0 2.5rem;\n}\n\n.dogoblock-web-app_footer-brand_Gbx7N {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n}\n\n.dogoblock-web-app_footer-logo_1Vta7 {\n    width: 10rem;\n    height: auto;\n    display: block;\n}\n\n.dogoblock-web-app_footer-links_2GnH_,\n.dogoblock-web-app_footer-lei_2aRPq,\n.dogoblock-web-app_footer-contact_kixSb {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.5rem;\n    font-size: 0.78rem;\n}\n\n.dogoblock-web-app_footer-links_2GnH_ strong,\n.dogoblock-web-app_footer-lei_2aRPq strong,\n.dogoblock-web-app_footer-contact_kixSb strong {\n    display: block;\n    margin-bottom: 0.35rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.8rem;\n    font-weight: 400;\n    letter-spacing: 0.02em;\n    color: #ffffff;\n}\n\n.dogoblock-web-app_footer-links_2GnH_ a,\n.dogoblock-web-app_footer-lei_2aRPq a {\n    color: rgba(255, 255, 255, 0.75);\n    text-decoration: none;\n    font-weight: 600;\n    line-height: 1.4;\n    -webkit-transition: color 120ms ease;\n    transition: color 120ms ease;\n}\n\n.dogoblock-web-app_footer-links_2GnH_ a:hover,\n.dogoblock-web-app_footer-lei_2aRPq a:hover {\n    color: #ffffff;\n    text-decoration: underline;\n}\n\n.dogoblock-web-app_footer-contact_kixSb span {\n    color: rgba(255, 255, 255, 0.75);\n    font-weight: 600;\n    line-height: 1.5;\n}\n\n.dogoblock-web-app_footer-bottom_18YbC {\n    border-top: 1px solid rgba(255, 255, 255, 0.1);\n    text-align: center;\n    padding: 1.1rem 1rem;\n    font-size: 0.68rem;\n    font-weight: 700;\n    color: rgba(255, 255, 255, 0.45);\n    letter-spacing: 0.03em;\n}\n\n/* ── HOME RESPONSIVE ─────────────────────────────── */\n\n@media (max-width: 960px) {\n    .dogoblock-web-app_hero-inner_1BSXF {\n        grid-template-columns: 1fr;\n        min-height: auto;\n    }\n\n    .dogoblock-web-app_hero-copy-new_1-NFP {\n        padding-bottom: 0;\n    }\n\n    .dogoblock-web-app_hero-illustration_Xpfzt {\n        max-width: 55%;\n        margin: 0 auto;\n        padding-top: 1.5rem;\n    }\n\n    .dogoblock-web-app_featured-grid_3At29 {\n        grid-template-columns: repeat(2, 1fr);\n    }\n\n    .dogoblock-web-app_footer-inner_2qcat {\n        grid-template-columns: 1fr 1fr;\n        gap: 2rem;\n    }\n\n    .dogoblock-web-app_footer-brand_Gbx7N {\n        grid-column: 1 / -1;\n    }\n\n    .dogoblock-web-app_footer-lei_2aRPq {\n        grid-column: auto;\n    }\n}\n\n@media (max-width: 620px) {\n    .dogoblock-web-app_hero-title_3vzv9 {\n        font-size: clamp(1.6rem, 6vw, 2.2rem);\n    }\n\n    .dogoblock-web-app_hero-illustration_Xpfzt {\n        max-width: 80%;\n    }\n\n    .dogoblock-web-app_featured-grid_3At29 {\n        grid-template-columns: repeat(2, 1fr);\n        gap: 0.75rem;\n    }\n\n    .dogoblock-web-app_footer-inner_2qcat {\n        grid-template-columns: 1fr;\n    }\n}\n\n/* ═══════════════════════════════════════════════════\n   PROJECT DETAILS PAGE — wireframe-faithful layout\n═══════════════════════════════════════════════════ */\n\n/* Page wrapper */\n\n.dogoblock-web-app_pd-page_KaiaO {\n    width: min(100% - 2rem, 78rem);\n    margin: 0 auto;\n    padding: 1.8rem 0 3.5rem;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n}\n\n.dogoblock-web-app_pd-loading_2yBGM {\n    color: #56648e;\n    font-weight: 700;\n    margin-bottom: 1rem;\n}\n\n/* ── HEADER ─────────────────────────────────────── */\n\n.dogoblock-web-app_pd-header_15sVF {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1.5rem;\n    margin-bottom: 1.5rem;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n}\n\n.dogoblock-web-app_pd-header-left_Ywyhv {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 1rem;\n    min-width: 0;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n/* Project thumbnail in header */\n\n.dogoblock-web-app_pd-thumb-box_2-Fq4 {\n    position: relative;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 5rem;\n    height: 5rem;\n    border: 0.18rem solid #c6d6ff;\n    border-radius: 0.75rem;\n    overflow: hidden;\n    background: #d8e4ff;\n}\n\n.dogoblock-web-app_pd-thumb-img_1KW1w {\n    width: 100%;\n    height: 100%;\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.dogoblock-web-app_pd-thumb-fallback_tB_L1 {\n    width: 100%;\n    height: 100%;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    background: linear-gradient(135deg, #bcc8dd 0 45%, #7e8da8 46% 100%);\n}\n\n.dogoblock-web-app_pd-thumb-fallback_tB_L1 span {\n    color: #d800ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1rem;\n    text-shadow: 0.06rem 0.06rem 0 #182b63;\n}\n\n.dogoblock-web-app_pd-title-group_15Btu {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.15rem;\n    min-width: 0;\n}\n\n.dogoblock-web-app_pd-title_3OX_1 {\n    margin: 0;\n    color: #182b63;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: clamp(1.3rem, 3vw, 2.2rem);\n    font-weight: 400;\n    line-height: 1.1;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n}\n\n.dogoblock-web-app_pd-author_3AAnG,\n.dogoblock-web-app_pd-date_cKn04 {\n    margin: 0;\n    color: #56648e;\n    font-size: 0.82rem;\n    font-weight: 600;\n}\n\n/* Right action buttons */\n\n.dogoblock-web-app_pd-header-actions_2py2D {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-align: stretch;\n    -webkit-align-items: stretch;\n        -ms-flex-align: stretch;\n            align-items: stretch;\n    gap: 0.55rem;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_pd-btn-visibility_1jaCu {\n    min-width: 8rem;\n    min-height: 2rem;\n    padding: 0.35rem 0.8rem;\n    border: 0.12rem solid #c6d6ff;\n    border-radius: 0.45rem;\n    background: #f0f4ff;\n    color: #243f8f;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.72rem;\n    font-weight: 700;\n    text-align: center;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease;\n    transition: background 120ms ease;\n}\n\n.dogoblock-web-app_pd-btn-visibility_1jaCu:hover:not(:disabled) {\n    background: #dde6ff;\n}\n\n.dogoblock-web-app_pd-btn-visibility_1jaCu:disabled {\n    opacity: 0.75;\n    cursor: default;\n}\n\n.dogoblock-web-app_pd-btn-delete_eb3sI {\n    min-width: 8rem;\n    min-height: 2rem;\n    padding: 0.35rem 0.8rem;\n    border: 0.12rem solid #ffc5c5;\n    border-radius: 0.45rem;\n    background: #fff0f0;\n    color: #c02020;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.72rem;\n    font-weight: 700;\n    text-align: center;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease;\n    transition: background 120ms ease;\n}\n\n.dogoblock-web-app_pd-btn-delete_eb3sI:hover {\n    background: #ffdede;\n}\n\n/* ── MAIN GRID ───────────────────────────────────── */\n\n.dogoblock-web-app_pd-main-grid_FNx8H {\n    display: grid;\n    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);\n    gap: 1.5rem;\n    -webkit-box-align: start;\n    -webkit-align-items: start;\n        -ms-flex-align: start;\n            align-items: start;\n    margin-bottom: 2rem;\n}\n\n/* LEFT COLUMN — player */\n\n.dogoblock-web-app_pd-player-col_BxfGo {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0;\n    border: 0.14rem solid #c6d6ff;\n    border-radius: 0.75rem;\n    overflow: hidden;\n    background: #ffffff;\n}\n\n/* Toolbar bar */\n\n.dogoblock-web-app_pd-toolbar_3dhry {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    padding: 0.35rem 0.65rem;\n    background: #f5f7ff;\n    border-bottom: 0.12rem solid #e0e7ff;\n}\n\n.dogoblock-web-app_pd-toolbar-flags_TXL2k {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.45rem;\n}\n\n.dogoblock-web-app_pd-flag-green_1Yb_a,\n.dogoblock-web-app_pd-flag-red_OuNdy {\n    display: inline-block;\n    width: 0.85rem;\n    height: 0.85rem;\n    border-radius: 999px;\n    cursor: pointer;\n}\n\n.dogoblock-web-app_pd-flag-green_1Yb_a {\n    background: #22b455;\n    -webkit-box-shadow: 0 0 0 0.1rem #178a3e;\n            box-shadow: 0 0 0 0.1rem #178a3e;\n}\n\n.dogoblock-web-app_pd-flag-red_OuNdy {\n    background: #e83030;\n    -webkit-box-shadow: 0 0 0 0.1rem #b51616;\n            box-shadow: 0 0 0 0.1rem #b51616;\n}\n\n.dogoblock-web-app_pd-toolbar-right_1SdU2 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n}\n\n.dogoblock-web-app_pd-bar-icon_3WJm_ {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    color: #56648e;\n    font-size: 0.7rem;\n    cursor: pointer;\n    opacity: 0.7;\n    -webkit-transition: opacity 120ms ease;\n    transition: opacity 120ms ease;\n}\n\n.dogoblock-web-app_pd-bar-icon_3WJm_:hover {\n    opacity: 1;\n}\n\n/* Stage */\n\n.dogoblock-web-app_pd-stage_2YPmb {\n    width: 100%;\n    min-height: 21rem;\n    background: #f0f4ff;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: hidden;\n    position: relative;\n}\n\n.dogoblock-web-app_pd-stage_2YPmb [class*=\"stage-wrapper_stage-wrapper\"] {\n    margin: 0 auto;\n}\n\n/* Stats + \"Ver por dentro\" row */\n\n.dogoblock-web-app_pd-stats-row_3md3- {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1rem;\n    padding: 0.65rem 0.85rem;\n    background: #ffffff;\n    border-top: 0.12rem solid #e0e7ff;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n}\n\n.dogoblock-web-app_pd-stats_32ety {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 1.1rem;\n}\n\n.dogoblock-web-app_pd-stat_a_ebm {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    color: #344473;\n    font-size: 0.92rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_pd-btn-see-inside_1mD05 {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.4rem;\n    min-height: 2.1rem;\n    padding: 0 1.1rem;\n    border: 0.12rem solid #c6d6ff;\n    border-radius: 0.45rem;\n    background: #f0f4ff;\n    color: #243f8f;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.78rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_pd-btn-see-inside_1mD05:hover {\n    background: #dde6ff;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_pd-btn-see-inside_1mD05:active {\n    -webkit-transform: translateY(0);\n        -ms-transform: translateY(0);\n            transform: translateY(0);\n}\n\n/* RIGHT COLUMN — info textareas */\n\n.dogoblock-web-app_pd-info-col_28UnO {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 1rem;\n}\n\n.dogoblock-web-app_pd-info-section_5wpZ9 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.35rem;\n}\n\n.dogoblock-web-app_pd-info-label_3e4_s {\n    color: #243f8f;\n    font-size: 0.82rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_pd-info-textarea_1VRTO {\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    min-height: 8rem;\n    padding: 0.65rem 0.75rem;\n    border: 0.12rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    background: #f5f7ff;\n    color: #344473;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.88rem;\n    font-weight: 600;\n    line-height: 1.5;\n    resize: vertical;\n    outline: none;\n    -webkit-transition: border-color 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: border-color 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: border-color 120ms ease, box-shadow 120ms ease;\n    transition: border-color 120ms ease, box-shadow 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_pd-info-textarea_1VRTO:focus {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 0.14rem rgba(36, 63, 143, 0.12);\n            box-shadow: 0 0 0 0.14rem rgba(36, 63, 143, 0.12);\n    background: #ffffff;\n}\n\n.dogoblock-web-app_pd-info-textarea_1VRTO[readonly] {\n    background: #eaf0fa;\n    color: #56648e;\n    cursor: default;\n}\n\n/* ── COMMENTS SECTION ────────────────────────────── */\n\n.dogoblock-web-app_pd-comments_3XlQU {\n    padding-top: 0.5rem;\n}\n\n.dogoblock-web-app_pd-comments-title_1bOdq {\n    margin: 0 0 0.85rem;\n    color: #182b63;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 1.05rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_pd-comment-composer_3lF9C {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.75rem;\n}\n\n.dogoblock-web-app_pd-comment-avatar_32eUa {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 2.8rem;\n    height: 2.8rem;\n    border: 0.14rem solid #c6d6ff;\n    border-radius: 0.65rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    background: #d8e4ff;\n    color: #56648e;\n}\n\n.dogoblock-web-app_pd-comment-input-wrap_NelRJ {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.55rem;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo {\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    min-height: 4rem;\n    padding: 0.65rem 0.85rem;\n    border: 0.12rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    background: #f5f7ff;\n    color: #344473;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.9rem;\n    font-weight: 600;\n    line-height: 1.4;\n    resize: vertical;\n    outline: none;\n    -webkit-transition: border-color 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: border-color 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: border-color 120ms ease, box-shadow 120ms ease;\n    transition: border-color 120ms ease, box-shadow 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo::-webkit-input-placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo::-moz-placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo:-ms-input-placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo::-ms-input-placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo::placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo:focus {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 0.14rem rgba(36, 63, 143, 0.12);\n            box-shadow: 0 0 0 0.14rem rgba(36, 63, 143, 0.12);\n    background: #ffffff;\n}\n\n.dogoblock-web-app_pd-comment-actions_2XheL {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n}\n\n.dogoblock-web-app_pd-btn-publish_1qnjo,\n.dogoblock-web-app_pd-btn-cancel_3KsTS {\n    min-height: 1.75rem;\n    padding: 0 0.85rem;\n    border-radius: 0.35rem;\n    border: 0;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.72rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_pd-btn-publish_1qnjo {\n    background: #c6d6ff;\n    color: #182b63;\n}\n\n.dogoblock-web-app_pd-btn-publish_1qnjo:hover {\n    background: #b0c2f5;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_pd-btn-cancel_3KsTS {\n    background: #e8ecf5;\n    color: #56648e;\n}\n\n.dogoblock-web-app_pd-btn-cancel_3KsTS:hover {\n    background: #d7dff0;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* Responsive — single column on smaller screens */\n\n@media (max-width: 860px) {\n    .dogoblock-web-app_pd-main-grid_FNx8H {\n        grid-template-columns: 1fr;\n    }\n\n    .dogoblock-web-app_pd-header_15sVF {\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_pd-header-actions_2py2D {\n        -webkit-box-orient: horizontal;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: row;\n            -ms-flex-direction: row;\n                flex-direction: row;\n        -webkit-flex-wrap: wrap;\n            -ms-flex-wrap: wrap;\n                flex-wrap: wrap;\n        width: 100%;\n    }\n\n    .dogoblock-web-app_pd-btn-visibility-public_1XRR_,\n    .dogoblock-web-app_pd-btn-visibility-private_2D01B,\n    .dogoblock-web-app_pd-btn-delete_eb3sI {\n        -webkit-box-flex: 1;\n        -webkit-flex: 1;\n            -ms-flex: 1;\n                flex: 1;\n    }\n}\n\n/* ── Visibility badge / button — state-based colours ── */\n\n.dogoblock-web-app_pd-btn-visibility-public_1XRR_,\n.dogoblock-web-app_pd-btn-visibility-private_2D01B {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    min-width: 8rem;\n    min-height: 2rem;\n    padding: 0.35rem 0.9rem;\n    border-radius: 0.45rem;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.72rem;\n    font-weight: 700;\n    text-align: center;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n    border: 0;\n}\n\n.dogoblock-web-app_pd-btn-visibility-public_1XRR_ {\n    background: #22b455;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #178a3e;\n            box-shadow: 0 0.18rem 0 #178a3e;\n}\n\n.dogoblock-web-app_pd-btn-visibility-public_1XRR_:hover {\n    background: #1da04c;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_pd-btn-visibility-private_2D01B {\n    background: #e02020;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #971212;\n            box-shadow: 0 0.18rem 0 #971212;\n}\n\n.dogoblock-web-app_pd-btn-visibility-private_2D01B:hover {\n    background: #c41a1a;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* span version (non-owner, not clickable) */\n\nspan.dogoblock-web-app_pd-btn-visibility-public_1XRR_,\nspan.dogoblock-web-app_pd-btn-visibility-private_2D01B {\n    cursor: default;\n    pointer-events: none;\n    opacity: 0.85;\n}\n\n/* ── Interactive stat buttons (like / fav) ── */\n\n.dogoblock-web-app_pd-stat-btn_2G3OI,\n.dogoblock-web-app_pd-stat-btn-active-like_2k0RH,\n.dogoblock-web-app_pd-stat-btn-active-fav_34SY0 {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    padding: 0.3rem 0.65rem;\n    border: 0.12rem solid transparent;\n    border-radius: 999px;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.88rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, color 120ms ease, -webkit-transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, -webkit-transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, transform 100ms ease, -webkit-transform 100ms ease;\n    background: transparent;\n    color: #344473;\n}\n\n.dogoblock-web-app_pd-stat-btn_2G3OI:hover {\n    background: #eaf0fa;\n    -webkit-transform: scale(1.06);\n        -ms-transform: scale(1.06);\n            transform: scale(1.06);\n}\n\n.dogoblock-web-app_pd-stat-btn-active-like_2k0RH {\n    color: #e02020;\n    background: #ffeaea;\n    border-color: #ffc5c5;\n}\n\n.dogoblock-web-app_pd-stat-btn-active-like_2k0RH:hover {\n    background: #ffd6d6;\n    -webkit-transform: scale(1.06);\n        -ms-transform: scale(1.06);\n            transform: scale(1.06);\n}\n\n.dogoblock-web-app_pd-stat-btn-active-fav_34SY0 {\n    color: #d69800;\n    background: #fff8e5;\n    border-color: #ffe699;\n}\n\n.dogoblock-web-app_pd-stat-btn-active-fav_34SY0:hover {\n    background: #fff2cc;\n    -webkit-transform: scale(1.06);\n        -ms-transform: scale(1.06);\n            transform: scale(1.06);\n}\n\n/* ── Thumbnail overlay (change cover) ── */\n\n.dogoblock-web-app_pd-thumb-overlay_1FiyH {\n    position: absolute;\n    inset: 0;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border-radius: 0.75rem;\n    background: rgba(0, 0, 0, 0.45);\n    color: #ffffff;\n    opacity: 0;\n    cursor: pointer;\n    -webkit-transition: opacity 160ms ease;\n    transition: opacity 160ms ease;\n}\n\n.dogoblock-web-app_pd-thumb-box_2-Fq4:hover .dogoblock-web-app_pd-thumb-overlay_1FiyH {\n    opacity: 1;\n}\n\n/* ── Save details button ── */\n\n.dogoblock-web-app_pd-btn-save-details_RNirf,\n.dogoblock-web-app_pd-btn-save-details-done_k0fD4 {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.4rem;\n    min-height: 2.1rem;\n    padding: 0 1.1rem;\n    border: 0;\n    border-radius: 0.45rem;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.78rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n    -webkit-align-self: flex-start;\n        -ms-flex-item-align: start;\n            align-self: flex-start;\n    margin-top: 0.35rem;\n}\n\n.dogoblock-web-app_pd-btn-save-details_RNirf {\n    background: #243f8f;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #182b63;\n            box-shadow: 0 0.18rem 0 #182b63;\n}\n\n.dogoblock-web-app_pd-btn-save-details_RNirf:hover:not(:disabled) {\n    background: #1b3070;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_pd-btn-save-details_RNirf:disabled {\n    opacity: 0.65;\n    cursor: default;\n}\n\n.dogoblock-web-app_pd-btn-save-details-done_k0fD4 {\n    background: #22b455;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #178a3e;\n            box-shadow: 0 0.18rem 0 #178a3e;\n}\n\n/* ── Comment avatar initials ── */\n\n.dogoblock-web-app_pd-comment-avatar-initials_1IO8e {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    width: 100%;\n    height: 100%;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.9rem;\n    color: #56648e;\n}\n\n/* ── Comment list ── */\n\n.dogoblock-web-app_pd-comment-list_27QY8 {\n    list-style: none;\n    margin: 1rem 0 0;\n    padding: 0;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.75rem;\n}\n\n.dogoblock-web-app_pd-comment-item_9DLQt {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.65rem;\n    padding: 0.75rem 0.9rem;\n    border: 0.12rem solid #e0e7ff;\n    border-radius: 0.65rem;\n    background: #f9fbff;\n    position: relative;\n}\n\n.dogoblock-web-app_pd-comment-item-avatar_3j-Br {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 2rem;\n    height: 2rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    color: #8d9ec4;\n}\n\n.dogoblock-web-app_pd-comment-item-body_3-T6S {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    min-width: 0;\n}\n\n.dogoblock-web-app_pd-comment-item-author_1pVLK {\n    display: block;\n    font-size: 0.9rem;\n    font-weight: 800;\n    color: #243f8f;\n    margin-bottom: 0.25rem;\n}\n\n.dogoblock-web-app_pd-comment-item-author-link_39xdr {\n    display: block;\n    border: none;\n    background: transparent;\n    padding: 0;\n    font-family: inherit;\n    font-size: 0.9rem;\n    font-weight: 800;\n    color: #243f8f;\n    margin-bottom: 0.25rem;\n    cursor: pointer;\n    text-align: left;\n    text-decoration: underline;\n    text-underline-offset: 2px;\n    -webkit-text-decoration-color: transparent;\n            text-decoration-color: transparent;\n    -webkit-transition: color 0.15s ease, -webkit-text-decoration-color 0.15s ease;\n    transition: color 0.15s ease, -webkit-text-decoration-color 0.15s ease;\n    transition: text-decoration-color 0.15s ease, color 0.15s ease;\n    transition: text-decoration-color 0.15s ease, color 0.15s ease, -webkit-text-decoration-color 0.15s ease;\n}\n\n.dogoblock-web-app_pd-comment-item-author-link_39xdr:hover {\n    color: #7e55d8;\n    -webkit-text-decoration-color: #7e55d8;\n            text-decoration-color: #7e55d8;\n}\n\n.dogoblock-web-app_pd-comment-item-text_1Ll3B {\n    margin: 0;\n    font-size: 0.88rem;\n    font-weight: 600;\n    color: #344473;\n    line-height: 1.5;\n    word-break: break-word;\n}\n\n.dogoblock-web-app_pd-comment-item-delete_kSpog {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    width: 1.6rem;\n    height: 1.6rem;\n    border: 0;\n    border-radius: 0.35rem;\n    background: transparent;\n    color: #aab0c4;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, color 120ms ease;\n    transition: background 120ms ease, color 120ms ease;\n}\n\n.dogoblock-web-app_pd-comment-item-delete_kSpog:hover {\n    background: #ffe7e7;\n    color: #e02020;\n}\n\n.dogoblock-web-app_pd-comment-empty_1I3-k {\n    margin: 1rem 0 0;\n    color: #8d9ec4;\n    font-size: 0.85rem;\n    font-weight: 600;\n}\n\n/* ── Publish button disabled state ── */\n\n.dogoblock-web-app_pd-btn-publish_1qnjo:disabled {\n    opacity: 0.55;\n    cursor: default;\n}\n\n/* ── Reply button (inline, below comment text) ── */\n\n.dogoblock-web-app_pd-comment-reply-btn_3Lyzg {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.28rem;\n    margin-top: 0.4rem;\n    padding: 0.18rem 0.55rem;\n    border: 0.1rem solid #c6d6ff;\n    border-radius: 999px;\n    background: transparent;\n    color: #56648e;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.8rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, color 120ms ease, -webkit-transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, -webkit-transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, transform 100ms ease, -webkit-transform 100ms ease;\n}\n\n.dogoblock-web-app_pd-comment-reply-btn_3Lyzg:hover {\n    background: #e8f0ff;\n    color: #182b63;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* ── Inline reply composer ── */\n\n.dogoblock-web-app_pd-reply-composer_1PY6w {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.55rem;\n    margin-top: 0.65rem;\n    padding: 0.65rem 0.75rem;\n    background: #f0f5ff;\n    border: 0.1rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    -webkit-animation: dogoblock-web-app_replyFadeIn_flhdW 160ms ease;\n            animation: dogoblock-web-app_replyFadeIn_flhdW 160ms ease;\n}\n\n@-webkit-keyframes dogoblock-web-app_replyFadeIn_flhdW {\n    from { opacity: 0; -webkit-transform: translateY(-4px); transform: translateY(-4px); }\n    to   { opacity: 1; -webkit-transform: translateY(0); transform: translateY(0); }\n}\n\n@keyframes dogoblock-web-app_replyFadeIn_flhdW {\n    from { opacity: 0; -webkit-transform: translateY(-4px); transform: translateY(-4px); }\n    to   { opacity: 1; -webkit-transform: translateY(0); transform: translateY(0); }\n}\n\n/* ── Threaded replies list ── */\n\n.dogoblock-web-app_pd-reply-list_1RzXI {\n    list-style: none;\n    margin: 0.65rem 0 0 2.2rem;\n    padding: 0;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.45rem;\n    border-left: 0.22rem solid #c6d6ff;\n    padding-left: 0.75rem;\n}\n\n.dogoblock-web-app_pd-reply-item_2r86P {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.5rem;\n    padding: 0.5rem 0.7rem;\n    border: 0.1rem solid #e8eeff;\n    border-radius: 0.5rem;\n    background: #ffffff;\n    position: relative;\n}\n\n/* ── Toast container ─────────────────────────────────────────────────────── */\n\n.dogoblock-web-app_toast-container_3681H {\n    position: fixed;\n    bottom: 1.5rem;\n    right: 1.5rem;\n    z-index: 9999;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: reverse;\n    -webkit-flex-direction: column-reverse;\n        -ms-flex-direction: column-reverse;\n            flex-direction: column-reverse;\n    gap: 0.5rem;\n    pointer-events: none;\n}\n\n.dogoblock-web-app_toast-container_3681H > * {\n    pointer-events: auto;\n}\n\n@media (max-width: 48rem) {\n    .dogoblock-web-app_toast-container_3681H {\n        bottom: 1rem;\n        right: 0.75rem;\n        left: 0.75rem;\n    }\n}\n\n/* ─── Forgot Password & Public Profile Styles ──────────────────────────────── */\n\n.dogoblock-web-app_forgot-password-row_2uwgY {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    margin: -0.35rem 0 0.85rem;\n}\n\n.dogoblock-web-app_success-box_3icZ5 {\n    padding: 1rem;\n    border-radius: 0.55rem;\n    background: #e8f5e9;\n    color: #2e7d32;\n    font-weight: 700;\n    font-size: 0.95rem;\n    line-height: 1.4;\n    text-align: center;\n}\n\n.dogoblock-web-app_author-link_PZTpH {\n    border: none;\n    background: transparent;\n    padding: 0;\n    color: inherit;\n    font: inherit;\n    font-weight: 800;\n    cursor: pointer;\n    text-decoration: underline;\n    text-underline-offset: 2px;\n}\n\n.dogoblock-web-app_author-link_PZTpH:hover {\n    color: #243f8f;\n}\n\n.dogoblock-web-app_public-profile-page_1Cr0u {\n    max-width: 64rem;\n}\n\n.dogoblock-web-app_public-profile-header_1LMjz {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 1.75rem;\n    margin-bottom: 2rem;\n    padding: 2rem;\n}\n\n.dogoblock-web-app_public-profile-avatar_3QxQA {\n    width: 6.5rem;\n    height: 6.5rem;\n    border-radius: 50%;\n    background: #243f8f;\n    color: #ffffff;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 2.2rem;\n    overflow: hidden;\n    -webkit-flex-shrink: 0;\n        -ms-flex-negative: 0;\n            flex-shrink: 0;\n    -webkit-box-shadow: 0 0.4rem 0 #182b63;\n            box-shadow: 0 0.4rem 0 #182b63;\n}\n\n.dogoblock-web-app_public-profile-avatar_3QxQA img {\n    width: 100%;\n    height: 100%;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.dogoblock-web-app_public-profile-info_1DbDk {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.4rem;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_public-profile-name_2MKE8 {\n    margin: 0;\n    font-size: 1.8rem;\n    color: #243f8f;\n    line-height: 1.1;\n}\n\n.dogoblock-web-app_public-profile-username_987Nm {\n    font-size: 1.05rem;\n    font-weight: 800;\n    color: #7e55d8;\n}\n\n.dogoblock-web-app_public-profile-bio_1_c2s {\n    margin: 0.5rem 0 0;\n    color: #344473;\n    font-size: 0.98rem;\n    line-height: 1.5;\n    font-weight: 600;\n}\n\n.dogoblock-web-app_public-profile-working_Od1ZL {\n    margin: 0.25rem 0 0;\n    color: #56648e;\n    font-size: 0.9rem;\n}\n\n.dogoblock-web-app_public-profile-stats_CkAnG {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    gap: 1.5rem;\n    margin-top: 0.85rem;\n    padding-top: 0.85rem;\n    border-top: 1px solid #e0e7ff;\n}\n\n.dogoblock-web-app_public-profile-stat_2cnC- {\n    font-size: 0.92rem;\n    color: #344473;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_public-profile-stat_2cnC- strong {\n    color: #243f8f;\n    font-size: 1.15rem;\n}\n", ""]);
+exports.push([module.i, ".dogoblock-web-app_app-shell_2PA39 {\n    min-height: 100vh;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    background: #ffffff;\n    color: #182b63;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n}\n\n.dogoblock-web-app_topbar_3aLHW {\n    width: 100%;\n    background: #182b63;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 rgba(0, 0, 0, 0.25);\n            box-shadow: 0 0.18rem 0 rgba(0, 0, 0, 0.25);\n    padding: 0.35rem 0;\n}\n\n.dogoblock-web-app_topbar-inner_1PVrq {\n    width: min(100% - 2rem, 80rem);\n    margin: 0 auto;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1.25rem;\n    position: relative;\n}\n\n.dogoblock-web-app_brand_25VAQ {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    min-width: 8.5rem;\n    cursor: pointer;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_logo_2DRMj {\n    display: block;\n    width: 7.75rem;\n    height: auto;\n}\n\n.dogoblock-web-app_nav-center_23sFd {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 1.35rem;\n    position: absolute;\n    left: 50%;\n    -webkit-transform: translateX(-50%);\n        -ms-transform: translateX(-50%);\n            transform: translateX(-50%);\n    font-size: 0.78rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_nav-right_1hx6M {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    gap: 1.35rem;\n    font-size: 0.78rem; \n    font-weight: 700;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_nav-button_1dItK,\n.dogoblock-web-app_inline-button_wEmD4 {\n    border: 0;\n    padding: 0;\n    background: transparent;\n    color: inherit;\n    font: inherit;\n    cursor: pointer;\n}\n\n.dogoblock-web-app_nav-button_1dItK {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.32rem;\n    color: #ffffff;\n    line-height: 1.2;\n}\n\n.dogoblock-web-app_nav-icon_27ZE8 {\n    width: 0.9rem;\n    height: 0.9rem;\n    stroke-width: 2.4;\n}\n\n.dogoblock-web-app_icon-wrap_sITAL,\n.dogoblock-web-app_inline-icon_3pGo_ {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_icon-wrap_sITAL {\n    width: 1rem;\n    height: 1rem;\n    margin-right: 0.35rem;\n}\n\n.dogoblock-web-app_icon-wrap_sITAL svg,\n.dogoblock-web-app_inline-icon_3pGo_ {\n    width: 1rem;\n    height: 1rem;\n    stroke-width: 2.6;\n}\n\n.dogoblock-web-app_inline-icon_3pGo_ {\n    margin-right: 0.32rem;\n    vertical-align: -0.18rem;\n}\n\n.dogoblock-web-app_nav-button_1dItK:hover,\n.dogoblock-web-app_inline-button_wEmD4:hover {\n    text-decoration: underline;\n}\n\n.dogoblock-web-app_user-badge_38q0T {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    color: #ffffff;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_user-badge_38q0T::before {\n    content: \"\";\n    width: 0.75rem;\n    height: 0.75rem;\n    border-radius: 999px;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 -0.22rem 0 #c6d6ff;\n            box-shadow: inset 0 -0.22rem 0 #c6d6ff;\n}\n\n.dogoblock-web-app_page_z_onn {\n    width: min(100% - 2rem, 74rem);\n    margin: 0 auto;\n    padding: 2.3rem 0 3rem;\n}\n\n.dogoblock-web-app_home-page_4fkF1 {\n    padding-top: 3.25rem;\n}\n\n.dogoblock-web-app_hero_1xxqp {\n    min-height: 29rem;\n    display: grid;\n    grid-template-columns: minmax(0, 1.1fr) minmax(16rem, 0.9fr);\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 2.5rem;\n}\n\n.dogoblock-web-app_hero-copy_156mN {\n    max-width: 44rem;\n}\n\n.dogoblock-web-app_kicker_1y7vH {\n    margin: 0 0 0.65rem;\n    color: #ff2b2b;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.9rem;\n}\n\n.dogoblock-web-app_hero_1xxqp h1,\n.dogoblock-web-app_page-header_2q-ME h1,\n.dogoblock-web-app_panel_Q0s02 h1 {\n    margin: 0;\n    color: #243f8f;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-weight: 400;\n    letter-spacing: 0;\n    line-height: 1.05;\n}\n\n.dogoblock-web-app_hero_1xxqp h1 {\n    max-width: 40rem;\n    font-size: clamp(2.2rem, 5vw, 4.8rem);\n}\n\n.dogoblock-web-app_hero-text_2OLVS {\n    max-width: 35rem;\n    margin: 1.2rem 0 0;\n    color: #344473;\n    font-size: 1.05rem;\n    font-weight: 600;\n    line-height: 1.55;\n}\n\n.dogoblock-web-app_hero-actions_2Mbfc,\n.dogoblock-web-app_actions_XinWC {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.65rem;\n}\n\n.dogoblock-web-app_hero-actions_2Mbfc {\n    margin-top: 1.5rem;\n}\n\n.dogoblock-web-app_hero-preview_SVneW {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n}\n\n.dogoblock-web-app_preview-card_vDMIu {\n    width: min(100%, 23rem);\n    padding: 0.75rem;\n    border: 0.42rem solid #182b63;\n    border-radius: 1.25rem;\n    background: #0739a5;\n    color: #ffffff;\n    -webkit-box-shadow: 0.6rem 0.7rem 0 #d8e4ff;\n            box-shadow: 0.6rem 0.7rem 0 #d8e4ff;\n}\n\n.dogoblock-web-app_preview-window_3Grs6 {\n    height: 14rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    margin-bottom: 0.75rem;\n    border-radius: 0.65rem;\n    background:\n        radial-gradient(circle at 76% 18%, #ff8a1d 0 10%, transparent 11%),\n        linear-gradient(135deg, #b4c4df 0 42%, #7f8ea8 43% 100%);\n    overflow: hidden;\n}\n\n.dogoblock-web-app_preview-window_3Grs6 span {\n    color: #d800ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 2.1rem;\n    text-shadow: 0.12rem 0.12rem 0 #182b63;\n}\n\n.dogoblock-web-app_preview-card_vDMIu strong,\n.dogoblock-web-app_preview-card_vDMIu small {\n    display: block;\n    padding: 0 0.2rem;\n}\n\n.dogoblock-web-app_preview-card_vDMIu strong {\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1rem;\n    font-weight: 400;\n}\n\n.dogoblock-web-app_preview-card_vDMIu small {\n    margin-top: 0.15rem;\n    font-size: 0.72rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_narrow-page_186pT {\n    width: min(100% - 2rem, 28rem);\n    padding-top: 3.5rem;\n}\n\n.dogoblock-web-app_auth-section_2gv_4 {\n    width: 100%;\n    min-height: calc(100vh - 8rem);\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    padding: 3.5rem 1.5rem;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    background-color: #ffffff;\n    background-image: url(" + escape(__webpack_require__(2147)) + ");\n    background-repeat: no-repeat;\n    background-position: center center;\n    background-size: cover;\n}\n\n.dogoblock-web-app_auth-card-wrap_JtkmG {\n    width: min(100%, 28rem);\n    margin: 0 auto;\n}\n\n.dogoblock-web-app_auth-card-wrap_JtkmG .dogoblock-web-app_panel_Q0s02 {\n    -webkit-box-shadow: 0 0.8rem 2rem rgba(11, 23, 60, 0.4), 0.35rem 0.45rem 0 #d8e4ff;\n            box-shadow: 0 0.8rem 2rem rgba(11, 23, 60, 0.4), 0.35rem 0.45rem 0 #d8e4ff;\n}\n\n.dogoblock-web-app_legal-consent_2eySd {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.6rem;\n    margin: 0.2rem 0 1rem;\n    color: #4d5d88;\n    font-size: 0.76rem;\n    font-weight: 650;\n    line-height: 1.5;\n}\n\n.dogoblock-web-app_legal-consent_2eySd input {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 1rem;\n    height: 1rem;\n    margin-top: 0.12rem;\n    accent-color: #243f8f;\n}\n\n.dogoblock-web-app_legal-consent_2eySd a {\n    color: #244fc7;\n    font-weight: 800;\n    text-underline-offset: 0.12em;\n}\n\n.dogoblock-web-app_panel_Q0s02 {\n    background: #ffffff;\n    border: 0.18rem solid #243f8f;\n    border-radius: 0.85rem;\n    padding: 1.4rem;\n    -webkit-box-shadow: 0.35rem 0.45rem 0 #d8e4ff;\n            box-shadow: 0.35rem 0.45rem 0 #d8e4ff;\n}\n\n.dogoblock-web-app_panel_Q0s02 h1 {\n    margin-bottom: 1rem;\n    font-size: 1.75rem;\n}\n\n.dogoblock-web-app_page-header_2q-ME {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1rem;\n    margin-bottom: 1.25rem;\n}\n\n.dogoblock-web-app_page-header_2q-ME h1 {\n    font-size: 1.9rem;\n    text-transform: uppercase;\n}\n\n.dogoblock-web-app_search-bar_2Winb {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    background-color: #ffffff;\n    border: 2px solid #e0e7ff;\n    border-radius: 99px;\n    padding: 0.4rem 1rem;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    max-width: 400px;\n    margin: 0 1rem;\n    -webkit-transition: border-color 0.2s ease, -webkit-box-shadow 0.2s ease;\n    transition: border-color 0.2s ease, -webkit-box-shadow 0.2s ease;\n    transition: border-color 0.2s ease, box-shadow 0.2s ease;\n    transition: border-color 0.2s ease, box-shadow 0.2s ease, -webkit-box-shadow 0.2s ease;\n}\n\n.dogoblock-web-app_search-bar_2Winb:focus-within {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 3px rgba(36, 63, 143, 0.1);\n            box-shadow: 0 0 0 3px rgba(36, 63, 143, 0.1);\n}\n\n.dogoblock-web-app_search-icon_1Qs5C {\n    color: #8d9ec4;\n    margin-right: 0.5rem;\n}\n\n.dogoblock-web-app_search-input_3D28S {\n    border: none;\n    background: transparent;\n    outline: none;\n    font-size: 0.95rem;\n    font-family: inherit;\n    color: #344473;\n    width: 100%;\n}\n\n.dogoblock-web-app_search-input_3D28S::-webkit-input-placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_search-input_3D28S::-moz-placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_search-input_3D28S:-ms-input-placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_search-input_3D28S::-ms-input-placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_search-input_3D28S::placeholder {\n    color: #aab0c4;\n}\n\n.dogoblock-web-app_primary-button_J8O77,\n.dogoblock-web-app_secondary-button_1TFxG,\n.dogoblock-web-app_danger-button_1pdOP,\n.dogoblock-web-app_light-button_KaXx_ {\n    min-height: 2.15rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border: 0;\n    border-radius: 0.45rem;\n    padding: 0 0.85rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.62rem;\n    font-weight: 400;\n    letter-spacing: 0;\n    line-height: 1;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_primary-button_J8O77 {\n    color: #ffffff;\n    background: #243f8f;\n    -webkit-box-shadow: 0 0.2rem 0 #182b63;\n            box-shadow: 0 0.2rem 0 #182b63;\n}\n\n.dogoblock-web-app_secondary-button_1TFxG {\n    color: #243f8f;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n            box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n}\n\n.dogoblock-web-app_danger-button_1pdOP {\n    color: #ffffff;\n    background: #ff2b2b;\n    -webkit-box-shadow: 0 0.2rem 0 #b51616;\n            box-shadow: 0 0.2rem 0 #b51616;\n}\n\n.dogoblock-web-app_light-button_KaXx_ {\n    color: #243f8f;\n    background: #e7efff;\n    -webkit-box-shadow: 0 0.2rem 0 #c6d6ff;\n            box-shadow: 0 0.2rem 0 #c6d6ff;\n}\n\n.dogoblock-web-app_primary-button_J8O77:hover,\n.dogoblock-web-app_secondary-button_1TFxG:hover,\n.dogoblock-web-app_danger-button_1pdOP:hover,\n.dogoblock-web-app_light-button_KaXx_:hover,\n.dogoblock-web-app_project-card_2NByI:hover {\n    -webkit-transform: translateY(-0.08rem);\n        -ms-transform: translateY(-0.08rem);\n            transform: translateY(-0.08rem);\n}\n\n.dogoblock-web-app_primary-button_J8O77:active,\n.dogoblock-web-app_secondary-button_1TFxG:active,\n.dogoblock-web-app_danger-button_1pdOP:active,\n.dogoblock-web-app_light-button_KaXx_:active,\n.dogoblock-web-app_project-card_2NByI:active {\n    -webkit-transform: translateY(0.05rem);\n        -ms-transform: translateY(0.05rem);\n            transform: translateY(0.05rem);\n}\n\n.dogoblock-web-app_field_VXAJd {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.4rem;\n    margin-bottom: 0.85rem;\n    color: #243f8f;\n    font-size: 0.78rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_field_VXAJd input,\n.dogoblock-web-app_field_VXAJd textarea {\n    min-height: 2.65rem;\n    border: 0.14rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    padding: 0 0.75rem;\n    color: #182b63;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.95rem;\n    font-weight: 700;\n    outline: none;\n}\n\n.dogoblock-web-app_field_VXAJd textarea {\n    min-height: 5.5rem;\n    padding-top: 0.7rem;\n    padding-bottom: 0.7rem;\n    line-height: 1.4;\n    resize: vertical;\n}\n\n.dogoblock-web-app_field_VXAJd input:focus,\n.dogoblock-web-app_field_VXAJd textarea:focus {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 0.16rem rgba(36, 63, 143, 0.12);\n            box-shadow: 0 0 0 0.16rem rgba(36, 63, 143, 0.12);\n}\n\n.dogoblock-web-app_form-hint_1ve3y {\n    margin: 1rem 0 0;\n    color: #344473;\n    font-size: 0.82rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_inline-button_wEmD4 {\n    color: #243f8f;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_error_3uIrk {\n    margin-bottom: 0.9rem;\n    border-radius: 0.45rem;\n    padding: 0.7rem 0.8rem;\n    color: #8d1111;\n    background: #ffe7e7;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_project-grid_W2vKL {\n    display: grid;\n    grid-template-columns: repeat(auto-fill, minmax(13.9rem, 13.9rem));\n    gap: 1rem;\n}\n\n.dogoblock-web-app_project-card-wrap_3i3y1 {\n    position: relative;\n    width: 13.9rem;\n}\n\n.dogoblock-web-app_project-card_2NByI {\n    width: 13.9rem;\n    min-height: 11rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-align: stretch;\n    -webkit-align-items: stretch;\n        -ms-flex-align: stretch;\n            align-items: stretch;\n    gap: 0;\n    border: 0.35rem solid #182b63;\n    border-radius: 0.85rem;\n    padding: 0;\n    background: #0739a5;\n    color: #ffffff;\n    text-align: left;\n    -webkit-box-shadow: 0 0.18rem 0 rgba(24, 43, 99, 0.35);\n            box-shadow: 0 0.18rem 0 rgba(24, 43, 99, 0.35);\n    cursor: pointer;\n    overflow: hidden;\n}\n\n.dogoblock-web-app_project-delete-button_1ypDz {\n    position: absolute;\n    top: 0.62rem;\n    right: 0.62rem;\n    width: 2rem;\n    height: 2rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border: 0.12rem solid #ffffff;\n    border-radius: 0.55rem;\n    color: #ffffff;\n    background: #ff2b2b;\n    -webkit-box-shadow: 0 0.15rem 0 #b51616;\n            box-shadow: 0 0.15rem 0 #b51616;\n    cursor: pointer;\n}\n\n.dogoblock-web-app_project-delete-button_1ypDz:hover {\n    -webkit-transform: translateY(-0.06rem);\n        -ms-transform: translateY(-0.06rem);\n            transform: translateY(-0.06rem);\n}\n\n.dogoblock-web-app_project-thumbnail_26w0a {\n    height: 7rem;\n    display: block;\n    overflow: hidden;\n    border-radius: 0;\n    background: #d8e4ff;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_project-thumbnail-image_2HJxW {\n    width: 100%;\n    height: 100%;\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.dogoblock-web-app_project-thumbnail-fallback_18iRF {\n    height: 100%;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    background:\n        radial-gradient(circle at 82% 12%, #ff8a1d 0 12%, transparent 13%),\n        linear-gradient(135deg, #bcc8dd 0 45%, #7e8da8 46% 100%);\n}\n\n.dogoblock-web-app_project-thumbnail-fallback_18iRF span {\n    color: #d800ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.05rem;\n    text-shadow: 0.08rem 0.08rem 0 #182b63;\n}\n\n.dogoblock-web-app_project-title_1UyeV {\n    display: block;\n    min-height: 1rem;\n    margin-top: 0.15rem;\n    overflow: hidden;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.74rem;\n    font-weight: 400;\n    line-height: 1.05;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.dogoblock-web-app_project-meta_p_s94 {\n    display: block;\n    position: relative;\n    padding-left: 0.55rem;\n    color: #ffffff;\n    font-size: 0.58rem;\n    font-weight: 800;\n    line-height: 1.05;\n}\n\n.dogoblock-web-app_project-meta_p_s94::before {\n    content: \"\";\n    position: absolute;\n    left: 0.05rem;\n    top: 0.22rem;\n    width: 0.24rem;\n    height: 0.24rem;\n    border-radius: 999px;\n    background: #ffffff;\n}\n\n.dogoblock-web-app_card-body_2RDB_ {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: horizontal;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: row;\n        -ms-flex-direction: row;\n            flex-direction: row;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.65rem;\n    padding: 0.5rem 0.55rem 0.55rem;\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n}\n\n.dogoblock-web-app_featured-card_3hVgO .dogoblock-web-app_card-body_2RDB_ {\n    padding: 0.65rem 0.75rem 0.75rem;\n}\n\n.dogoblock-web-app_card-avatar-col_GPjdL {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_card-avatar-icon_2H8lk {\n    width: 2.15rem;\n    height: 2.15rem;\n    color: #ffffff;\n    fill: #ffffff;\n    stroke-width: 1.8;\n}\n\n.dogoblock-web-app_card-info-col_3pwGi {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    min-width: 0;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    gap: 0.12rem;\n}\n\n.dogoblock-web-app_card-title_1OH15 {\n    display: block;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.85rem;\n    font-weight: 800;\n    color: #ffffff;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    line-height: 1.15;\n}\n\n.dogoblock-web-app_card-author_1lvNV {\n    display: block;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.68rem;\n    font-weight: 700;\n    color: #a8b8ff;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n    line-height: 1.15;\n}\n\n.dogoblock-web-app_empty-state_oJImC {\n    width: min(100%, 28rem);\n    margin-top: 1rem;\n    border: 0.18rem dashed #c6d6ff;\n    border-radius: 0.75rem;\n    padding: 1.4rem;\n    color: #344473;\n    font-weight: 800;\n    text-align: center;\n}\n\n.dogoblock-web-app_project-details-page_HYCVs {\n    width: min(100% - 2rem, 79rem);\n}\n\n.dogoblock-web-app_details-header_3-XXe {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1.5rem;\n    margin-bottom: 1.45rem;\n}\n\n.dogoblock-web-app_details-title-area_2N4tl {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    min-width: 0;\n    gap: 1rem;\n}\n\n.dogoblock-web-app_details-title-area_2N4tl h1 {\n    margin: 0;\n    overflow: hidden;\n    color: #243f8f;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: clamp(1.8rem, 3vw, 3rem);\n    font-weight: 400;\n    line-height: 1.05;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.dogoblock-web-app_details-title-area_2N4tl p {\n    margin: 0.2rem 0 0;\n    color: #56648e;\n    font-size: 0.95rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_details-title-area_2N4tl strong {\n    color: #7e55d8;\n}\n\n.dogoblock-web-app_details-avatar_eht0D {\n    width: 4.6rem;\n    height: 4.6rem;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    overflow: hidden;\n    border: 0.18rem solid #182b63;\n    border-radius: 0.7rem;\n    background: #d8e4ff;\n}\n\n.dogoblock-web-app_details-main-grid_3v5Ue {\n    display: grid;\n    grid-template-columns: minmax(22rem, 38rem) minmax(20rem, 1fr);\n    gap: 1.35rem;\n    -webkit-box-align: start;\n    -webkit-align-items: start;\n        -ms-flex-align: start;\n            align-items: start;\n}\n\n.dogoblock-web-app_details-player-column_boimX {\n    min-width: 0;\n}\n\n.dogoblock-web-app_detail-stage-player_1iQg7 {\n    width: 100%;\n    max-width: 100%;\n    min-height: 30.2rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: auto;\n    border: 0.18rem solid #182b63;\n    border-radius: 0.8rem;\n    background: #ffffff;\n}\n\n.dogoblock-web-app_detail-stage-player_1iQg7 [class*=\"stage-wrapper_stage-wrapper\"] {\n    margin: 0 auto;\n}\n\n.dogoblock-web-app_detail-stats_favx8 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 1.4rem;\n    margin-top: 1rem;\n    color: #56648e;\n    font-size: 1.08rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_details-info-column_JMmlU {\n    min-width: 0;\n}\n\n.dogoblock-web-app_detail-text-section_2cGjb {\n    margin-bottom: 1rem;\n}\n\n.dogoblock-web-app_detail-text-section_2cGjb h2,\n.dogoblock-web-app_comments-section_3ZgUT h2,\n.dogoblock-web-app_remix-section_1yYhw h2 {\n    margin: 0 0 0.6rem;\n    color: #243f8f;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 1.18rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_detail-text-box_2PJp4 {\n    min-height: 9.8rem;\n    border: 0.12rem solid #d7e0f5;\n    border-radius: 0.75rem;\n    padding: 1rem;\n    color: #344473;\n    background: #eaf2ff;\n    font-size: 1.05rem;\n    font-weight: 600;\n    line-height: 1.45;\n    white-space: pre-wrap;\n}\n\n.dogoblock-web-app_detail-meta-bar_Wnt9Z {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    gap: 1rem;\n    margin-top: 0.55rem;\n    color: #56648e;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_details-lower-band_1Y7DY {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);\n    gap: 2.5rem;\n    margin: 2rem calc((100vw - min(100vw, 79rem)) / -2) -3rem;\n    padding: 2.2rem max(1rem, calc((100vw - 79rem) / 2)) 3rem;\n    background: #eaf2ff;\n}\n\n.dogoblock-web-app_comment-composer_1fFS2 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.65rem;\n    margin-top: 2rem;\n}\n\n.dogoblock-web-app_comment-avatar_AxAjx {\n    width: 2.5rem;\n    height: 2.5rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border-radius: 0.65rem;\n    color: #ffffff;\n    background: #7e55d8;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1rem;\n}\n\n.dogoblock-web-app_comment-composer_1fFS2 input {\n    width: min(100%, 28rem);\n    min-height: 2.55rem;\n    border: 0.12rem solid #d7e0f5;\n    border-radius: 0.55rem;\n    padding: 0 0.85rem;\n    color: #56648e;\n    background: #ffffff;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_empty-comment_1h0gb {\n    margin-top: 1rem;\n    color: #56648e;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_section-title-row_2aVtI {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 0.75rem;\n}\n\n.dogoblock-web-app_section-title-row_2aVtI span {\n    color: #7e55d8;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_remix-placeholder_1jarv {\n    height: 9.4rem;\n    overflow: hidden;\n    border: 0.18rem solid #c6d6ff;\n    border-radius: 0.65rem;\n    background: #d8e4ff;\n}\n\n.dogoblock-web-app_remix-placeholder_1jarv .dogoblock-web-app_project-thumbnail-image_2HJxW,\n.dogoblock-web-app_remix-placeholder_1jarv .dogoblock-web-app_project-thumbnail-fallback_18iRF {\n    width: 100%;\n    height: 100%;\n}\n\n.dogoblock-web-app_muted_1seQ1 {\n    color: #56648e;\n    font-size: 0.85rem;\n}\n\n.dogoblock-web-app_editor-shell_3Zz5e {\n    height: 100vh;\n}\n\n.dogoblock-web-app_hidden-input_2pI22 {\n    display: none;\n}\n\n.dogoblock-web-app_user-badge-button_2xFBg {\n    font-weight: 800;\n}\n\n.dogoblock-web-app_profile-page_2dR7P {\n    width: min(100% - 2rem, 78rem);\n    padding-top: 2rem;\n    padding-bottom: 3rem;\n}\n\n/* ── TOP ROW ─────────────────────────────────────── */\n\n.dogoblock-web-app_profile-top-row_2pjAA {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 1.2rem;\n    margin-bottom: 1.4rem;\n    -webkit-box-align: stretch;\n    -webkit-align-items: stretch;\n        -ms-flex-align: stretch;\n            align-items: stretch;\n}\n\n/* LEFT — user info card */\n\n.dogoblock-web-app_profile-info-card_3p37B {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0;\n    padding: 0;\n    overflow: hidden;\n}\n\n.dogoblock-web-app_profile-info-header_9XpmA {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 1rem;\n    padding: 0.75rem 1.35rem;\n    background: #182b63;\n}\n\n.dogoblock-web-app_profile-info-body_3BmaB {\n    padding: 1.1rem 1.35rem 1.25rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_profile-avatar_r_K2L {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 4.8rem;\n    height: 4.8rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: hidden;\n    border: 0.22rem solid #182b63;\n    border-radius: 0.85rem;\n    color: #ffffff;\n    background: #7e55d8;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.75rem;\n}\n\n.dogoblock-web-app_profile-avatar_r_K2L img {\n    width: 100%;\n    height: 100%;\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\nh1.dogoblock-web-app_profile-name_xdCx7 {\n    margin: 0;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 2rem;\n    font-weight: 400;\n    line-height: 1.1;\n    text-transform: uppercase;\n}\n\n.dogoblock-web-app_profile-name-stack_dupRO {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.2rem;\n}\n\n.dogoblock-web-app_profile-username_xpxIA {\n    color: #cacaca;\n    font-size: 0.82rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_profile-section_3mhFz {\n    margin-bottom: 1.1rem;\n}\n\n.dogoblock-web-app_profile-section-title_23Dve {\n    margin: 0 0 0.4rem;\n    color: #243f8f;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.2rem;\n    font-weight: 400;\n}\n\n.dogoblock-web-app_profile-section-text_ay6bA {\n    margin: 0.45rem 0 0;\n    color: #344473;\n    font-size: 0.88rem;\n    font-weight: 600;\n    line-height: 1.6;\n}\n\n.dogoblock-web-app_profile-edit-button_2AMzd {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 0.4rem;\n    margin-top: auto;\n    padding: 0.55rem 1.2rem;\n    border: 0;\n    border-radius: 0.55rem;\n    background: #182b63;\n    color: #ffffff;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.78rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: opacity 120ms ease;\n    transition: opacity 120ms ease;\n}\n\n.dogoblock-web-app_profile-edit-button_2AMzd:hover {\n    opacity: 0.85;\n}\n\n/* RIGHT — featured project card */\n\n.dogoblock-web-app_profile-featured-card_2-syp {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0;\n    padding: 0;\n    overflow: hidden;\n}\n\n.dogoblock-web-app_profile-featured-header_wo1pS {\n    padding: 0.6rem 1.5rem;\n    background: #182b63;\n    text-align: center;\n}\n\n.dogoblock-web-app_profile-featured-title_b9KMP {\n    margin: 0;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.8rem;\n    font-weight: 400;\n    text-align: center;\n    text-transform: uppercase;\n    white-space: pre-line;\n    line-height: 1.3;\n    display: block;\n}\n\n.dogoblock-web-app_profile-featured-body_ylNPD {\n    padding: 1.1rem 1.35rem 1.2rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_profile-featured-thumb_B6_VG {\n    display: block;\n    width: 100%;\n    aspect-ratio: 16 / 9;\n    overflow: hidden;\n    border-radius: 0.65rem;\n    border: 0;\n    padding: 0;\n    cursor: pointer;\n    background: #d8e4ff;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_profile-featured-thumb_B6_VG img {\n    width: 100%;\n    height: 100%;\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n    -webkit-transition: -webkit-transform 240ms ease;\n    transition: -webkit-transform 240ms ease;\n    transition: transform 240ms ease;\n    transition: transform 240ms ease, -webkit-transform 240ms ease;\n}\n\n.dogoblock-web-app_profile-featured-thumb_B6_VG:hover img {\n    -webkit-transform: scale(1.06);\n        -ms-transform: scale(1.06);\n            transform: scale(1.06);\n}\n\n.dogoblock-web-app_profile-featured-thumb_B6_VG > div {\n    width: 100%;\n    height: 100%;\n}\n\n.dogoblock-web-app_profile-featured-empty_2VneF {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border-radius: 0.65rem;\n    background: #d8e4ff;\n    color: #56648e;\n    font-weight: 700;\n    font-size: 0.82rem;\n    padding: 2rem;\n    text-align: center;\n}\n\n.dogoblock-web-app_profile-featured-stats_2miVh {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 1.2rem;\n    margin-top: 0.85rem;\n}\n\n.dogoblock-web-app_profile-featured-stat_ylXqE {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.4rem;\n    color: #243f8f;\n    font-size: 1rem;\n    font-weight: 700;\n}\n\n/* ── SECTION BLOCKS (projects / favorites) ──────── */\n\n.dogoblock-web-app_profile-section-2_3aWOC {\n    border: 0.22rem solid #243f8f;\n    border-radius: 0.95rem;\n    padding: 0;\n    background: #ffffff;\n    -webkit-box-shadow: 0.35rem 0.45rem 0 #d8e4ff;\n            box-shadow: 0.35rem 0.45rem 0 #d8e4ff;\n    margin-bottom: 1.4rem;\n    overflow: hidden;\n}\n\n.dogoblock-web-app_profile-section-header_2CEuH {\n    margin: 0;\n    padding: 0.6rem 1.5rem;\n    background: #182b63;\n    text-align: center;\n}\n\n.dogoblock-web-app_profile-section-heading_2Axcz {\n    margin: 0;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.15rem;\n    font-weight: 400;\n    text-align: center;\n    text-transform: uppercase;\n    display: block;\n}\n\n.dogoblock-web-app_profile-section-body_TwpfC {\n    padding: 1.25rem 1.35rem 1.5rem;\n}\n\n/* ── EDIT FORM ───────────────────────────────────── */\n\n.dogoblock-web-app_profile-form_3eCSN {\n    width: 100%;\n    margin-bottom: 1.4rem;\n}\n\n.dogoblock-web-app_profile-form-actions_1GpBH {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    gap: 0.65rem;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n}\n\n/* ── LOGOUT ROW ─────────────────────────────────── */\n\n.dogoblock-web-app_profile-logout-row_1H6A9 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    margin-top: 0.5rem;\n}\n\n/* Legacy classes kept for any remaining references */\n\n.dogoblock-web-app_profile-hero_3T3MG { display: none; }\n\n.dogoblock-web-app_profile-tabs_2hl_k { display: none; }\n\n.dogoblock-web-app_profile-tab_G5MbT { display: none; }\n\n.dogoblock-web-app_profile-tab-active_fjXNE { display: none; }\n\n.dogoblock-web-app_profile-grid_3XVac { display: none; }\n\n.dogoblock-web-app_profile-panel_1O9VV { display: none; }\n\n.dogoblock-web-app_profile-actions_1Jgif { display: none; }\n\n.dogoblock-web-app_profile-stats_2Y3vS { display: none; }\n\n@media (max-width: 900px) {\n    .dogoblock-web-app_topbar_3aLHW {\n        padding: 0.45rem 0;\n    }\n\n    .dogoblock-web-app_topbar-inner_1PVrq {\n        padding: 0 1rem;\n    }\n\n    .dogoblock-web-app_nav_5Hvdh {\n        gap: 0.75rem;\n        font-size: 0.72rem;\n    }\n\n    .dogoblock-web-app_hero_1xxqp {\n        grid-template-columns: 1fr;\n        gap: 1.5rem;\n    }\n\n    .dogoblock-web-app_hero-preview_SVneW {\n        -webkit-box-pack: start;\n        -webkit-justify-content: flex-start;\n            -ms-flex-pack: start;\n                justify-content: flex-start;\n    }\n\n    .dogoblock-web-app_details-header_3-XXe,\n    .dogoblock-web-app_details-main-grid_3v5Ue,\n    .dogoblock-web-app_details-lower-band_1Y7DY {\n        grid-template-columns: 1fr;\n    }\n\n    .dogoblock-web-app_details-header_3-XXe {\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_details-lower-band_1Y7DY {\n        margin-right: -1rem;\n        margin-left: -1rem;\n        padding-right: 1rem;\n        padding-left: 1rem;\n    }\n\n    .dogoblock-web-app_profile-top-row_2pjAA {\n        grid-template-columns: 1fr;\n    }\n}\n\n/* Keep the account actions clear of the centered navigation on narrower windows. */\n\n@media (max-width: 900px) {\n    .dogoblock-web-app_topbar_3aLHW {\n        padding: 0.55rem 0 0.65rem;\n    }\n\n    .dogoblock-web-app_topbar-inner_1PVrq {\n        width: 100%;\n        display: grid;\n        grid-template-columns: minmax(0, 1fr) auto;\n        -webkit-box-align: center;\n        -webkit-align-items: center;\n            -ms-flex-align: center;\n                align-items: center;\n        min-height: auto;\n        padding: 0 0.75rem;\n        gap: 0.55rem 0.75rem;\n        -webkit-box-sizing: border-box;\n                box-sizing: border-box;\n    }\n\n    .dogoblock-web-app_brand_25VAQ {\n        min-width: 0;\n        -webkit-box-flex: 0;\n        -webkit-flex: none;\n            -ms-flex: none;\n                flex: none;\n    }\n\n    .dogoblock-web-app_logo_2DRMj {\n        width: 6.75rem;\n        max-width: 100%;\n    }\n\n    .dogoblock-web-app_nav-center_23sFd {\n        position: static;\n        grid-column: 1 / -1;\n        grid-row: 2;\n        width: 100%;\n        -webkit-box-pack: start;\n        -webkit-justify-content: flex-start;\n            -ms-flex-pack: start;\n                justify-content: flex-start;\n        gap: 0.9rem;\n        overflow-x: auto;\n        -webkit-transform: none;\n            -ms-transform: none;\n                transform: none;\n        scrollbar-width: none;\n    }\n\n    .dogoblock-web-app_nav-center_23sFd::-webkit-scrollbar {\n        display: none;\n    }\n\n    .dogoblock-web-app_nav-right_1hx6M {\n        min-width: 0;\n        gap: 0.55rem;\n        -webkit-box-flex: 0;\n        -webkit-flex: none;\n            -ms-flex: none;\n                flex: none;\n    }\n\n    .dogoblock-web-app_nav-link_1wf1m,\n    .dogoblock-web-app_nav-btn-editor_kCCmG,\n    .dogoblock-web-app_nav-btn-criar-conta_f8GdL,\n    .dogoblock-web-app_nav-btn-sair_2e95R {\n        -webkit-box-flex: 0;\n        -webkit-flex: 0 0 auto;\n            -ms-flex: 0 0 auto;\n                flex: 0 0 auto;\n        font-size: 0.7rem;\n    }\n\n    .dogoblock-web-app_nav-btn-app_Re9qk {\n        -webkit-box-flex: 0;\n        -webkit-flex: 0 0 auto;\n            -ms-flex: 0 0 auto;\n                flex: 0 0 auto;\n        padding: 0 0.55rem;\n    }\n\n    .dogoblock-web-app_nav-btn-app_Re9qk span {\n        display: none;\n    }\n}\n\n@media (max-width: 640px) {\n    .dogoblock-web-app_page_z_onn {\n        width: min(100% - 1.25rem, 74rem);\n        padding-top: 1.5rem;\n    }\n\n    .dogoblock-web-app_page-header_2q-ME {\n        -webkit-box-align: start;\n        -webkit-align-items: flex-start;\n            -ms-flex-align: start;\n                align-items: flex-start;\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_project-grid_W2vKL {\n        grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));\n    }\n\n    .dogoblock-web-app_project-card_2NByI,\n    .dogoblock-web-app_project-card-wrap_3i3y1 {\n        width: 100%;\n    }\n\n    .dogoblock-web-app_details-title-area_2N4tl {\n        -webkit-box-align: start;\n        -webkit-align-items: flex-start;\n            -ms-flex-align: start;\n                align-items: flex-start;\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_details-title-area_2N4tl h1 {\n        white-space: normal;\n    }\n\n    .dogoblock-web-app_detail-meta-bar_Wnt9Z {\n        -webkit-box-align: start;\n        -webkit-align-items: flex-start;\n            -ms-flex-align: start;\n                align-items: flex-start;\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_profile-top-row_2pjAA {\n        grid-template-columns: 1fr;\n    }\n}\n\n/* ═══════════════════════════════════════════════════\n   NAVBAR — institutional links\n═══════════════════════════════════════════════════ */\n\n.dogoblock-web-app_nav-link_1wf1m {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.32rem;\n    border: 0;\n    padding: 0;\n    background: transparent;\n    color: #ffffff;\n    font: inherit;\n    font-size: 0.82rem;\n    font-weight: 700;\n    line-height: 1.2;\n    text-decoration: none;\n    cursor: pointer;\n    -webkit-transition: opacity 120ms ease;\n    transition: opacity 120ms ease;\n}\n\n.dogoblock-web-app_nav-link_1wf1m:hover {\n    opacity: 0.8;\n}\n\n.dogoblock-web-app_nav-login_2XQAE {\n    min-height: 2rem;\n}\n\n/* Botão \"</> Editor\" — borda amarela */\n\n.dogoblock-web-app_nav-btn-editor_kCCmG {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    min-height: 2rem;\n    padding: 0 1.1rem;\n    border: 0.14rem solid #FFB800;\n    border-radius: 999px;\n    background: transparent;\n    color: #FFB800;\n    font: inherit;\n    font-size: 0.78rem;\n    font-weight: 700;\n    cursor: pointer;\n    white-space: nowrap;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_nav-btn-editor_kCCmG:hover {\n    background: rgba(255, 184, 0, 0.12);\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* Botão \"Baixar app\" — instala o PWA; aparece só quando o navegador oferece */\n\n.dogoblock-web-app_nav-btn-app_Re9qk {\n    min-height: 2rem;\n    padding: 0 1rem;\n    border: 0.14rem solid rgba(255, 255, 255, 0.85);\n    border-radius: 999px;\n    color: #ffffff;\n    font-size: 0.78rem;\n    font-weight: 700;\n    white-space: nowrap;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_nav-btn-app_Re9qk:hover {\n    background: rgba(255, 255, 255, 0.12);\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* Botão \"Criar Conta\" — preenchido amarelo */\n\n.dogoblock-web-app_nav-btn-criar-conta_f8GdL {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    min-height: 2rem;\n    padding: 0 1.25rem;\n    border: 0;\n    border-radius: 999px;\n    background: #FFB800;\n    color: #182b63;\n    font: inherit;\n    font-size: 0.78rem;\n    font-weight: 800;\n    cursor: pointer;\n    white-space: nowrap;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    -webkit-box-shadow: 0 0.18rem 0 #b87800;\n            box-shadow: 0 0.18rem 0 #b87800;\n}\n\n.dogoblock-web-app_nav-btn-criar-conta_f8GdL:hover {\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n    -webkit-box-shadow: 0 0.28rem 0 #b87800;\n            box-shadow: 0 0.28rem 0 #b87800;\n}\n\n.dogoblock-web-app_nav-btn-criar-conta_f8GdL:active {\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n    -webkit-box-shadow: 0 0.06rem 0 #b87800;\n            box-shadow: 0 0.06rem 0 #b87800;\n}\n\n/* Botão username e Sair — estilo sutil */\n\n.dogoblock-web-app_nav-btn-user_2a2-x {\n    font-weight: 800;\n}\n\n.dogoblock-web-app_nav-btn-sair_2e95R {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    min-height: 2.1rem;\n    padding: 0 1rem;\n    border: 0;\n    border-radius: 0.55rem;\n    background: #e02020;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #971212;\n            box-shadow: 0 0.18rem 0 #971212;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.72rem;\n    font-weight: 400;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_nav-btn-sair_2e95R:hover {\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n    -webkit-box-shadow: 0 0.28rem 0 #971212;\n            box-shadow: 0 0.28rem 0 #971212;\n}\n\n.dogoblock-web-app_nav-btn-sair_2e95R:active {\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n    -webkit-box-shadow: 0 0.06rem 0 #971212;\n            box-shadow: 0 0.06rem 0 #971212;\n}\n\n.dogoblock-web-app_nav-user-icon-btn_1M-Tc {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    width: 2.1rem;\n    height: 2.1rem;\n    border: 0;\n    border-radius: 50%;\n    background: rgba(255, 255, 255, 0.12);\n    color: #ffffff;\n    cursor: pointer;\n    -webkit-transition: background 150ms ease, -webkit-transform 120ms ease;\n    transition: background 150ms ease, -webkit-transform 120ms ease;\n    transition: background 150ms ease, transform 120ms ease;\n    transition: background 150ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_nav-user-icon-btn_1M-Tc:hover {\n    background: rgba(255, 255, 255, 0.25);\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_nav-user-icon-btn_1M-Tc:active {\n    background: rgba(255, 255, 255, 0.35);\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n}\n\n/* ═══════════════════════════════════════════════════\n   HOME PAGE — full-width layout\n═══════════════════════════════════════════════════ */\n\n.dogoblock-web-app_home-page_4fkF1 {\n    width: 100%;\n    padding: 0;\n}\n\n/* ── HERO ──────────────────────────────────────────── */\n\n.dogoblock-web-app_hero-section_kEmie {\n    position: relative;\n    overflow: hidden;\n    background-color: #182b63;\n    background-image: url(" + escape(__webpack_require__(2148)) + ");\n    background-repeat: no-repeat;\n    background-position: center center;\n    background-size: cover;\n}\n\n.dogoblock-web-app_hero-inner_1BSXF {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    width: 100%;\n    padding: 0;\n    margin: 0 auto;\n    min-height: 25rem;\n    position: relative;\n    z-index: 2;\n}\n\n.dogoblock-web-app_hero-copy-new_1-NFP {\n    padding: 3rem 1rem 3rem max(1rem, calc((100% - 80rem) / 2));\n    max-width: none;\n    position: relative;\n    z-index: 2;\n}\n\n.dogoblock-web-app_hero-title_3vzv9 {\n    margin: 0;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: clamp(1.8rem, 3vw, 3.2rem);\n    font-weight: 400;\n    line-height: 1.12;\n    text-transform: uppercase;\n}\n\n.dogoblock-web-app_hero-accent_fT7jP {\n    color: #FC0006;\n}\n\n.dogoblock-web-app_hero-actions-new_3rUsr {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.75rem;\n    margin-top: 2rem;\n}\n\n.dogoblock-web-app_hero-btn-primary_1OBbc {\n    min-height: 2.4rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    padding: 0 1.4rem;\n    border: 0;\n    border-radius: 0.4rem;\n    background: #e02020;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.68rem;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-box-shadow: 0 0.22rem 0 #9e0f0f;\n            box-shadow: 0 0.22rem 0 #9e0f0f;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_hero-btn-primary_1OBbc:hover {\n    -webkit-transform: translateY(-2px);\n        -ms-transform: translateY(-2px);\n            transform: translateY(-2px);\n    -webkit-box-shadow: 0 0.35rem 0 #9e0f0f;\n            box-shadow: 0 0.35rem 0 #9e0f0f;\n}\n\n.dogoblock-web-app_hero-btn-primary_1OBbc:active {\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n    -webkit-box-shadow: 0 0.1rem 0 #9e0f0f;\n            box-shadow: 0 0.1rem 0 #9e0f0f;\n}\n\n.dogoblock-web-app_hero-btn-outline_344fC {\n    min-height: 2.4rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    padding: 0 1.4rem;\n    border: 0.16rem solid #ffffff;\n    border-radius: 0.4rem;\n    background: transparent;\n    color: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.68rem;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: transform 120ms ease, background 120ms ease;\n    transition: transform 120ms ease, background 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_hero-btn-outline_344fC:hover {\n    -webkit-transform: translateY(-2px);\n        -ms-transform: translateY(-2px);\n            transform: translateY(-2px);\n    background: rgba(255, 255, 255, 0.1);\n}\n\n.dogoblock-web-app_hero-btn-outline_344fC:active {\n    -webkit-transform: translateY(1px);\n        -ms-transform: translateY(1px);\n            transform: translateY(1px);\n}\n\n.dogoblock-web-app_hero-illustration_Xpfzt {\n    position: absolute;\n    right: 0;\n    bottom: 0;\n    height: 100%;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: end;\n    -webkit-align-items: flex-end;\n        -ms-flex-align: end;\n            align-items: flex-end;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    z-index: 1;\n    pointer-events: none;\n}\n\n.dogoblock-web-app_hero-illustration_Xpfzt img {\n    display: block;\n    width: auto;\n    height: 100%;\n    max-height: 25rem;\n    -o-object-fit: contain;\n       object-fit: contain;\n    -o-object-position: bottom right;\n       object-position: bottom right;\n}\n\n/* ── PROJETOS EM DESTAQUE ──────────────────────────── */\n\n.dogoblock-web-app_featured-section_3NRT3 {\n    padding: 5rem 0 5rem;\n    width: min(100% - 2rem, 80rem);\n    margin: 0 auto;\n}\n\n.dogoblock-web-app_featured-title_tVGCx {\n    margin: 0 0 1.8rem;\n    color: #182b63;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.6rem;\n    font-weight: 400;\n    text-align: center;\n    text-transform: uppercase;\n}\n\n.dogoblock-web-app_featured-empty_2RA0I {\n    color: #56648e;\n    text-align: center;\n    font-weight: 700;\n    padding: 2rem 0;\n}\n\n.dogoblock-web-app_featured-grid_3At29 {\n    display: grid;\n    grid-template-columns: repeat(4, 1fr);\n    gap: 1.1rem;\n}\n\n.dogoblock-web-app_featured-card_3hVgO {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    border: 0.3rem solid #182b63;\n    border-radius: 0.85rem;\n    overflow: hidden;\n    background: #1a3aad;\n    color: #ffffff;\n    text-align: left;\n    cursor: pointer;\n    padding: 0;\n    -webkit-box-shadow: 0 0.18rem 0 rgba(24, 43, 99, 0.35);\n            box-shadow: 0 0.18rem 0 rgba(24, 43, 99, 0.35);\n    -webkit-transition: -webkit-transform 130ms ease, -webkit-box-shadow 130ms ease;\n    transition: -webkit-transform 130ms ease, -webkit-box-shadow 130ms ease;\n    transition: transform 130ms ease, box-shadow 130ms ease;\n    transition: transform 130ms ease, box-shadow 130ms ease, -webkit-transform 130ms ease, -webkit-box-shadow 130ms ease;\n}\n\n.dogoblock-web-app_featured-card_3hVgO:hover {\n    -webkit-transform: translateY(-4px);\n        -ms-transform: translateY(-4px);\n            transform: translateY(-4px);\n    -webkit-box-shadow: 0 8px 20px rgba(24, 43, 99, 0.28);\n            box-shadow: 0 8px 20px rgba(24, 43, 99, 0.28);\n}\n\n.dogoblock-web-app_featured-card_3hVgO:active {\n    -webkit-transform: translateY(0);\n        -ms-transform: translateY(0);\n            transform: translateY(0);\n}\n\n.dogoblock-web-app_featured-thumbnail_1W30t {\n    height: 9rem;\n    overflow: hidden;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_featured-thumbnail_1W30t img {\n    width: 100%;\n    height: 100%;\n    -o-object-fit: cover;\n       object-fit: cover;\n    display: block;\n}\n\n.dogoblock-web-app_featured-thumbnail_1W30t>div {\n    width: 100%;\n    height: 100%;\n}\n\n.dogoblock-web-app_featured-card-body_3t-kX {\n    padding: 0.6rem 0.7rem 0.75rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.18rem;\n}\n\n.dogoblock-web-app_featured-card-title_2I_HI {\n    display: block;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.8rem;\n    font-weight: 400;\n    color: #ffffff;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n}\n\n.dogoblock-web-app_featured-card-author_fatHU {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.28rem;\n    font-size: 0.6rem;\n    font-weight: 800;\n    color: rgba(255, 255, 255, 0.75);\n}\n\n.dogoblock-web-app_featured-card-author_fatHU::before {\n    content: \"\";\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 0.52rem;\n    height: 0.52rem;\n    border-radius: 999px;\n    border: 0.1rem solid rgba(255, 255, 255, 0.65);\n}\n\n/* ═══════════════════════════════════════════════════\n   SITE FOOTER\n═══════════════════════════════════════════════════ */\n\n.dogoblock-web-app_site-footer_1iprI {\n    margin-top: auto;\n    background: #182b63;\n    color: #ffffff;\n}\n\n.dogoblock-web-app_footer-inner_2qcat {\n    display: grid;\n    grid-template-columns: auto 1fr 1fr 1.4fr;\n    gap: 2.5rem;\n    -webkit-box-align: start;\n    -webkit-align-items: start;\n        -ms-flex-align: start;\n            align-items: start;\n    width: min(100% - 2rem, 80rem);\n    margin: 0 auto;\n    padding: 3rem 0 2.5rem;\n}\n\n.dogoblock-web-app_footer-brand_Gbx7N {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n}\n\n.dogoblock-web-app_footer-logo_1Vta7 {\n    width: 10rem;\n    height: auto;\n    display: block;\n}\n\n.dogoblock-web-app_footer-links_2GnH_,\n.dogoblock-web-app_footer-lei_2aRPq,\n.dogoblock-web-app_footer-contact_kixSb {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.5rem;\n    font-size: 0.78rem;\n}\n\n.dogoblock-web-app_footer-links_2GnH_ strong,\n.dogoblock-web-app_footer-lei_2aRPq strong,\n.dogoblock-web-app_footer-contact_kixSb strong {\n    display: block;\n    margin-bottom: 0.35rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.8rem;\n    font-weight: 400;\n    letter-spacing: 0.02em;\n    color: #ffffff;\n}\n\n.dogoblock-web-app_footer-links_2GnH_ a,\n.dogoblock-web-app_footer-lei_2aRPq a {\n    color: rgba(255, 255, 255, 0.75);\n    text-decoration: none;\n    font-weight: 600;\n    line-height: 1.4;\n    -webkit-transition: color 120ms ease;\n    transition: color 120ms ease;\n}\n\n.dogoblock-web-app_footer-links_2GnH_ a:hover,\n.dogoblock-web-app_footer-lei_2aRPq a:hover {\n    color: #ffffff;\n    text-decoration: underline;\n}\n\n.dogoblock-web-app_footer-contact_kixSb span {\n    color: rgba(255, 255, 255, 0.75);\n    font-weight: 600;\n    line-height: 1.5;\n}\n\n.dogoblock-web-app_footer-bottom_18YbC {\n    border-top: 1px solid rgba(255, 255, 255, 0.1);\n    text-align: center;\n    padding: 1.1rem 1rem;\n    font-size: 0.68rem;\n    font-weight: 700;\n    color: rgba(255, 255, 255, 0.45);\n    letter-spacing: 0.03em;\n}\n\n/* ── HOME RESPONSIVE ─────────────────────────────── */\n\n@media (max-width: 960px) {\n    .dogoblock-web-app_hero-inner_1BSXF {\n        grid-template-columns: 1fr;\n        min-height: auto;\n    }\n\n    .dogoblock-web-app_hero-copy-new_1-NFP {\n        padding-bottom: 0;\n    }\n\n    .dogoblock-web-app_hero-illustration_Xpfzt {\n        max-width: 55%;\n        margin: 0 auto;\n        padding-top: 1.5rem;\n    }\n\n    .dogoblock-web-app_featured-grid_3At29 {\n        grid-template-columns: repeat(2, 1fr);\n    }\n\n    .dogoblock-web-app_footer-inner_2qcat {\n        grid-template-columns: 1fr 1fr;\n        gap: 2rem;\n    }\n\n    .dogoblock-web-app_footer-brand_Gbx7N {\n        grid-column: 1 / -1;\n    }\n\n    .dogoblock-web-app_footer-lei_2aRPq {\n        grid-column: auto;\n    }\n}\n\n@media (max-width: 620px) {\n    .dogoblock-web-app_hero-title_3vzv9 {\n        font-size: clamp(1.6rem, 6vw, 2.2rem);\n    }\n\n    .dogoblock-web-app_hero-illustration_Xpfzt {\n        max-width: 80%;\n    }\n\n    .dogoblock-web-app_featured-grid_3At29 {\n        grid-template-columns: repeat(2, 1fr);\n        gap: 0.75rem;\n    }\n\n    .dogoblock-web-app_footer-inner_2qcat {\n        grid-template-columns: 1fr;\n    }\n}\n\n/* ═══════════════════════════════════════════════════\n   PROJECT DETAILS PAGE — wireframe-faithful layout\n═══════════════════════════════════════════════════ */\n\n/* Page wrapper */\n\n.dogoblock-web-app_pd-page_KaiaO {\n    width: min(100% - 2rem, 78rem);\n    margin: 0 auto;\n    padding: 1.8rem 0 3.5rem;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n}\n\n.dogoblock-web-app_pd-loading_2yBGM {\n    color: #56648e;\n    font-weight: 700;\n    margin-bottom: 1rem;\n}\n\n/* ── HEADER ─────────────────────────────────────── */\n\n.dogoblock-web-app_pd-header_15sVF {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1.5rem;\n    margin-bottom: 1.5rem;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n}\n\n.dogoblock-web-app_pd-header-left_Ywyhv {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 1rem;\n    min-width: 0;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n/* Project thumbnail in header */\n\n.dogoblock-web-app_pd-thumb-box_2-Fq4 {\n    position: relative;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 5rem;\n    height: 5rem;\n    border: 0.18rem solid #c6d6ff;\n    border-radius: 0.75rem;\n    overflow: hidden;\n    background: #d8e4ff;\n}\n\n.dogoblock-web-app_pd-thumb-img_1KW1w {\n    width: 100%;\n    height: 100%;\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.dogoblock-web-app_pd-thumb-fallback_tB_L1 {\n    width: 100%;\n    height: 100%;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    background: linear-gradient(135deg, #bcc8dd 0 45%, #7e8da8 46% 100%);\n}\n\n.dogoblock-web-app_pd-thumb-fallback_tB_L1 span {\n    color: #d800ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1rem;\n    text-shadow: 0.06rem 0.06rem 0 #182b63;\n}\n\n.dogoblock-web-app_pd-title-group_15Btu {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.15rem;\n    min-width: 0;\n}\n\n.dogoblock-web-app_pd-title_3OX_1 {\n    margin: 0;\n    color: #182b63;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: clamp(1.3rem, 3vw, 2.2rem);\n    font-weight: 400;\n    line-height: 1.1;\n    white-space: nowrap;\n    overflow: hidden;\n    text-overflow: ellipsis;\n}\n\n.dogoblock-web-app_pd-author_3AAnG,\n.dogoblock-web-app_pd-date_cKn04 {\n    margin: 0;\n    color: #56648e;\n    font-size: 0.82rem;\n    font-weight: 600;\n}\n\n/* Right action buttons */\n\n.dogoblock-web-app_pd-header-actions_2py2D {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-align: stretch;\n    -webkit-align-items: stretch;\n        -ms-flex-align: stretch;\n            align-items: stretch;\n    gap: 0.55rem;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n}\n\n.dogoblock-web-app_pd-btn-visibility_1jaCu {\n    min-width: 8rem;\n    min-height: 2rem;\n    padding: 0.35rem 0.8rem;\n    border: 0.12rem solid #c6d6ff;\n    border-radius: 0.45rem;\n    background: #f0f4ff;\n    color: #243f8f;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.72rem;\n    font-weight: 700;\n    text-align: center;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease;\n    transition: background 120ms ease;\n}\n\n.dogoblock-web-app_pd-btn-visibility_1jaCu:hover:not(:disabled) {\n    background: #dde6ff;\n}\n\n.dogoblock-web-app_pd-btn-visibility_1jaCu:disabled {\n    opacity: 0.75;\n    cursor: default;\n}\n\n.dogoblock-web-app_pd-btn-delete_eb3sI {\n    min-width: 8rem;\n    min-height: 2rem;\n    padding: 0.35rem 0.8rem;\n    border: 0.12rem solid #ffc5c5;\n    border-radius: 0.45rem;\n    background: #fff0f0;\n    color: #c02020;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.72rem;\n    font-weight: 700;\n    text-align: center;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease;\n    transition: background 120ms ease;\n}\n\n.dogoblock-web-app_pd-btn-delete_eb3sI:hover {\n    background: #ffdede;\n}\n\n/* ── MAIN GRID ───────────────────────────────────── */\n\n.dogoblock-web-app_pd-main-grid_FNx8H {\n    display: grid;\n    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);\n    gap: 1.5rem;\n    -webkit-box-align: start;\n    -webkit-align-items: start;\n        -ms-flex-align: start;\n            align-items: start;\n    margin-bottom: 2rem;\n}\n\n/* LEFT COLUMN — player */\n\n.dogoblock-web-app_pd-player-col_BxfGo {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0;\n    border: 0.14rem solid #c6d6ff;\n    border-radius: 0.75rem;\n    overflow: hidden;\n    background: #ffffff;\n}\n\n/* Toolbar bar */\n\n.dogoblock-web-app_pd-toolbar_3dhry {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    padding: 0.35rem 0.65rem;\n    background: #f5f7ff;\n    border-bottom: 0.12rem solid #e0e7ff;\n}\n\n.dogoblock-web-app_pd-toolbar-flags_TXL2k {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.45rem;\n}\n\n.dogoblock-web-app_pd-flag-green_1Yb_a,\n.dogoblock-web-app_pd-flag-red_OuNdy {\n    display: inline-block;\n    width: 0.85rem;\n    height: 0.85rem;\n    border-radius: 999px;\n    cursor: pointer;\n}\n\n.dogoblock-web-app_pd-flag-green_1Yb_a {\n    background: #22b455;\n    -webkit-box-shadow: 0 0 0 0.1rem #178a3e;\n            box-shadow: 0 0 0 0.1rem #178a3e;\n}\n\n.dogoblock-web-app_pd-flag-red_OuNdy {\n    background: #e83030;\n    -webkit-box-shadow: 0 0 0 0.1rem #b51616;\n            box-shadow: 0 0 0 0.1rem #b51616;\n}\n\n.dogoblock-web-app_pd-toolbar-right_1SdU2 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n}\n\n.dogoblock-web-app_pd-bar-icon_3WJm_ {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    color: #56648e;\n    font-size: 0.7rem;\n    cursor: pointer;\n    opacity: 0.7;\n    -webkit-transition: opacity 120ms ease;\n    transition: opacity 120ms ease;\n}\n\n.dogoblock-web-app_pd-bar-icon_3WJm_:hover {\n    opacity: 1;\n}\n\n/* Stage */\n\n.dogoblock-web-app_pd-stage_2YPmb {\n    width: 100%;\n    min-height: 21rem;\n    background: #f0f4ff;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: hidden;\n    position: relative;\n}\n\n.dogoblock-web-app_pd-stage_2YPmb [class*=\"stage-wrapper_stage-wrapper\"] {\n    margin: 0 auto;\n}\n\n/* Stats + \"Ver por dentro\" row */\n\n.dogoblock-web-app_pd-stats-row_3md3- {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1rem;\n    padding: 0.65rem 0.85rem;\n    background: #ffffff;\n    border-top: 0.12rem solid #e0e7ff;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n}\n\n.dogoblock-web-app_pd-stats_32ety {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 1.1rem;\n}\n\n.dogoblock-web-app_pd-stat_a_ebm {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    color: #344473;\n    font-size: 0.92rem;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_pd-btn-see-inside_1mD05 {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.4rem;\n    min-height: 2.1rem;\n    padding: 0 1.1rem;\n    border: 0.12rem solid #c6d6ff;\n    border-radius: 0.45rem;\n    background: #f0f4ff;\n    color: #243f8f;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.78rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_pd-btn-see-inside_1mD05:hover {\n    background: #dde6ff;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_pd-btn-see-inside_1mD05:active {\n    -webkit-transform: translateY(0);\n        -ms-transform: translateY(0);\n            transform: translateY(0);\n}\n\n/* RIGHT COLUMN — info textareas */\n\n.dogoblock-web-app_pd-info-col_28UnO {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 1rem;\n}\n\n.dogoblock-web-app_pd-info-section_5wpZ9 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.35rem;\n}\n\n.dogoblock-web-app_pd-info-label_3e4_s {\n    color: #243f8f;\n    font-size: 0.82rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_pd-info-textarea_1VRTO {\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    min-height: 8rem;\n    padding: 0.65rem 0.75rem;\n    border: 0.12rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    background: #f5f7ff;\n    color: #344473;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.88rem;\n    font-weight: 600;\n    line-height: 1.5;\n    resize: vertical;\n    outline: none;\n    -webkit-transition: border-color 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: border-color 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: border-color 120ms ease, box-shadow 120ms ease;\n    transition: border-color 120ms ease, box-shadow 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_pd-info-textarea_1VRTO:focus {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 0.14rem rgba(36, 63, 143, 0.12);\n            box-shadow: 0 0 0 0.14rem rgba(36, 63, 143, 0.12);\n    background: #ffffff;\n}\n\n.dogoblock-web-app_pd-info-textarea_1VRTO[readonly] {\n    background: #eaf0fa;\n    color: #56648e;\n    cursor: default;\n}\n\n/* ── COMMENTS SECTION ────────────────────────────── */\n\n.dogoblock-web-app_pd-comments_3XlQU {\n    padding-top: 0.5rem;\n}\n\n.dogoblock-web-app_pd-comments-title_1bOdq {\n    margin: 0 0 0.85rem;\n    color: #182b63;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 1.05rem;\n    font-weight: 800;\n}\n\n.dogoblock-web-app_pd-comment-composer_3lF9C {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.75rem;\n}\n\n.dogoblock-web-app_pd-comment-avatar_32eUa {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 2.8rem;\n    height: 2.8rem;\n    border: 0.14rem solid #c6d6ff;\n    border-radius: 0.65rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    background: #d8e4ff;\n    color: #56648e;\n}\n\n.dogoblock-web-app_pd-comment-input-wrap_NelRJ {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.55rem;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo {\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    min-height: 4rem;\n    padding: 0.65rem 0.85rem;\n    border: 0.12rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    background: #f5f7ff;\n    color: #344473;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.9rem;\n    font-weight: 600;\n    line-height: 1.4;\n    resize: vertical;\n    outline: none;\n    -webkit-transition: border-color 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: border-color 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: border-color 120ms ease, box-shadow 120ms ease;\n    transition: border-color 120ms ease, box-shadow 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo::-webkit-input-placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo::-moz-placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo:-ms-input-placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo::-ms-input-placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo::placeholder {\n    color: #8d9ec4;\n    font-weight: 500;\n}\n\n.dogoblock-web-app_pd-comment-input_3zPZo:focus {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 0.14rem rgba(36, 63, 143, 0.12);\n            box-shadow: 0 0 0 0.14rem rgba(36, 63, 143, 0.12);\n    background: #ffffff;\n}\n\n.dogoblock-web-app_pd-comment-actions_2XheL {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n}\n\n.dogoblock-web-app_pd-btn-publish_1qnjo,\n.dogoblock-web-app_pd-btn-cancel_3KsTS {\n    min-height: 1.75rem;\n    padding: 0 0.85rem;\n    border-radius: 0.35rem;\n    border: 0;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.72rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n}\n\n.dogoblock-web-app_pd-btn-publish_1qnjo {\n    background: #c6d6ff;\n    color: #182b63;\n}\n\n.dogoblock-web-app_pd-btn-publish_1qnjo:hover {\n    background: #b0c2f5;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_pd-btn-cancel_3KsTS {\n    background: #e8ecf5;\n    color: #56648e;\n}\n\n.dogoblock-web-app_pd-btn-cancel_3KsTS:hover {\n    background: #d7dff0;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* Responsive — single column on smaller screens */\n\n@media (max-width: 860px) {\n    .dogoblock-web-app_pd-main-grid_FNx8H {\n        grid-template-columns: 1fr;\n    }\n\n    .dogoblock-web-app_pd-header_15sVF {\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .dogoblock-web-app_pd-header-actions_2py2D {\n        -webkit-box-orient: horizontal;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: row;\n            -ms-flex-direction: row;\n                flex-direction: row;\n        -webkit-flex-wrap: wrap;\n            -ms-flex-wrap: wrap;\n                flex-wrap: wrap;\n        width: 100%;\n    }\n\n    .dogoblock-web-app_pd-btn-visibility-public_1XRR_,\n    .dogoblock-web-app_pd-btn-visibility-private_2D01B,\n    .dogoblock-web-app_pd-btn-delete_eb3sI {\n        -webkit-box-flex: 1;\n        -webkit-flex: 1;\n            -ms-flex: 1;\n                flex: 1;\n    }\n}\n\n/* ── Visibility badge / button — state-based colours ── */\n\n.dogoblock-web-app_pd-btn-visibility-public_1XRR_,\n.dogoblock-web-app_pd-btn-visibility-private_2D01B {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    min-width: 8rem;\n    min-height: 2rem;\n    padding: 0.35rem 0.9rem;\n    border-radius: 0.45rem;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.72rem;\n    font-weight: 700;\n    text-align: center;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n    border: 0;\n}\n\n.dogoblock-web-app_pd-btn-visibility-public_1XRR_ {\n    background: #22b455;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #178a3e;\n            box-shadow: 0 0.18rem 0 #178a3e;\n}\n\n.dogoblock-web-app_pd-btn-visibility-public_1XRR_:hover {\n    background: #1da04c;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_pd-btn-visibility-private_2D01B {\n    background: #e02020;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #971212;\n            box-shadow: 0 0.18rem 0 #971212;\n}\n\n.dogoblock-web-app_pd-btn-visibility-private_2D01B:hover {\n    background: #c41a1a;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* span version (non-owner, not clickable) */\n\nspan.dogoblock-web-app_pd-btn-visibility-public_1XRR_,\nspan.dogoblock-web-app_pd-btn-visibility-private_2D01B {\n    cursor: default;\n    pointer-events: none;\n    opacity: 0.85;\n}\n\n/* ── Interactive stat buttons (like / fav) ── */\n\n.dogoblock-web-app_pd-stat-btn_2G3OI,\n.dogoblock-web-app_pd-stat-btn-active-like_2k0RH,\n.dogoblock-web-app_pd-stat-btn-active-fav_34SY0 {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    padding: 0.3rem 0.65rem;\n    border: 0.12rem solid transparent;\n    border-radius: 999px;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.88rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, color 120ms ease, -webkit-transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, -webkit-transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, transform 100ms ease, -webkit-transform 100ms ease;\n    background: transparent;\n    color: #344473;\n}\n\n.dogoblock-web-app_pd-stat-btn_2G3OI:hover {\n    background: #eaf0fa;\n    -webkit-transform: scale(1.06);\n        -ms-transform: scale(1.06);\n            transform: scale(1.06);\n}\n\n.dogoblock-web-app_pd-stat-btn-active-like_2k0RH {\n    color: #e02020;\n    background: #ffeaea;\n    border-color: #ffc5c5;\n}\n\n.dogoblock-web-app_pd-stat-btn-active-like_2k0RH:hover {\n    background: #ffd6d6;\n    -webkit-transform: scale(1.06);\n        -ms-transform: scale(1.06);\n            transform: scale(1.06);\n}\n\n.dogoblock-web-app_pd-stat-btn-active-fav_34SY0 {\n    color: #d69800;\n    background: #fff8e5;\n    border-color: #ffe699;\n}\n\n.dogoblock-web-app_pd-stat-btn-active-fav_34SY0:hover {\n    background: #fff2cc;\n    -webkit-transform: scale(1.06);\n        -ms-transform: scale(1.06);\n            transform: scale(1.06);\n}\n\n/* ── Thumbnail overlay (change cover) ── */\n\n.dogoblock-web-app_pd-thumb-overlay_1FiyH {\n    position: absolute;\n    inset: 0;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    border-radius: 0.75rem;\n    background: rgba(0, 0, 0, 0.45);\n    color: #ffffff;\n    opacity: 0;\n    cursor: pointer;\n    -webkit-transition: opacity 160ms ease;\n    transition: opacity 160ms ease;\n}\n\n.dogoblock-web-app_pd-thumb-box_2-Fq4:hover .dogoblock-web-app_pd-thumb-overlay_1FiyH {\n    opacity: 1;\n}\n\n/* ── Save details button ── */\n\n.dogoblock-web-app_pd-btn-save-details_RNirf,\n.dogoblock-web-app_pd-btn-save-details-done_k0fD4 {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.4rem;\n    min-height: 2.1rem;\n    padding: 0 1.1rem;\n    border: 0;\n    border-radius: 0.45rem;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.78rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, -webkit-transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease;\n    transition: background 120ms ease, transform 120ms ease, -webkit-transform 120ms ease;\n    -webkit-align-self: flex-start;\n        -ms-flex-item-align: start;\n            align-self: flex-start;\n    margin-top: 0.35rem;\n}\n\n.dogoblock-web-app_pd-btn-save-details_RNirf {\n    background: #243f8f;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #182b63;\n            box-shadow: 0 0.18rem 0 #182b63;\n}\n\n.dogoblock-web-app_pd-btn-save-details_RNirf:hover:not(:disabled) {\n    background: #1b3070;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n.dogoblock-web-app_pd-btn-save-details_RNirf:disabled {\n    opacity: 0.65;\n    cursor: default;\n}\n\n.dogoblock-web-app_pd-btn-save-details-done_k0fD4 {\n    background: #22b455;\n    color: #ffffff;\n    -webkit-box-shadow: 0 0.18rem 0 #178a3e;\n            box-shadow: 0 0.18rem 0 #178a3e;\n}\n\n/* ── Comment avatar initials ── */\n\n.dogoblock-web-app_pd-comment-avatar-initials_1IO8e {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    width: 100%;\n    height: 100%;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.9rem;\n    color: #56648e;\n}\n\n/* ── Comment list ── */\n\n.dogoblock-web-app_pd-comment-list_27QY8 {\n    list-style: none;\n    margin: 1rem 0 0;\n    padding: 0;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.75rem;\n}\n\n.dogoblock-web-app_pd-comment-item_9DLQt {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.65rem;\n    padding: 0.75rem 0.9rem;\n    border: 0.12rem solid #e0e7ff;\n    border-radius: 0.65rem;\n    background: #f9fbff;\n    position: relative;\n}\n\n.dogoblock-web-app_pd-comment-item-avatar_3j-Br {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    width: 2rem;\n    height: 2rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    color: #8d9ec4;\n}\n\n.dogoblock-web-app_pd-comment-item-body_3-T6S {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    min-width: 0;\n}\n\n.dogoblock-web-app_pd-comment-item-author_1pVLK {\n    display: block;\n    font-size: 0.9rem;\n    font-weight: 800;\n    color: #243f8f;\n    margin-bottom: 0.25rem;\n}\n\n.dogoblock-web-app_pd-comment-item-author-link_39xdr {\n    display: block;\n    border: none;\n    background: transparent;\n    padding: 0;\n    font-family: inherit;\n    font-size: 0.9rem;\n    font-weight: 800;\n    color: #243f8f;\n    margin-bottom: 0.25rem;\n    cursor: pointer;\n    text-align: left;\n    text-decoration: underline;\n    text-underline-offset: 2px;\n    -webkit-text-decoration-color: transparent;\n            text-decoration-color: transparent;\n    -webkit-transition: color 0.15s ease, -webkit-text-decoration-color 0.15s ease;\n    transition: color 0.15s ease, -webkit-text-decoration-color 0.15s ease;\n    transition: text-decoration-color 0.15s ease, color 0.15s ease;\n    transition: text-decoration-color 0.15s ease, color 0.15s ease, -webkit-text-decoration-color 0.15s ease;\n}\n\n.dogoblock-web-app_pd-comment-item-author-link_39xdr:hover {\n    color: #7e55d8;\n    -webkit-text-decoration-color: #7e55d8;\n            text-decoration-color: #7e55d8;\n}\n\n.dogoblock-web-app_pd-comment-item-text_1Ll3B {\n    margin: 0;\n    font-size: 0.88rem;\n    font-weight: 600;\n    color: #344473;\n    line-height: 1.5;\n    word-break: break-word;\n}\n\n.dogoblock-web-app_pd-comment-item-delete_kSpog {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    width: 1.6rem;\n    height: 1.6rem;\n    border: 0;\n    border-radius: 0.35rem;\n    background: transparent;\n    color: #aab0c4;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, color 120ms ease;\n    transition: background 120ms ease, color 120ms ease;\n}\n\n.dogoblock-web-app_pd-comment-item-delete_kSpog:hover {\n    background: #ffe7e7;\n    color: #e02020;\n}\n\n.dogoblock-web-app_pd-comment-empty_1I3-k {\n    margin: 1rem 0 0;\n    color: #8d9ec4;\n    font-size: 0.85rem;\n    font-weight: 600;\n}\n\n/* ── Publish button disabled state ── */\n\n.dogoblock-web-app_pd-btn-publish_1qnjo:disabled {\n    opacity: 0.55;\n    cursor: default;\n}\n\n/* ── Reply button (inline, below comment text) ── */\n\n.dogoblock-web-app_pd-comment-reply-btn_3Lyzg {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.28rem;\n    margin-top: 0.4rem;\n    padding: 0.18rem 0.55rem;\n    border: 0.1rem solid #c6d6ff;\n    border-radius: 999px;\n    background: transparent;\n    color: #56648e;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 0.8rem;\n    font-weight: 700;\n    cursor: pointer;\n    -webkit-transition: background 120ms ease, color 120ms ease, -webkit-transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, -webkit-transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, transform 100ms ease;\n    transition: background 120ms ease, color 120ms ease, transform 100ms ease, -webkit-transform 100ms ease;\n}\n\n.dogoblock-web-app_pd-comment-reply-btn_3Lyzg:hover {\n    background: #e8f0ff;\n    color: #182b63;\n    -webkit-transform: translateY(-1px);\n        -ms-transform: translateY(-1px);\n            transform: translateY(-1px);\n}\n\n/* ── Inline reply composer ── */\n\n.dogoblock-web-app_pd-reply-composer_1PY6w {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.55rem;\n    margin-top: 0.65rem;\n    padding: 0.65rem 0.75rem;\n    background: #f0f5ff;\n    border: 0.1rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    -webkit-animation: dogoblock-web-app_replyFadeIn_flhdW 160ms ease;\n            animation: dogoblock-web-app_replyFadeIn_flhdW 160ms ease;\n}\n\n@-webkit-keyframes dogoblock-web-app_replyFadeIn_flhdW {\n    from { opacity: 0; -webkit-transform: translateY(-4px); transform: translateY(-4px); }\n    to   { opacity: 1; -webkit-transform: translateY(0); transform: translateY(0); }\n}\n\n@keyframes dogoblock-web-app_replyFadeIn_flhdW {\n    from { opacity: 0; -webkit-transform: translateY(-4px); transform: translateY(-4px); }\n    to   { opacity: 1; -webkit-transform: translateY(0); transform: translateY(0); }\n}\n\n/* ── Threaded replies list ── */\n\n.dogoblock-web-app_pd-reply-list_1RzXI {\n    list-style: none;\n    margin: 0.65rem 0 0 2.2rem;\n    padding: 0;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.45rem;\n    border-left: 0.22rem solid #c6d6ff;\n    padding-left: 0.75rem;\n}\n\n.dogoblock-web-app_pd-reply-item_2r86P {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.5rem;\n    padding: 0.5rem 0.7rem;\n    border: 0.1rem solid #e8eeff;\n    border-radius: 0.5rem;\n    background: #ffffff;\n    position: relative;\n}\n\n/* ── Toast container ─────────────────────────────────────────────────────── */\n\n.dogoblock-web-app_toast-container_3681H {\n    position: fixed;\n    bottom: 1.5rem;\n    right: 1.5rem;\n    z-index: 9999;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: reverse;\n    -webkit-flex-direction: column-reverse;\n        -ms-flex-direction: column-reverse;\n            flex-direction: column-reverse;\n    gap: 0.5rem;\n    pointer-events: none;\n}\n\n.dogoblock-web-app_toast-container_3681H > * {\n    pointer-events: auto;\n}\n\n@media (max-width: 48rem) {\n    .dogoblock-web-app_toast-container_3681H {\n        bottom: 1rem;\n        right: 0.75rem;\n        left: 0.75rem;\n    }\n}\n\n/* ─── Forgot Password & Public Profile Styles ──────────────────────────────── */\n\n.dogoblock-web-app_forgot-password-row_2uwgY {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    margin: -0.35rem 0 0.85rem;\n}\n\n.dogoblock-web-app_success-box_3icZ5 {\n    padding: 1rem;\n    border-radius: 0.55rem;\n    background: #e8f5e9;\n    color: #2e7d32;\n    font-weight: 700;\n    font-size: 0.95rem;\n    line-height: 1.4;\n    text-align: center;\n}\n\n.dogoblock-web-app_author-link_PZTpH {\n    border: none;\n    background: transparent;\n    padding: 0;\n    color: inherit;\n    font: inherit;\n    font-weight: 800;\n    cursor: pointer;\n    text-decoration: underline;\n    text-underline-offset: 2px;\n}\n\n.dogoblock-web-app_author-link_PZTpH:hover {\n    color: #243f8f;\n}\n\n.dogoblock-web-app_public-profile-page_1Cr0u {\n    max-width: 64rem;\n}\n\n.dogoblock-web-app_public-profile-header_1LMjz {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 1.75rem;\n    margin-bottom: 2rem;\n    padding: 2rem;\n}\n\n.dogoblock-web-app_public-profile-avatar_3QxQA {\n    width: 6.5rem;\n    height: 6.5rem;\n    border-radius: 50%;\n    background: #243f8f;\n    color: #ffffff;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 2.2rem;\n    overflow: hidden;\n    -webkit-flex-shrink: 0;\n        -ms-flex-negative: 0;\n            flex-shrink: 0;\n    -webkit-box-shadow: 0 0.4rem 0 #182b63;\n            box-shadow: 0 0.4rem 0 #182b63;\n}\n\n.dogoblock-web-app_public-profile-avatar_3QxQA img {\n    width: 100%;\n    height: 100%;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.dogoblock-web-app_public-profile-info_1DbDk {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    gap: 0.4rem;\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n}\n\n.dogoblock-web-app_public-profile-name_2MKE8 {\n    margin: 0;\n    font-size: 1.8rem;\n    color: #243f8f;\n    line-height: 1.1;\n}\n\n.dogoblock-web-app_public-profile-username_987Nm {\n    font-size: 1.05rem;\n    font-weight: 800;\n    color: #7e55d8;\n}\n\n.dogoblock-web-app_public-profile-bio_1_c2s {\n    margin: 0.5rem 0 0;\n    color: #344473;\n    font-size: 0.98rem;\n    line-height: 1.5;\n    font-weight: 600;\n}\n\n.dogoblock-web-app_public-profile-working_Od1ZL {\n    margin: 0.25rem 0 0;\n    color: #56648e;\n    font-size: 0.9rem;\n}\n\n.dogoblock-web-app_public-profile-stats_CkAnG {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    gap: 1.5rem;\n    margin-top: 0.85rem;\n    padding-top: 0.85rem;\n    border-top: 1px solid #e0e7ff;\n}\n\n.dogoblock-web-app_public-profile-stat_2cnC- {\n    font-size: 0.92rem;\n    color: #344473;\n    font-weight: 700;\n}\n\n.dogoblock-web-app_public-profile-stat_2cnC- strong {\n    color: #243f8f;\n    font-size: 1.15rem;\n}\n", ""]);
 
 // exports
 exports.locals = {
@@ -599,6 +497,8 @@ exports.locals = {
 	"navBtnSair": "dogoblock-web-app_nav-btn-sair_2e95R",
 	"nav-btn-app": "dogoblock-web-app_nav-btn-app_Re9qk",
 	"navBtnApp": "dogoblock-web-app_nav-btn-app_Re9qk",
+	"nav-login": "dogoblock-web-app_nav-login_2XQAE",
+	"navLogin": "dogoblock-web-app_nav-login_2XQAE",
 	"nav-btn-user": "dogoblock-web-app_nav-btn-user_2a2-x",
 	"navBtnUser": "dogoblock-web-app_nav-btn-user_2a2-x",
 	"nav-user-icon-btn": "dogoblock-web-app_nav-user-icon-btn_1M-Tc",
@@ -824,7 +724,133 @@ module.exports = __webpack_require__.p + "static/assets/6ab57785fe92515fe2b80206
 
 /***/ }),
 
-/***/ 2160:
+/***/ 2149:
+/***/ (function(module, exports, __webpack_require__) {
+
+exports = module.exports = __webpack_require__(21)(false);
+// imports
+
+
+// module
+exports.push([module.i, ".registration-onboarding_steps_3rCuB {\n    display: grid;\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 0.35rem;\n    list-style: none;\n    margin: 0 0 1.25rem;\n    padding: 0;\n}\n\n.registration-onboarding_steps_3rCuB li {\n    padding: 0.5rem 0.2rem;\n    border-bottom: 0.2rem solid #d7e0f5;\n    color: #4d5d88;\n    text-align: center;\n    font-size: 0.75rem;\n    font-weight: 700;\n}\n\n.registration-onboarding_steps_3rCuB [aria-current=\"step\"] {\n    border-color: #243f8f;\n    color: #243f8f;\n    background: #edf2ff;\n}\n\n.registration-onboarding_step-title_1hPG- {\n    margin: 0 0 1rem;\n    color: #243f8f;\n    font-size: 1rem;\n}\n\n.registration-onboarding_fields_2y0g7 {\n    margin: 0;\n    padding: 0;\n    border: 0;\n    min-width: 0;\n}\n\n.registration-onboarding_actions_LWPWO {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.65rem;\n    margin-top: 0.2rem;\n}\n\n.registration-onboarding_actions_LWPWO button {\n    min-height: 2.75rem;\n}\n\n.registration-onboarding_actions_LWPWO button:disabled,\n.registration-onboarding_actions_LWPWO ~ p button:disabled {\n    opacity: 0.65;\n    cursor: default;\n    -webkit-transform: none;\n        -ms-transform: none;\n            transform: none;\n}\n\n.registration-onboarding_change-email_26jVz {\n    display: inline-block;\n    margin: 0 0 0.8rem;\n}\n\n.registration-onboarding_hint_3gCOJ {\n    margin: 0 0 0.8rem;\n    color: #344473;\n    font-size: 0.82rem;\n    line-height: 1.5;\n    overflow-wrap: anywhere;\n}\n", ""]);
+
+// exports
+exports.locals = {
+	"steps": "registration-onboarding_steps_3rCuB",
+	"step-title": "registration-onboarding_step-title_1hPG-",
+	"stepTitle": "registration-onboarding_step-title_1hPG-",
+	"fields": "registration-onboarding_fields_2y0g7",
+	"actions": "registration-onboarding_actions_LWPWO",
+	"change-email": "registration-onboarding_change-email_26jVz",
+	"changeEmail": "registration-onboarding_change-email_26jVz",
+	"hint": "registration-onboarding_hint_3gCOJ"
+};
+
+/***/ }),
+
+/***/ 2150:
+/***/ (function(module, exports, __webpack_require__) {
+
+exports = module.exports = __webpack_require__(21)(false);
+// imports
+
+
+// module
+exports.push([module.i, ".project-page_page_1Wbb7 {\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    color: #182b63;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n}\n\n.project-page_panel_2Q9q6 {\n    width: 100%;\n}\n\n.project-page_header_3kFLm {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 1.25rem;\n    margin-bottom: 1rem;\n}\n\n.project-page_thumbnail_2k3iF,\n.project-page_thumbnailPlaceholder_3SgYt {\n    width: 5.25rem;\n    height: 5.25rem;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    overflow: hidden;\n    border: 0.18rem solid #182b63;\n    border-radius: 0.75rem;\n    background: #d8e4ff;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n}\n\n.project-page_thumbnail_2k3iF {\n    display: block;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.project-page_thumbnailWrap_36kdU {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    gap: 0.45rem;\n}\n\n.project-page_coverInput_B94Bd {\n    display: none;\n}\n\n.project-page_coverButton_Fa8rm,\n.project-page_titleEditButton_1fEXY {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 0.3rem;\n    border: 0;\n    border-radius: 0.42rem;\n    padding: 0.45rem 0.65rem;\n    color: #ffffff;\n    background: #243f8f;\n    -webkit-box-shadow: 0 0.18rem 0 #182b63;\n            box-shadow: 0 0.18rem 0 #182b63;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.55rem;\n    line-height: 1;\n    cursor: pointer;\n}\n\n.project-page_coverButton_Fa8rm:disabled {\n    cursor: default;\n    opacity: 0.65;\n}\n\n.project-page_thumbnailPlaceholder_3SgYt {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    color: #d800ff;\n    background:\n        radial-gradient(circle at 82% 12%, #ff8a1d 0 12%, transparent 13%),\n        linear-gradient(135deg, #bcc8dd 0 45%, #7e8da8 46% 100%);\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.6rem;\n    text-shadow: 0.08rem 0.08rem 0 #182b63;\n}\n\n.project-page_meta_2vh4S {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    min-width: 0;\n}\n\n.project-page_title_1ioNB {\n    margin: 0;\n    overflow: hidden;\n    color: #243f8f;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: clamp(1.8rem, 3vw, 3rem);\n    font-weight: 400;\n    letter-spacing: 0;\n    line-height: 1.05;\n    text-overflow: ellipsis;\n    white-space: nowrap;\n}\n\n.project-page_titleRow_lshee {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.7rem;\n    min-width: 0;\n}\n\n.project-page_titleEditButton_1fEXY {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    color: #243f8f;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.18rem 0 #c6d6ff;\n            box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.18rem 0 #c6d6ff;\n}\n\n.project-page_titleEditRow_SzVYH {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.5rem;\n}\n\n.project-page_titleInput_11LDv {\n    min-width: min(26rem, 100%);\n    border: 0.13rem solid #d7e0f5;\n    border-radius: 0.55rem;\n    padding: 0.5rem 0.65rem;\n    color: #243f8f;\n    background: #ffffff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 1.25rem;\n    line-height: 1.1;\n    outline: none;\n}\n\n.project-page_titleInput_11LDv:focus {\n    border-color: #7e55d8;\n    -webkit-box-shadow: 0 0 0 0.2rem rgba(126, 85, 216, 0.15);\n            box-shadow: 0 0 0 0.2rem rgba(126, 85, 216, 0.15);\n}\n\n.project-page_authorRow_hCaxE {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n    margin-top: 0.35rem;\n    color: #56648e;\n    font-size: 0.95rem;\n    font-weight: 700;\n}\n\n.project-page_avatar_1IJtx,\n.project-page_commentAvatar_VbgXq {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: hidden;\n    color: #ffffff;\n    background: #7e55d8;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n}\n\n.project-page_avatar_1IJtx {\n    width: 1.85rem;\n    height: 1.85rem;\n    border-radius: 0.5rem;\n    font-size: 0.78rem;\n}\n\n.project-page_authorName_2ztee strong {\n    color: #7e55d8;\n}\n\n.project-page_dateLine_1vSTc {\n    margin-top: 0.35rem;\n    color: #56648e;\n    font-size: 0.82rem;\n    font-weight: 700;\n}\n\n.project-page_visibilityBadge_1tzjs {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    margin-top: 0.7rem;\n    border-radius: 999px;\n    padding: 0.3rem 0.75rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.58rem;\n    font-weight: 400;\n    line-height: 1;\n    text-transform: uppercase;\n}\n\n.project-page_badgeIcon_2mjY2,\n.project-page_buttonIcon_1X05D,\n.project-page_metricIcon_21pgh,\n.project-page_lowerHeaderIcon_nAxp7 {\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    stroke-width: 2.5;\n}\n\n.project-page_badgeIcon_2mjY2 {\n    width: 0.78rem;\n    height: 0.78rem;\n}\n\n.project-page_buttonIcon_1X05D {\n    width: 1rem;\n    height: 1rem;\n}\n\n.project-page_metricIcon_21pgh,\n.project-page_lowerHeaderIcon_nAxp7 {\n    width: 1.05rem;\n    height: 1.05rem;\n}\n\n.project-page_badgePublic_3hLam {\n    color: #0d6a2d;\n    background: #dff8e7;\n}\n\n.project-page_badgeUnlisted_1afrX {\n    color: #835600;\n    background: #fff1c6;\n}\n\n.project-page_badgePrivate_3RUiz {\n    color: #8d1111;\n    background: #ffe0e0;\n}\n\n.project-page_actionBar_DZpl2 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.65rem;\n    margin: 1.1rem 0 1.35rem;\n}\n\n.project-page_statBtn_2hEla,\n.project-page_remixBtn_-D20-,\n.project-page_editorLink_11Wot {\n    min-height: 2.15rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 0.35rem;\n    border: 0;\n    border-radius: 0.45rem;\n    padding: 0 0.85rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.62rem;\n    font-weight: 400;\n    letter-spacing: 0;\n    line-height: 1;\n    text-decoration: none;\n    text-transform: uppercase;\n    cursor: pointer;\n    -webkit-transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease;\n    transition: transform 120ms ease, box-shadow 120ms ease, -webkit-transform 120ms ease, -webkit-box-shadow 120ms ease;\n}\n\n.project-page_statBtn_2hEla {\n    color: #243f8f;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n            box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n}\n\n.project-page_editorLink_11Wot,\n.project-page_remixBtn_-D20- {\n    color: #ffffff;\n    background: #243f8f;\n    -webkit-box-shadow: 0 0.2rem 0 #182b63;\n            box-shadow: 0 0.2rem 0 #182b63;\n}\n\n.project-page_statBtn_2hEla:hover:not(:disabled),\n.project-page_remixBtn_-D20-:hover:not(:disabled),\n.project-page_editorLink_11Wot:hover {\n    -webkit-transform: translateY(-0.08rem);\n        -ms-transform: translateY(-0.08rem);\n            transform: translateY(-0.08rem);\n}\n\n.project-page_statBtn_2hEla:active:not(:disabled),\n.project-page_remixBtn_-D20-:active:not(:disabled),\n.project-page_editorLink_11Wot:active {\n    -webkit-transform: translateY(0.05rem);\n        -ms-transform: translateY(0.05rem);\n            transform: translateY(0.05rem);\n}\n\n.project-page_statBtn_2hEla:disabled {\n    cursor: default;\n    opacity: 0.55;\n}\n\n.project-page_statBtnLiked_1KFkd {\n    color: #ffffff;\n    background: #ff2b2b;\n    -webkit-box-shadow: 0 0.2rem 0 #b51616;\n            box-shadow: 0 0.2rem 0 #b51616;\n}\n\n.project-page_statBtnFavorited_2nsH0 {\n    color: #182b63;\n    background: #ffd84d;\n    -webkit-box-shadow: 0 0.2rem 0 #d6a900;\n            box-shadow: 0 0.2rem 0 #d6a900;\n}\n\n.project-page_deleteProjectBtn_1_P5H {\n    color: #ffffff;\n    background: #ff2b2b;\n    -webkit-box-shadow: 0 0.2rem 0 #b51616;\n            box-shadow: 0 0.2rem 0 #b51616;\n}\n\n.project-page_viewStat_1nEPM {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.3rem;\n    color: #56648e;\n    font-size: 1rem;\n    font-weight: 800;\n}\n\n.project-page_tabs_hgF9n {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n    margin-bottom: 1rem;\n}\n\n.project-page_tab_1DiCC {\n    min-height: 2.1rem;\n    border: 0;\n    border-radius: 999px;\n    padding: 0 0.95rem;\n    color: #243f8f;\n    background: #e7efff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.62rem;\n    font-weight: 400;\n    cursor: pointer;\n}\n\n.project-page_tabActive_1hzjj {\n    color: #ffffff;\n    background: #ff7a1a;\n}\n\n.project-page_body_C8AKw {\n    display: grid;\n    gap: 1rem;\n}\n\n.project-page_mainGrid_1I9rQ {\n    display: grid;\n    grid-template-columns: minmax(22rem, 32rem) minmax(20rem, 1fr);\n    gap: 1.35rem;\n    -webkit-box-align: start;\n    -webkit-align-items: start;\n        -ms-flex-align: start;\n            align-items: start;\n}\n\n.project-page_playerColumn_iZODB,\n.project-page_infoColumn_t5rZ6 {\n    min-width: 0;\n}\n\n.project-page_playerFrame_2rQly {\n    width: 100%;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    overflow: auto;\n    border-radius: 0.8rem;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n}\n\n.project-page_playerFrame_2rQly > img {\n    width: 100%;\n    display: block;\n}\n\n.project-page_playerFrame_2rQly [class*=\"stage-wrapper_stage-wrapper\"] {\n    margin: 0 auto;\n}\n\n.project-page_playerFallback_10Pka {\n    color: #d800ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 2rem;\n    text-shadow: 0.12rem 0.12rem 0 #182b63;\n}\n\n.project-page_lowerBand_1kVWh {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr) minmax(16rem, 22rem);\n    gap: 2.5rem;\n    margin: 2rem calc((100vw - min(100vw, 79rem)) / -2) -3rem;\n    padding: 2.2rem max(1rem, calc((100vw - 79rem) / 2)) 3rem;\n    background: #eaf2ff;\n}\n\n.project-page_lowerHeader_2fXDr {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: justify;\n    -webkit-justify-content: space-between;\n        -ms-flex-pack: justify;\n            justify-content: space-between;\n    gap: 0.75rem;\n    margin-bottom: 1rem;\n}\n\n.project-page_lowerHeader_2fXDr h2 {\n    margin: 0;\n    color: #243f8f;\n    font-size: 1.18rem;\n    font-weight: 800;\n}\n\n.project-page_lowerHeader_2fXDr span {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    color: #7e55d8;\n    font-weight: 800;\n}\n\n.project-page_remixPlaceholder_bhMmA {\n    height: 9.4rem;\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    overflow: hidden;\n    border: 0.18rem solid #c6d6ff;\n    border-radius: 0.65rem;\n    color: #d800ff;\n    background: #d8e4ff;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    text-shadow: 0.08rem 0.08rem 0 #182b63;\n}\n\n.project-page_remixPlaceholder_bhMmA img {\n    width: 100%;\n    height: 100%;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.project-page_section_2WswC,\n.project-page_commentBubble_1zoUg,\n.project-page_commentInput_3W8bO,\n.project-page_loginPrompt_3uGQJ,\n.project-page_noComments_lfEVZ {\n    border: 0.12rem solid #d7e0f5;\n    border-radius: 0.75rem;\n    background: #eaf2ff;\n}\n\n.project-page_section_2WswC {\n    margin-bottom: 1rem;\n    padding: 1rem;\n}\n\n.project-page_sectionTitle_3FVsa {\n    margin: 0 0 0.65rem;\n    color: #243f8f;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-size: 1.08rem;\n    font-weight: 800;\n}\n\n.project-page_sectionText_rXaIH,\n.project-page_emptyText_2HTQR {\n    margin: 0;\n    color: #344473;\n    font-size: 1rem;\n    font-weight: 600;\n    line-height: 1.5;\n    white-space: pre-wrap;\n    word-break: break-word;\n}\n\n.project-page_emptyText_2HTQR {\n    color: #7280a8;\n}\n\n.project-page_editBar_2hbQJ {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.55rem;\n    margin-bottom: 1rem;\n    color: #56648e;\n    font-weight: 800;\n}\n\n.project-page_visibilitySelect_3a5Bg,\n.project-page_editArea_3SHT2,\n.project-page_commentInputField_2IaoT,\n.project-page_replyInputField_3d7f_ {\n    border: 0.14rem solid #c6d6ff;\n    border-radius: 0.55rem;\n    color: #182b63;\n    background: #ffffff;\n    font-family: \"Montserrat\", \"Helvetica Neue\", Helvetica, Arial, sans-serif;\n    font-weight: 700;\n    outline: none;\n}\n\n.project-page_visibilitySelect_3a5Bg {\n    min-height: 2.35rem;\n    padding: 0 0.7rem;\n}\n\n.project-page_editArea_3SHT2,\n.project-page_commentInputField_2IaoT,\n.project-page_replyInputField_3d7f_ {\n    width: 100%;\n    -webkit-box-sizing: border-box;\n            box-sizing: border-box;\n    padding: 0.75rem;\n    font-size: 0.95rem;\n    line-height: 1.45;\n    resize: vertical;\n}\n\n.project-page_visibilitySelect_3a5Bg:focus,\n.project-page_editArea_3SHT2:focus,\n.project-page_commentInputField_2IaoT:focus,\n.project-page_replyInputField_3d7f_:focus {\n    border-color: #243f8f;\n    -webkit-box-shadow: 0 0 0 0.16rem rgba(36, 63, 143, 0.12);\n            box-shadow: 0 0 0 0.16rem rgba(36, 63, 143, 0.12);\n}\n\n.project-page_saveRow_1Htd2 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.65rem;\n    margin-top: 0.75rem;\n}\n\n.project-page_editBtn_2P_Oq,\n.project-page_saveBtn_2UXdt,\n.project-page_cancelBtn_16Ezz,\n.project-page_loadMoreBtn_2hGBH,\n.project-page_commentSubmitBtn_34U5K,\n.project-page_commentReplyBtn_1maxA,\n.project-page_replyCancelBtn_3d2ZC,\n.project-page_replySubmitBtn_1k3mB {\n    min-height: 2.15rem;\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 0.35rem;\n    border: 0;\n    border-radius: 0.45rem;\n    padding: 0 0.85rem;\n    font-family: \"Bungee\", \"Montserrat\", sans-serif;\n    font-size: 0.62rem;\n    font-weight: 400;\n    line-height: 1;\n    text-transform: uppercase;\n    cursor: pointer;\n}\n\n.project-page_editBtn_2P_Oq,\n.project-page_cancelBtn_16Ezz,\n.project-page_loadMoreBtn_2hGBH,\n.project-page_commentReplyBtn_1maxA,\n.project-page_replyCancelBtn_3d2ZC {\n    color: #243f8f;\n    background: #ffffff;\n    -webkit-box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n            box-shadow: inset 0 0 0 0.12rem #d7e0f5, 0 0.2rem 0 #c6d6ff;\n}\n\n.project-page_saveBtn_2UXdt,\n.project-page_commentSubmitBtn_34U5K,\n.project-page_replySubmitBtn_1k3mB {\n    color: #ffffff;\n    background: #243f8f;\n    -webkit-box-shadow: 0 0.2rem 0 #182b63;\n            box-shadow: 0 0.2rem 0 #182b63;\n}\n\n.project-page_editBtn_2P_Oq {\n    margin-top: 0.75rem;\n}\n\n.project-page_commentInput_3W8bO {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr) auto;\n    gap: 0.65rem;\n    margin-bottom: 1rem;\n    padding: 0.75rem;\n}\n\n.project-page_commentSubmitBtn_34U5K {\n    -webkit-align-self: end;\n        -ms-flex-item-align: end;\n            align-self: end;\n    min-width: 2.65rem;\n    padding: 0 0.7rem;\n}\n\n.project-page_commentList_1RCq7 {\n    display: grid;\n    gap: 0.85rem;\n}\n\n.project-page_comment_1GL26 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: start;\n    -webkit-align-items: flex-start;\n        -ms-flex-align: start;\n            align-items: flex-start;\n    gap: 0.65rem;\n}\n\n.project-page_commentReply_1XENR {\n    margin-top: 0.75rem;\n    gap: 0.5rem;\n}\n\n.project-page_commentReply_1XENR .project-page_commentAvatar_VbgXq {\n    width: 1.8rem;\n    height: 1.8rem;\n    border-radius: 0.5rem;\n    font-size: 0.65rem;\n}\n\n.project-page_commentAvatar_VbgXq {\n    width: 2.35rem;\n    height: 2.35rem;\n    -webkit-box-flex: 0;\n    -webkit-flex: 0 0 auto;\n        -ms-flex: 0 0 auto;\n            flex: 0 0 auto;\n    border-radius: 0.65rem;\n    font-size: 0.8rem;\n}\n\n.project-page_commentAvatar_VbgXq img {\n    width: 100%;\n    height: 100%;\n    -o-object-fit: cover;\n       object-fit: cover;\n}\n\n.project-page_commentBubble_1zoUg {\n    -webkit-box-flex: 1;\n    -webkit-flex: 1;\n        -ms-flex: 1;\n            flex: 1;\n    padding: 0.8rem;\n}\n\n.project-page_commentHeader_3R5J5 {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.5rem;\n    margin-bottom: 0.4rem;\n}\n\n.project-page_commentAuthor_2v59M {\n    color: #243f8f;\n    font-weight: 800;\n}\n\n.project-page_commentDate_24PA1 {\n    color: #56648e;\n    font-size: 0.78rem;\n    font-weight: 700;\n}\n\n.project-page_commentDeleteBtn_3h4Eb {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    margin-left: auto;\n    border: 0;\n    border-radius: 0.35rem;\n    color: #8d1111;\n    background: #ffe0e0;\n    cursor: pointer;\n}\n\n.project-page_commentContent_14yaH {\n    color: #344473;\n    font-size: 0.95rem;\n    font-weight: 600;\n    line-height: 1.45;\n    white-space: pre-wrap;\n    word-break: break-word;\n}\n\n.project-page_commentLink_lzqAC {\n    color: #243f8f;\n    font-weight: 800;\n    text-decoration: underline;\n    text-decoration-thickness: 0.12rem;\n    text-underline-offset: 0.16rem;\n}\n\n.project-page_commentLink_lzqAC:hover,\n.project-page_commentLink_lzqAC:focus {\n    color: #7e55d8;\n}\n\n.project-page_commentActions_3JW2k {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.5rem;\n    margin-top: 0.55rem;\n}\n\n.project-page_commentReplyBtn_1maxA {\n    min-height: 1.75rem;\n    padding: 0 0.6rem;\n    font-size: 0.52rem;\n}\n\n.project-page_replyInput_22svb {\n    margin-top: 0.75rem;\n    border-top: 0.12rem solid #d7e0f5;\n    padding-top: 0.75rem;\n}\n\n.project-page_replyInputField_3d7f_ {\n    min-height: 4.25rem;\n    font-size: 0.9rem;\n}\n\n.project-page_replyActions_q0-4D {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-pack: end;\n    -webkit-justify-content: flex-end;\n        -ms-flex-pack: end;\n            justify-content: flex-end;\n    -webkit-flex-wrap: wrap;\n        -ms-flex-wrap: wrap;\n            flex-wrap: wrap;\n    gap: 0.5rem;\n    margin-top: 0.55rem;\n}\n\n.project-page_replyCancelBtn_3d2ZC,\n.project-page_replySubmitBtn_1k3mB {\n    min-height: 1.9rem;\n    padding: 0 0.7rem;\n    font-size: 0.55rem;\n}\n\n.project-page_replySubmitBtn_1k3mB:disabled {\n    cursor: default;\n    opacity: 0.55;\n}\n\n.project-page_replyList_1KEKp {\n    margin-top: 0.8rem;\n    border-left: 0.18rem solid #c6d6ff;\n    padding-left: 0.75rem;\n}\n\n.project-page_replyList_1KEKp .project-page_commentBubble_1zoUg {\n    padding: 0.65rem;\n    background: #ffffff;\n}\n\n.project-page_loginPrompt_3uGQJ,\n.project-page_noComments_lfEVZ {\n    padding: 1rem;\n    color: #56648e;\n    font-weight: 800;\n    text-align: center;\n}\n\n.project-page_loadMoreBtn_2hGBH {\n    width: 100%;\n    margin-top: 1rem;\n}\n\n.project-page_remixBadge_u69PK {\n    display: -webkit-inline-box;\n    display: -webkit-inline-flex;\n    display: -ms-inline-flexbox;\n    display: inline-flex;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    gap: 0.35rem;\n    color: #7e55d8;\n    font-weight: 800;\n    text-decoration: none;\n}\n\n.project-page_loadingWrap_HicOB {\n    display: -webkit-box;\n    display: -webkit-flex;\n    display: -ms-flexbox;\n    display: flex;\n    -webkit-box-orient: vertical;\n    -webkit-box-direction: normal;\n    -webkit-flex-direction: column;\n        -ms-flex-direction: column;\n            flex-direction: column;\n    -webkit-box-align: center;\n    -webkit-align-items: center;\n        -ms-flex-align: center;\n            align-items: center;\n    -webkit-box-pack: center;\n    -webkit-justify-content: center;\n        -ms-flex-pack: center;\n            justify-content: center;\n    gap: 1rem;\n    min-height: 16rem;\n    color: #56648e;\n    font-weight: 800;\n}\n\n.project-page_spinner_2e7Qd {\n    width: 2.35rem;\n    height: 2.35rem;\n    border: 0.25rem solid #d8e4ff;\n    border-top-color: #243f8f;\n    border-radius: 999px;\n    -webkit-animation: project-page_spin_2zBiE 0.8s linear infinite;\n            animation: project-page_spin_2zBiE 0.8s linear infinite;\n}\n\n@-webkit-keyframes project-page_spin_2zBiE {\n    to { -webkit-transform: rotate(360deg); transform: rotate(360deg); }\n}\n\n@keyframes project-page_spin_2zBiE {\n    to { -webkit-transform: rotate(360deg); transform: rotate(360deg); }\n}\n\n@media (max-width: 640px) {\n    .project-page_header_3kFLm {\n        -webkit-box-orient: vertical;\n        -webkit-box-direction: normal;\n        -webkit-flex-direction: column;\n            -ms-flex-direction: column;\n                flex-direction: column;\n    }\n\n    .project-page_title_1ioNB {\n        white-space: normal;\n    }\n\n    .project-page_commentInput_3W8bO {\n        grid-template-columns: 1fr;\n    }\n}\n\n@media (max-width: 900px) {\n    .project-page_mainGrid_1I9rQ,\n    .project-page_lowerBand_1kVWh {\n        grid-template-columns: 1fr;\n    }\n\n    .project-page_lowerBand_1kVWh {\n        margin-right: -1rem;\n        margin-left: -1rem;\n        padding-right: 1rem;\n        padding-left: 1rem;\n    }\n}\n", ""]);
+
+// exports
+exports.locals = {
+	"page": "project-page_page_1Wbb7",
+	"panel": "project-page_panel_2Q9q6",
+	"header": "project-page_header_3kFLm",
+	"thumbnail": "project-page_thumbnail_2k3iF",
+	"thumbnailPlaceholder": "project-page_thumbnailPlaceholder_3SgYt",
+	"thumbnailWrap": "project-page_thumbnailWrap_36kdU",
+	"coverInput": "project-page_coverInput_B94Bd",
+	"coverButton": "project-page_coverButton_Fa8rm",
+	"titleEditButton": "project-page_titleEditButton_1fEXY",
+	"meta": "project-page_meta_2vh4S",
+	"title": "project-page_title_1ioNB",
+	"titleRow": "project-page_titleRow_lshee",
+	"titleEditRow": "project-page_titleEditRow_SzVYH",
+	"titleInput": "project-page_titleInput_11LDv",
+	"authorRow": "project-page_authorRow_hCaxE",
+	"avatar": "project-page_avatar_1IJtx",
+	"commentAvatar": "project-page_commentAvatar_VbgXq",
+	"authorName": "project-page_authorName_2ztee",
+	"dateLine": "project-page_dateLine_1vSTc",
+	"visibilityBadge": "project-page_visibilityBadge_1tzjs",
+	"badgeIcon": "project-page_badgeIcon_2mjY2",
+	"buttonIcon": "project-page_buttonIcon_1X05D",
+	"metricIcon": "project-page_metricIcon_21pgh",
+	"lowerHeaderIcon": "project-page_lowerHeaderIcon_nAxp7",
+	"badgePublic": "project-page_badgePublic_3hLam",
+	"badgeUnlisted": "project-page_badgeUnlisted_1afrX",
+	"badgePrivate": "project-page_badgePrivate_3RUiz",
+	"actionBar": "project-page_actionBar_DZpl2",
+	"statBtn": "project-page_statBtn_2hEla",
+	"remixBtn": "project-page_remixBtn_-D20-",
+	"editorLink": "project-page_editorLink_11Wot",
+	"statBtnLiked": "project-page_statBtnLiked_1KFkd",
+	"statBtnFavorited": "project-page_statBtnFavorited_2nsH0",
+	"deleteProjectBtn": "project-page_deleteProjectBtn_1_P5H",
+	"viewStat": "project-page_viewStat_1nEPM",
+	"tabs": "project-page_tabs_hgF9n",
+	"tab": "project-page_tab_1DiCC",
+	"tabActive": "project-page_tabActive_1hzjj",
+	"body": "project-page_body_C8AKw",
+	"mainGrid": "project-page_mainGrid_1I9rQ",
+	"playerColumn": "project-page_playerColumn_iZODB",
+	"infoColumn": "project-page_infoColumn_t5rZ6",
+	"playerFrame": "project-page_playerFrame_2rQly",
+	"playerFallback": "project-page_playerFallback_10Pka",
+	"lowerBand": "project-page_lowerBand_1kVWh",
+	"lowerHeader": "project-page_lowerHeader_2fXDr",
+	"remixPlaceholder": "project-page_remixPlaceholder_bhMmA",
+	"section": "project-page_section_2WswC",
+	"commentBubble": "project-page_commentBubble_1zoUg",
+	"commentInput": "project-page_commentInput_3W8bO",
+	"loginPrompt": "project-page_loginPrompt_3uGQJ",
+	"noComments": "project-page_noComments_lfEVZ",
+	"sectionTitle": "project-page_sectionTitle_3FVsa",
+	"sectionText": "project-page_sectionText_rXaIH",
+	"emptyText": "project-page_emptyText_2HTQR",
+	"editBar": "project-page_editBar_2hbQJ",
+	"visibilitySelect": "project-page_visibilitySelect_3a5Bg",
+	"editArea": "project-page_editArea_3SHT2",
+	"commentInputField": "project-page_commentInputField_2IaoT",
+	"replyInputField": "project-page_replyInputField_3d7f_",
+	"saveRow": "project-page_saveRow_1Htd2",
+	"editBtn": "project-page_editBtn_2P_Oq",
+	"saveBtn": "project-page_saveBtn_2UXdt",
+	"cancelBtn": "project-page_cancelBtn_16Ezz",
+	"loadMoreBtn": "project-page_loadMoreBtn_2hGBH",
+	"commentSubmitBtn": "project-page_commentSubmitBtn_34U5K",
+	"commentReplyBtn": "project-page_commentReplyBtn_1maxA",
+	"replyCancelBtn": "project-page_replyCancelBtn_3d2ZC",
+	"replySubmitBtn": "project-page_replySubmitBtn_1k3mB",
+	"commentList": "project-page_commentList_1RCq7",
+	"comment": "project-page_comment_1GL26",
+	"commentReply": "project-page_commentReply_1XENR",
+	"commentHeader": "project-page_commentHeader_3R5J5",
+	"commentAuthor": "project-page_commentAuthor_2v59M",
+	"commentDate": "project-page_commentDate_24PA1",
+	"commentDeleteBtn": "project-page_commentDeleteBtn_3h4Eb",
+	"commentContent": "project-page_commentContent_14yaH",
+	"commentLink": "project-page_commentLink_lzqAC",
+	"commentActions": "project-page_commentActions_3JW2k",
+	"replyInput": "project-page_replyInput_22svb",
+	"replyActions": "project-page_replyActions_q0-4D",
+	"replyList": "project-page_replyList_1KEKp",
+	"remixBadge": "project-page_remixBadge_u69PK",
+	"loadingWrap": "project-page_loadingWrap_HicOB",
+	"spinner": "project-page_spinner_2e7Qd",
+	"spin": "project-page_spin_2zBiE"
+};
+
+/***/ }),
+
+/***/ 2162:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -856,73 +882,73 @@ var prop_types_default = /*#__PURE__*/__webpack_require__.n(prop_types);
 var react_redux_es = __webpack_require__(20);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/circle-user.js
-var circle_user = __webpack_require__(2208);
+var circle_user = __webpack_require__(2210);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/log-out.js
-var log_out = __webpack_require__(2209);
+var log_out = __webpack_require__(2211);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/user.js
-var icons_user = __webpack_require__(2210);
+var icons_user = __webpack_require__(2212);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/log-in.js
-var log_in = __webpack_require__(2211);
+var log_in = __webpack_require__(2213);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/user-plus.js
-var user_plus = __webpack_require__(2212);
+var user_plus = __webpack_require__(2214);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/search.js
-var search = __webpack_require__(2213);
+var search = __webpack_require__(2215);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/upload.js
-var upload = __webpack_require__(2192);
+var upload = __webpack_require__(2194);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/plus.js
-var plus = __webpack_require__(2193);
+var plus = __webpack_require__(2195);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/trash-2.js
-var trash_2 = __webpack_require__(2187);
+var trash_2 = __webpack_require__(2189);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/save.js
-var save = __webpack_require__(2191);
+var save = __webpack_require__(2193);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/heart.js
-var heart = __webpack_require__(2196);
+var heart = __webpack_require__(2198);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/star.js
-var star = __webpack_require__(2197);
+var star = __webpack_require__(2199);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/folder-open.js
-var folder_open = __webpack_require__(2214);
+var folder_open = __webpack_require__(2216);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/message-circle.js
-var message_circle = __webpack_require__(2194);
+var message_circle = __webpack_require__(2196);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/copy.js
-var copy = __webpack_require__(2215);
+var copy = __webpack_require__(2217);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/code-xml.js
-var code_xml = __webpack_require__(2206);
+var code_xml = __webpack_require__(2208);
 
 // EXTERNAL MODULE: ./src/containers/gui.jsx + 335 modules
 var gui = __webpack_require__(218);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/reply.js
-var icons_reply = __webpack_require__(2195);
+var icons_reply = __webpack_require__(2197);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/repeat-2.js
-var repeat_2 = __webpack_require__(2198);
+var repeat_2 = __webpack_require__(2200);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/bell.js
-var bell = __webpack_require__(2199);
+var bell = __webpack_require__(2201);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/x.js
-var x = __webpack_require__(2200);
+var x = __webpack_require__(2202);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/check-check.js
-var check_check = __webpack_require__(2201);
+var check_check = __webpack_require__(2203);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/chevron-down.js
-var chevron_down = __webpack_require__(2190);
+var chevron_down = __webpack_require__(2192);
 
 // EXTERNAL MODULE: ./src/components/notifications/notifications-bell.css
 var notifications_bell = __webpack_require__(110);
@@ -1244,7 +1270,7 @@ notifications_bell_NotificationsBell.defaultProps = {
 };
 /* harmony default export */ var notifications_notifications_bell = (notifications_bell_NotificationsBell);
 // EXTERNAL MODULE: ./src/components/install-app-button/install-app-button.jsx
-var install_app_button = __webpack_require__(531);
+var install_app_button = __webpack_require__(532);
 
 // EXTERNAL MODULE: ./src/components/notifications/notification-toast.css
 var notification_toast = __webpack_require__(246);
@@ -1544,35 +1570,512 @@ legal_page_LegalPage.propTypes = {
   type: prop_types_default.a.oneOf(['privacy', 'terms']).isRequired
 };
 /* harmony default export */ var legal_page_legal_page = (legal_page_LegalPage);
+// EXTERNAL MODULE: ./src/lib/dogoblock-api.js
+var dogoblock_api = __webpack_require__(49);
+
+// EXTERNAL MODULE: ./src/playground/dogoblock-web-app.css
+var dogoblock_web_app = __webpack_require__(14);
+var dogoblock_web_app_default = /*#__PURE__*/__webpack_require__.n(dogoblock_web_app);
+
+// EXTERNAL MODULE: ./src/playground/registration/registration-onboarding.css
+var registration_onboarding = __webpack_require__(263);
+var registration_onboarding_default = /*#__PURE__*/__webpack_require__.n(registration_onboarding);
+
+// CONCATENATED MODULE: ./src/playground/registration/registration-fields.jsx
+
+
+
+
+var usernamePattern = /^[a-zA-Z0-9_\x2d]{3,30}$/;
+var registration_fields_ProfileFields = function ProfileFields(_ref) {
+  var profile = _ref.profile,
+    onChange = _ref.onChange;
+  return /*#__PURE__*/react_default.a.createElement(react_default.a.Fragment, null, /*#__PURE__*/react_default.a.createElement("label", {
+    className: dogoblock_web_app_default.a.field
+  }, 'Nome', /*#__PURE__*/react_default.a.createElement("input", {
+    required: true,
+    autoComplete: "name",
+    maxLength: 80,
+    minLength: 2,
+    name: "name",
+    value: profile.name,
+    onChange: onChange
+  })), /*#__PURE__*/react_default.a.createElement("label", {
+    className: dogoblock_web_app_default.a.field
+  }, 'Usuário', /*#__PURE__*/react_default.a.createElement("input", {
+    required: true,
+    "aria-describedby": "registration-username-hint",
+    autoCapitalize: "none",
+    autoComplete: "username",
+    maxLength: 30,
+    minLength: 3,
+    name: "username",
+    pattern: usernamePattern.source,
+    spellCheck: false,
+    value: profile.username,
+    onChange: onChange
+  })), /*#__PURE__*/react_default.a.createElement("p", {
+    className: registration_onboarding_default.a.hint,
+    id: "registration-username-hint"
+  }, 'Use de 3 a 30 letras sem acento, números, hífens ou sublinhados.'), /*#__PURE__*/react_default.a.createElement("label", {
+    className: dogoblock_web_app_default.a.field
+  }, 'E-mail', /*#__PURE__*/react_default.a.createElement("input", {
+    required: true,
+    autoComplete: "email",
+    maxLength: 254,
+    name: "email",
+    type: "email",
+    value: profile.email,
+    onChange: onChange
+  })));
+};
+registration_fields_ProfileFields.propTypes = {
+  profile: prop_types_default.a.shape({
+    name: prop_types_default.a.string.isRequired,
+    username: prop_types_default.a.string.isRequired,
+    email: prop_types_default.a.string.isRequired
+  }).isRequired,
+  onChange: prop_types_default.a.func.isRequired
+};
+var registration_fields_PasswordFields = function PasswordFields(_ref2) {
+  var password = _ref2.password,
+    passwordConfirmation = _ref2.passwordConfirmation,
+    acceptedTerms = _ref2.acceptedTerms,
+    onPasswordChange = _ref2.onPasswordChange,
+    onConfirmationChange = _ref2.onConfirmationChange,
+    onTermsChange = _ref2.onTermsChange;
+  return /*#__PURE__*/react_default.a.createElement(react_default.a.Fragment, null, /*#__PURE__*/react_default.a.createElement("label", {
+    className: dogoblock_web_app_default.a.field
+  }, 'Senha', /*#__PURE__*/react_default.a.createElement("input", {
+    required: true,
+    "aria-describedby": "registration-password-hint",
+    autoComplete: "new-password",
+    minLength: 8,
+    name: "password",
+    type: "password",
+    value: password,
+    onChange: onPasswordChange
+  })), /*#__PURE__*/react_default.a.createElement("p", {
+    className: registration_onboarding_default.a.hint,
+    id: "registration-password-hint"
+  }, 'Use pelo menos 8 caracteres.'), /*#__PURE__*/react_default.a.createElement("label", {
+    className: dogoblock_web_app_default.a.field
+  }, 'Repetir senha', /*#__PURE__*/react_default.a.createElement("input", {
+    required: true,
+    autoComplete: "new-password",
+    name: "passwordConfirmation",
+    type: "password",
+    value: passwordConfirmation,
+    onChange: onConfirmationChange
+  })), /*#__PURE__*/react_default.a.createElement("label", {
+    className: dogoblock_web_app_default.a.legalConsent
+  }, /*#__PURE__*/react_default.a.createElement("input", {
+    required: true,
+    checked: acceptedTerms,
+    name: "acceptedTerms",
+    type: "checkbox",
+    onChange: onTermsChange
+  }), /*#__PURE__*/react_default.a.createElement("span", null, 'Li e concordo com os ', /*#__PURE__*/react_default.a.createElement("a", {
+    href: "#/termos-de-uso",
+    rel: "noopener noreferrer",
+    target: "_blank"
+  }, 'Termos de Uso'), ' e com a ', /*#__PURE__*/react_default.a.createElement("a", {
+    href: "#/politica-de-privacidade",
+    rel: "noopener noreferrer",
+    target: "_blank"
+  }, 'Política de Privacidade'), '. Declaro ter 18 anos ou autorização do meu responsável legal.')));
+};
+registration_fields_PasswordFields.propTypes = {
+  password: prop_types_default.a.string.isRequired,
+  passwordConfirmation: prop_types_default.a.string.isRequired,
+  acceptedTerms: prop_types_default.a.bool.isRequired,
+  onPasswordChange: prop_types_default.a.func.isRequired,
+  onConfirmationChange: prop_types_default.a.func.isRequired,
+  onTermsChange: prop_types_default.a.func.isRequired
+};
+var registration_fields_CodeFields = function CodeFields(_ref3) {
+  var email = _ref3.email,
+    code = _ref3.code,
+    onCodeChange = _ref3.onCodeChange,
+    onEditProfile = _ref3.onEditProfile;
+  return /*#__PURE__*/react_default.a.createElement(react_default.a.Fragment, null, /*#__PURE__*/react_default.a.createElement("p", {
+    className: registration_onboarding_default.a.hint,
+    id: "registration-email-hint"
+  }, 'Enviamos um código para ', /*#__PURE__*/react_default.a.createElement("strong", null, email), '. Confira também a caixa de spam.'), /*#__PURE__*/react_default.a.createElement("button", {
+    className: "".concat(dogoblock_web_app_default.a.inlineButton, " ").concat(registration_onboarding_default.a.changeEmail),
+    type: "button",
+    onClick: onEditProfile
+  }, 'Corrigir e-mail'), /*#__PURE__*/react_default.a.createElement("label", {
+    className: dogoblock_web_app_default.a.field
+  }, 'Código de 8 dígitos', /*#__PURE__*/react_default.a.createElement("input", {
+    required: true,
+    "aria-describedby": "registration-email-hint",
+    autoComplete: "one-time-code",
+    inputMode: "numeric",
+    name: "verificationCode",
+    pattern: "[0-9]{8}",
+    value: code,
+    onChange: onCodeChange
+  })));
+};
+registration_fields_CodeFields.propTypes = {
+  email: prop_types_default.a.string.isRequired,
+  code: prop_types_default.a.string.isRequired,
+  onCodeChange: prop_types_default.a.func.isRequired,
+  onEditProfile: prop_types_default.a.func.isRequired
+};
+
+// CONCATENATED MODULE: ./src/playground/registration/registration-onboarding.jsx
+function registration_onboarding_typeof(o) { "@babel/helpers - typeof"; return registration_onboarding_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, registration_onboarding_typeof(o); }
+function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { _defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function _defineProperty(e, r, t) { return (r = registration_onboarding_toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function registration_onboarding_toPropertyKey(t) { var i = registration_onboarding_toPrimitive(t, "string"); return "symbol" == registration_onboarding_typeof(i) ? i : i + ""; }
+function registration_onboarding_toPrimitive(t, r) { if ("object" != registration_onboarding_typeof(t) || !t) return t; var e = t[Symbol.toPrimitive]; if (void 0 !== e) { var i = e.call(t, r || "default"); if ("object" != registration_onboarding_typeof(i)) return i; throw new TypeError("@@toPrimitive must return a primitive value."); } return ("string" === r ? String : Number)(t); }
+function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
+function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
+function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) { n[e] = r[e]; } return n; }
+function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0) { ; } } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t.return && (u = t.return(), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+/* eslint-disable react/jsx-no-bind */
+
+
+
+
+
+
+var PROFILE = 0;
+var PASSWORD = 1;
+var CODE = 2;
+var steps = ['Seu perfil', 'Senha e termos', 'Confirmação'];
+var codePattern = /^[0-9]{8}$/;
+var secondsUntil = function secondsUntil(timestamp) {
+  return Math.max(0, Math.ceil((timestamp - Date.now()) / 1000));
+};
+var registration_onboarding_RegistrationOnboarding = function RegistrationOnboarding(_ref) {
+  var onComplete = _ref.onComplete,
+    onLogin = _ref.onLogin;
+  var _useState = Object(react["useState"])(PROFILE),
+    _useState2 = _slicedToArray(_useState, 2),
+    step = _useState2[0],
+    setStep = _useState2[1];
+  var _useState3 = Object(react["useState"])({
+      name: '',
+      username: '',
+      email: ''
+    }),
+    _useState4 = _slicedToArray(_useState3, 2),
+    profile = _useState4[0],
+    setProfile = _useState4[1];
+  var _useState5 = Object(react["useState"])(''),
+    _useState6 = _slicedToArray(_useState5, 2),
+    password = _useState6[0],
+    setPassword = _useState6[1];
+  var _useState7 = Object(react["useState"])(''),
+    _useState8 = _slicedToArray(_useState7, 2),
+    passwordConfirmation = _useState8[0],
+    setPasswordConfirmation = _useState8[1];
+  var _useState9 = Object(react["useState"])(false),
+    _useState0 = _slicedToArray(_useState9, 2),
+    acceptedTerms = _useState0[0],
+    setAcceptedTerms = _useState0[1];
+  var _useState1 = Object(react["useState"])(''),
+    _useState10 = _slicedToArray(_useState1, 2),
+    code = _useState10[0],
+    setCode = _useState10[1];
+  var _useState11 = Object(react["useState"])(null),
+    _useState12 = _slicedToArray(_useState11, 2),
+    challenge = _useState12[0],
+    setChallenge = _useState12[1];
+  var _useState13 = Object(react["useState"])(null),
+    _useState14 = _slicedToArray(_useState13, 2),
+    retryAfter = _useState14[0],
+    setRetryAfter = _useState14[1];
+  var _useState15 = Object(react["useState"])(0),
+    _useState16 = _slicedToArray(_useState15, 2),
+    remainingSeconds = _useState16[0],
+    setRemainingSeconds = _useState16[1];
+  var _useState17 = Object(react["useState"])(null),
+    _useState18 = _slicedToArray(_useState17, 2),
+    pending = _useState18[0],
+    setPending = _useState18[1];
+  var _useState19 = Object(react["useState"])(''),
+    _useState20 = _slicedToArray(_useState19, 2),
+    error = _useState20[0],
+    setError = _useState20[1];
+  var _useState21 = Object(react["useState"])(''),
+    _useState22 = _slicedToArray(_useState21, 2),
+    notice = _useState22[0],
+    setNotice = _useState22[1];
+  var heading = Object(react["useRef"])(null);
+  var activeRequest = Object(react["useRef"])(null);
+  Object(react["useEffect"])(function () {
+    heading.current.focus();
+  }, [step]);
+  Object(react["useEffect"])(function () {
+    return function () {
+      activeRequest.current = null;
+    };
+  }, []);
+  var normalizedEmail = profile.email.trim().toLowerCase();
+  var retryAt = retryAfter && retryAfter.email === normalizedEmail ? retryAfter.at : 0;
+  Object(react["useEffect"])(function () {
+    var initialSeconds = secondsUntil(retryAt);
+    setRemainingSeconds(initialSeconds);
+    if (!initialSeconds) return function () {};
+    var timer = setInterval(function () {
+      var seconds = secondsUntil(retryAt);
+      setRemainingSeconds(seconds);
+      if (!seconds) clearInterval(timer);
+    }, 1000);
+    return function () {
+      return clearInterval(timer);
+    };
+  }, [retryAt]);
+  var goTo = function goTo(nextStep) {
+    setError('');
+    setNotice('');
+    setCode('');
+    setStep(nextStep);
+  };
+  var handleProfileChange = function handleProfileChange(event) {
+    var _event$target = event.target,
+      name = _event$target.name,
+      value = _event$target.value;
+    setProfile(function (current) {
+      return _objectSpread(_objectSpread({}, current), {}, _defineProperty({}, name, value));
+    });
+  };
+  var handlePasswordChange = function handlePasswordChange(event) {
+    return setPassword(event.target.value);
+  };
+  var handlePasswordConfirmationChange = function handlePasswordConfirmationChange(event) {
+    return setPasswordConfirmation(event.target.value);
+  };
+  var handleTermsChange = function handleTermsChange(event) {
+    return setAcceptedTerms(event.target.checked);
+  };
+  var handleCodeChange = function handleCodeChange(event) {
+    return setCode(event.target.value.replace(/\D/g, '').slice(0, 8));
+  };
+  var handleEditProfile = function handleEditProfile() {
+    return goTo(PROFILE);
+  };
+  var handleBack = function handleBack() {
+    return goTo(step - 1);
+  };
+  var applyCooldown = function applyCooldown(seconds) {
+    return setRetryAfter({
+      email: normalizedEmail,
+      at: Date.now() + seconds * 1000
+    });
+  };
+  var runRequest = function runRequest(action, request, onSuccess) {
+    if (activeRequest.current) return;
+    activeRequest.current = action;
+    setPending(action);
+    setError('');
+    setNotice('');
+    request().then(function (result) {
+      if (activeRequest.current === action) onSuccess(result);
+    }).catch(function (requestError) {
+      if (activeRequest.current !== action) return;
+      if (requestError.retryAfterSeconds > 0) applyCooldown(requestError.retryAfterSeconds);
+      setError(requestError.message);
+    }).finally(function () {
+      if (activeRequest.current === action) {
+        activeRequest.current = null;
+        setPending(null);
+      }
+    });
+  };
+  var requestCode = function requestCode() {
+    if (secondsUntil(retryAt) > 0) return;
+    var resend = step === CODE;
+    runRequest('send', function () {
+      return Object(dogoblock_api["H" /* startRegistration */])(normalizedEmail);
+    }, function (result) {
+      if (!result || typeof result.challengeId !== 'string' || !result.challengeId) {
+        throw new Error('Não foi possível solicitar o código. Tente novamente.');
+      }
+      setChallenge({
+        email: normalizedEmail,
+        id: result.challengeId
+      });
+      if (result.resendAfterSeconds > 0) applyCooldown(result.resendAfterSeconds);
+      goTo(CODE);
+      if (resend) setNotice('Novo código solicitado. Use o código mais recente.');
+    });
+  };
+  var handleSubmit = function handleSubmit(event) {
+    event.preventDefault();
+    if (activeRequest.current) return;
+    if (step === PROFILE) {
+      if (profile.name.trim().length < 2) {
+        setError('Informe um nome com pelo menos 2 caracteres.');
+        return;
+      }
+      if (!usernamePattern.test(profile.username.trim())) {
+        setError('Use de 3 a 30 letras sem acento, números, hífens ou sublinhados no usuário.');
+        return;
+      }
+      goTo(PASSWORD);
+      return;
+    }
+    if (step === PASSWORD) {
+      if (password.length < 8 || new Blob([password]).size > 72) {
+        setError('Use pelo menos 8 caracteres e até 72 bytes. Emojis e acentos podem ocupar mais de um byte.');
+        return;
+      }
+      if (password !== passwordConfirmation) {
+        setError('As senhas não conferem.');
+        return;
+      }
+      if (!acceptedTerms) {
+        setError('Aceite os termos para continuar.');
+        return;
+      }
+      if (challenge && challenge.email === normalizedEmail) goTo(CODE);else requestCode();
+      return;
+    }
+    if (!codePattern.test(code) || !challenge || challenge.email !== normalizedEmail) {
+      setError('Digite os 8 dígitos do código recebido por e-mail.');
+      return;
+    }
+    runRequest('confirm', function () {
+      return Object(dogoblock_api["D" /* register */])({
+        name: profile.name.trim(),
+        username: profile.username.trim(),
+        email: normalizedEmail,
+        password: password,
+        acceptedTerms: acceptedTerms,
+        challengeId: challenge.id,
+        code: code
+      });
+    }, function (session) {
+      setPassword('');
+      setPasswordConfirmation('');
+      setCode('');
+      onComplete(session);
+    });
+  };
+  var matchesChallenge = challenge && challenge.email === normalizedEmail;
+  var waitingForCode = remainingSeconds > 0;
+  var coolingDown = step === PASSWORD && !matchesChallenge && waitingForCode;
+  var submitLabel = 'Continuar';
+  if (step === PASSWORD && !matchesChallenge) submitLabel = 'Solicitar código';
+  if (step === CODE) submitLabel = 'Confirmar e criar conta';
+  if (pending === 'send' && step === PASSWORD) submitLabel = 'Solicitando…';
+  if (pending === 'confirm') submitLabel = 'Confirmando…';
+  var resendLabel = 'Reenviar código';
+  if (waitingForCode) resendLabel = "Reenviar em ".concat(remainingSeconds, "s");
+  if (pending === 'send') resendLabel = 'Solicitando…';
+  return /*#__PURE__*/react_default.a.createElement("div", {
+    className: dogoblock_web_app_default.a.authSection
+  }, /*#__PURE__*/react_default.a.createElement("div", {
+    className: dogoblock_web_app_default.a.authCardWrap
+  }, /*#__PURE__*/react_default.a.createElement("form", {
+    "aria-labelledby": "registration-title",
+    className: dogoblock_web_app_default.a.panel,
+    onSubmit: handleSubmit
+  }, /*#__PURE__*/react_default.a.createElement("h1", {
+    id: "registration-title"
+  }, 'Criar conta'), /*#__PURE__*/react_default.a.createElement("ol", {
+    "aria-label": "Etapas do cadastro",
+    className: registration_onboarding_default.a.steps
+  }, steps.map(function (label, index) {
+    return /*#__PURE__*/react_default.a.createElement("li", {
+      "aria-current": step === index ? 'step' : null,
+      key: label
+    }, label);
+  })), /*#__PURE__*/react_default.a.createElement("h2", {
+    ref: heading,
+    className: registration_onboarding_default.a.stepTitle,
+    tabIndex: "-1"
+  }, steps[step]), error ? /*#__PURE__*/react_default.a.createElement("div", {
+    className: dogoblock_web_app_default.a.error,
+    role: "alert"
+  }, error) : null, notice ? /*#__PURE__*/react_default.a.createElement("p", {
+    className: registration_onboarding_default.a.hint,
+    role: "status"
+  }, notice) : null, /*#__PURE__*/react_default.a.createElement("fieldset", {
+    "aria-label": steps[step],
+    className: registration_onboarding_default.a.fields,
+    disabled: Boolean(pending)
+  }, step === PROFILE ? /*#__PURE__*/react_default.a.createElement(registration_fields_ProfileFields, {
+    profile: profile,
+    onChange: handleProfileChange
+  }) : null, step === PASSWORD ? /*#__PURE__*/react_default.a.createElement(registration_fields_PasswordFields, {
+    acceptedTerms: acceptedTerms,
+    password: password,
+    passwordConfirmation: passwordConfirmation,
+    onConfirmationChange: handlePasswordConfirmationChange,
+    onPasswordChange: handlePasswordChange,
+    onTermsChange: handleTermsChange
+  }) : null, step === CODE ? /*#__PURE__*/react_default.a.createElement(registration_fields_CodeFields, {
+    code: code,
+    email: normalizedEmail,
+    onCodeChange: handleCodeChange,
+    onEditProfile: handleEditProfile
+  }) : null), /*#__PURE__*/react_default.a.createElement("div", {
+    className: registration_onboarding_default.a.actions
+  }, step > PROFILE ? /*#__PURE__*/react_default.a.createElement("button", {
+    className: dogoblock_web_app_default.a.secondaryButton,
+    disabled: Boolean(pending),
+    type: "button",
+    onClick: handleBack
+  }, 'Voltar') : null, /*#__PURE__*/react_default.a.createElement("button", {
+    className: dogoblock_web_app_default.a.primaryButton,
+    disabled: Boolean(pending) || coolingDown,
+    type: "submit"
+  }, coolingDown ? "Aguarde ".concat(remainingSeconds, "s") : submitLabel)), step === CODE ? /*#__PURE__*/react_default.a.createElement("p", {
+    className: dogoblock_web_app_default.a.formHint
+  }, /*#__PURE__*/react_default.a.createElement("button", {
+    className: dogoblock_web_app_default.a.inlineButton,
+    disabled: Boolean(pending) || waitingForCode,
+    type: "button",
+    onClick: requestCode
+  }, resendLabel)) : null, /*#__PURE__*/react_default.a.createElement("p", {
+    className: dogoblock_web_app_default.a.formHint
+  }, 'Já tem conta? ', /*#__PURE__*/react_default.a.createElement("button", {
+    className: dogoblock_web_app_default.a.inlineButton,
+    disabled: Boolean(pending),
+    type: "button",
+    onClick: onLogin
+  }, 'Entrar')))));
+};
+registration_onboarding_RegistrationOnboarding.propTypes = {
+  onComplete: prop_types_default.a.func.isRequired,
+  onLogin: prop_types_default.a.func.isRequired
+};
+/* harmony default export */ var registration_registration_onboarding = (registration_onboarding_RegistrationOnboarding);
 // EXTERNAL MODULE: ./src/reducers/project-state.js
 var project_state = __webpack_require__(38);
 
 // EXTERNAL MODULE: ./src/reducers/project-interactions.js
 var project_interactions = __webpack_require__(262);
 
-// EXTERNAL MODULE: ./src/lib/dogoblock-api.js
-var dogoblock_api = __webpack_require__(50);
-
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/lock-open.js
-var lock_open = __webpack_require__(2202);
+var lock_open = __webpack_require__(2204);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/share-2.js
-var share_2 = __webpack_require__(2203);
+var share_2 = __webpack_require__(2205);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/lock.js
-var lock = __webpack_require__(2204);
+var lock = __webpack_require__(2206);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/pen-line.js
-var pen_line = __webpack_require__(2205);
+var pen_line = __webpack_require__(2207);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/ellipsis.js
-var ellipsis = __webpack_require__(2189);
+var ellipsis = __webpack_require__(2191);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/send.js
-var send = __webpack_require__(2188);
+var send = __webpack_require__(2190);
 
 // EXTERNAL MODULE: ./node_modules/lucide-react/dist/esm/icons/eye.js
-var eye = __webpack_require__(2207);
+var eye = __webpack_require__(2209);
 
 // EXTERNAL MODULE: ./src/components/project-page/project-page.css
 var project_page = __webpack_require__(35);
@@ -1580,7 +2083,7 @@ var project_page_default = /*#__PURE__*/__webpack_require__.n(project_page);
 
 // CONCATENATED MODULE: ./src/components/project-page/project-page.jsx
 function project_page_typeof(o) { "@babel/helpers - typeof"; return project_page_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, project_page_typeof(o); }
-function _defineProperty(e, r, t) { return (r = project_page_toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
+function project_page_defineProperty(e, r, t) { return (r = project_page_toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function project_page_classCallCheck(a, n) { if (!(a instanceof n)) throw new TypeError("Cannot call a class as a function"); }
 function project_page_defineProperties(e, r) { for (var t = 0; t < r.length; t++) { var o = r[t]; o.enumerable = o.enumerable || !1, o.configurable = !0, "value" in o && (o.writable = !0), Object.defineProperty(e, project_page_toPropertyKey(o.key), o); } }
 function project_page_createClass(e, r, t) { return r && project_page_defineProperties(e.prototype, r), t && project_page_defineProperties(e, t), Object.defineProperty(e, "prototype", { writable: !1 }), e; }
@@ -1593,12 +2096,12 @@ function project_page_possibleConstructorReturn(t, e) { if (e && ("object" == pr
 function project_page_assertThisInitialized(e) { if (void 0 === e) throw new ReferenceError("this hasn't been initialised - super() hasn't been called"); return e; }
 function project_page_isNativeReflectConstruct() { try { var t = !Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], function () {})); } catch (t) {} return (project_page_isNativeReflectConstruct = function _isNativeReflectConstruct() { return !!t; })(); }
 function project_page_getPrototypeOf(t) { return project_page_getPrototypeOf = Object.setPrototypeOf ? Object.getPrototypeOf.bind() : function (t) { return t.__proto__ || Object.getPrototypeOf(t); }, project_page_getPrototypeOf(t); }
-function _slicedToArray(r, e) { return _arrayWithHoles(r) || _iterableToArrayLimit(r, e) || _unsupportedIterableToArray(r, e) || _nonIterableRest(); }
-function _nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
-function _unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return _arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? _arrayLikeToArray(r, a) : void 0; } }
-function _arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) { n[e] = r[e]; } return n; }
-function _iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0) { ; } } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t.return && (u = t.return(), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
-function _arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+function project_page_slicedToArray(r, e) { return project_page_arrayWithHoles(r) || project_page_iterableToArrayLimit(r, e) || project_page_unsupportedIterableToArray(r, e) || project_page_nonIterableRest(); }
+function project_page_nonIterableRest() { throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
+function project_page_unsupportedIterableToArray(r, a) { if (r) { if ("string" == typeof r) return project_page_arrayLikeToArray(r, a); var t = {}.toString.call(r).slice(8, -1); return "Object" === t && r.constructor && (t = r.constructor.name), "Map" === t || "Set" === t ? Array.from(r) : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t) ? project_page_arrayLikeToArray(r, a) : void 0; } }
+function project_page_arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) { n[e] = r[e]; } return n; }
+function project_page_iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0) { ; } } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t.return && (u = t.return(), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
+function project_page_arrayWithHoles(r) { if (Array.isArray(r)) return r; }
 
 
 
@@ -1620,7 +2123,7 @@ var splitTrailingPunctuation = function splitTrailingPunctuation(value) {
 };
 var getAllowedCommentLink = function getAllowedCommentLink(value) {
   var _splitTrailingPunctua = splitTrailingPunctuation(value),
-    _splitTrailingPunctua2 = _slicedToArray(_splitTrailingPunctua, 1),
+    _splitTrailingPunctua2 = project_page_slicedToArray(_splitTrailingPunctua, 1),
     candidate = _splitTrailingPunctua2[0];
   var normalized = /^https?:\/\//i.test(candidate) ? candidate : "https://".concat(candidate);
   try {
@@ -1643,7 +2146,7 @@ var project_page_renderCommentContent = function renderCommentContent(content) {
     }
     var rawLink = match[0];
     var _splitTrailingPunctua3 = splitTrailingPunctuation(rawLink),
-      _splitTrailingPunctua4 = _slicedToArray(_splitTrailingPunctua3, 2),
+      _splitTrailingPunctua4 = project_page_slicedToArray(_splitTrailingPunctua3, 2),
       candidate = _splitTrailingPunctua4[0],
       punctuation = _splitTrailingPunctua4[1];
     var href = getAllowedCommentLink(rawLink);
@@ -2006,7 +2509,7 @@ var project_page_ProjectPage = /*#__PURE__*/function (_React$Component) {
       this.setState({
         savingDetails: true
       });
-      this.props.onUpdateDetails(_defineProperty({}, editingSection, editValue)).then(function () {
+      this.props.onUpdateDetails(project_page_defineProperty({}, editingSection, editValue)).then(function () {
         _this4.setState({
           editingSection: null
         });
@@ -2646,7 +3149,7 @@ var project_page_ProjectPageContainer = /*#__PURE__*/function (_React$Component)
     key: "handleUnlike",
     value: function handleUnlike() {
       var _this4 = this;
-      Object(dogoblock_api["I" /* unlikeProject */])(this.props.projectId).then(function (res) {
+      Object(dogoblock_api["J" /* unlikeProject */])(this.props.projectId).then(function (res) {
         return _this4.props.onSetLike(res.isLiked, res.likeCount);
       }).catch(console.error);
     }
@@ -2662,7 +3165,7 @@ var project_page_ProjectPageContainer = /*#__PURE__*/function (_React$Component)
     key: "handleUnfavorite",
     value: function handleUnfavorite() {
       var _this6 = this;
-      Object(dogoblock_api["H" /* unfavoriteProject */])(this.props.projectId).then(function (res) {
+      Object(dogoblock_api["I" /* unfavoriteProject */])(this.props.projectId).then(function (res) {
         return _this6.props.onSetFavorite(res.isFavorited, res.favoriteCount);
       }).catch(console.error);
     }
@@ -2703,7 +3206,7 @@ var project_page_ProjectPageContainer = /*#__PURE__*/function (_React$Component)
     key: "handleUpdateVisibility",
     value: function handleUpdateVisibility(visibility) {
       var _this0 = this;
-      Object(dogoblock_api["L" /* updateProjectVisibility */])(this.props.projectId, visibility).then(function (res) {
+      Object(dogoblock_api["M" /* updateProjectVisibility */])(this.props.projectId, visibility).then(function (res) {
         _this0.props.onSetDetails(Object.assign({}, _this0.props, {
           visibility: res.visibility
         }));
@@ -2713,7 +3216,7 @@ var project_page_ProjectPageContainer = /*#__PURE__*/function (_React$Component)
     key: "handleUpdateDetails",
     value: function handleUpdateDetails(patch) {
       var _this1 = this;
-      return Object(dogoblock_api["K" /* updateProjectDetails */])(this.props.projectId, patch).then(function (res) {
+      return Object(dogoblock_api["L" /* updateProjectDetails */])(this.props.projectId, patch).then(function (res) {
         _this1.props.onSetDetails(Object.assign({}, _this1.props, res));
       });
     }
@@ -2721,7 +3224,7 @@ var project_page_ProjectPageContainer = /*#__PURE__*/function (_React$Component)
     key: "handleUpdateCover",
     value: function handleUpdateCover(coverFile) {
       var _this10 = this;
-      return Object(dogoblock_api["M" /* uploadProjectCover */])(this.props.projectId, coverFile).then(function (res) {
+      return Object(dogoblock_api["N" /* uploadProjectCover */])(this.props.projectId, coverFile).then(function (res) {
         _this10.props.onSetDetails(Object.assign({}, _this10.props, res));
         return res;
       });
@@ -2967,27 +3470,23 @@ var notifications_manager_NotificationsManager = /*#__PURE__*/function () {
 var auth_session = __webpack_require__(133);
 
 // EXTERNAL MODULE: ./src/reducers/session.js
-var reducers_session = __webpack_require__(410);
+var reducers_session = __webpack_require__(411);
 
 // EXTERNAL MODULE: ./src/reducers/mode.js
 var mode = __webpack_require__(193);
 
 // EXTERNAL MODULE: ./static/dogoblock_logo_full.svg
-var dogoblock_logo_full = __webpack_require__(356);
+var dogoblock_logo_full = __webpack_require__(357);
 var dogoblock_logo_full_default = /*#__PURE__*/__webpack_require__.n(dogoblock_logo_full);
 
 // EXTERNAL MODULE: ./static/hero-illustration.png
-var hero_illustration = __webpack_require__(1278);
+var hero_illustration = __webpack_require__(1279);
 var hero_illustration_default = /*#__PURE__*/__webpack_require__.n(hero_illustration);
-
-// EXTERNAL MODULE: ./src/playground/dogoblock-web-app.css
-var dogoblock_web_app = __webpack_require__(14);
-var dogoblock_web_app_default = /*#__PURE__*/__webpack_require__.n(dogoblock_web_app);
 
 // CONCATENATED MODULE: ./src/playground/dogoblock-web-app.jsx
 function dogoblock_web_app_typeof(o) { "@babel/helpers - typeof"; return dogoblock_web_app_typeof = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function (o) { return typeof o; } : function (o) { return o && "function" == typeof Symbol && o.constructor === Symbol && o !== Symbol.prototype ? "symbol" : typeof o; }, dogoblock_web_app_typeof(o); }
-function ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
-function _objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? ownKeys(Object(t), !0).forEach(function (r) { dogoblock_web_app_defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
+function dogoblock_web_app_ownKeys(e, r) { var t = Object.keys(e); if (Object.getOwnPropertySymbols) { var o = Object.getOwnPropertySymbols(e); r && (o = o.filter(function (r) { return Object.getOwnPropertyDescriptor(e, r).enumerable; })), t.push.apply(t, o); } return t; }
+function dogoblock_web_app_objectSpread(e) { for (var r = 1; r < arguments.length; r++) { var t = null != arguments[r] ? arguments[r] : {}; r % 2 ? dogoblock_web_app_ownKeys(Object(t), !0).forEach(function (r) { dogoblock_web_app_defineProperty(e, r, t[r]); }) : Object.getOwnPropertyDescriptors ? Object.defineProperties(e, Object.getOwnPropertyDescriptors(t)) : dogoblock_web_app_ownKeys(Object(t)).forEach(function (r) { Object.defineProperty(e, r, Object.getOwnPropertyDescriptor(t, r)); }); } return e; }
 function dogoblock_web_app_defineProperty(e, r, t) { return (r = dogoblock_web_app_toPropertyKey(r)) in e ? Object.defineProperty(e, r, { value: t, enumerable: !0, configurable: !0, writable: !0 }) : e[r] = t, e; }
 function _toConsumableArray(r) { return _arrayWithoutHoles(r) || _iterableToArray(r) || dogoblock_web_app_unsupportedIterableToArray(r) || _nonIterableSpread(); }
 function _nonIterableSpread() { throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method."); }
@@ -3011,6 +3510,7 @@ function dogoblock_web_app_unsupportedIterableToArray(r, a) { if (r) { if ("stri
 function dogoblock_web_app_arrayLikeToArray(r, a) { (null == a || a > r.length) && (a = r.length); for (var e = 0, n = Array(a); e < a; e++) { n[e] = r[e]; } return n; }
 function dogoblock_web_app_iterableToArrayLimit(r, l) { var t = null == r ? null : "undefined" != typeof Symbol && r[Symbol.iterator] || r["@@iterator"]; if (null != t) { var e, n, i, u, a = [], f = !0, o = !1; try { if (i = (t = t.call(r)).next, 0 === l) { if (Object(t) !== t) return; f = !1; } else for (; !(f = (e = i.call(t)).done) && (a.push(e.value), a.length !== l); f = !0) { ; } } catch (r) { o = !0, n = r; } finally { try { if (!f && null != t.return && (u = t.return(), Object(u) !== u)) return; } finally { if (o) throw n; } } return a; } }
 function dogoblock_web_app_arrayWithHoles(r) { if (Array.isArray(r)) return r; }
+
 
 
 
@@ -3229,7 +3729,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
     };
     _this.handleHashChange = _this.handleHashChange.bind(dogoblock_web_app_assertThisInitialized(_this));
     _this.handleLogin = _this.handleLogin.bind(dogoblock_web_app_assertThisInitialized(_this));
-    _this.handleRegister = _this.handleRegister.bind(dogoblock_web_app_assertThisInitialized(_this));
+    _this.handleRegistrationComplete = _this.handleRegistrationComplete.bind(dogoblock_web_app_assertThisInitialized(_this));
     _this.handleLogout = _this.handleLogout.bind(dogoblock_web_app_assertThisInitialized(_this));
     _this.handleAuthSessionChange = _this.handleAuthSessionChange.bind(dogoblock_web_app_assertThisInitialized(_this));
     _this.handleImportProject = _this.handleImportProject.bind(dogoblock_web_app_assertThisInitialized(_this));
@@ -3427,7 +3927,8 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       }
       if (route.name === 'projects' || route.name === 'explore') {
         this.setState({
-          loading: true
+          loading: true,
+          error: null
         });
         var loader = this.props.user && route.name === 'projects' ? dogoblock_api["v" /* listProjects */] : dogoblock_api["w" /* listPublicProjects */];
         loader().then(function (projects) {
@@ -3533,36 +4034,17 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       });
     }
   }, {
-    key: "handleRegister",
-    value: function handleRegister(event) {
-      var _this6 = this;
-      event.preventDefault();
-      var form = new FormData(event.currentTarget);
-      this.setState({
-        error: null,
-        loading: true
-      });
-      Object(dogoblock_api["D" /* register */])({
-        name: form.get('name'),
-        username: form.get('username'),
-        email: form.get('email'),
-        password: form.get('password')
-      }).then(function (session) {
-        dogoblock_web_app_trackEvent('register success', 'email');
-        _this6.props.onLoginSuccess(session);
-        dogoblock_web_app_navigate(_this6.state.route.next || '/projects');
-      }).catch(function (error) {
-        dogoblock_web_app_trackEvent('register error', 'email');
-        _this6.setState({
-          error: error.message,
-          loading: false
-        });
-      });
+    key: "handleRegistrationComplete",
+    value: function handleRegistrationComplete(session) {
+      Object(auth_session["d" /* writeAuthSession */])(session);
+      dogoblock_web_app_trackEvent('register success', 'email');
+      this.props.onLoginSuccess(session);
+      dogoblock_web_app_navigate(this.state.route.next || '/projects');
     }
   }, {
     key: "handleLogout",
     value: function handleLogout() {
-      var _this7 = this;
+      var _this6 = this;
       dogoblock_web_app_trackEvent('logout', 'header');
       if (this._notificationsManager) this._notificationsManager.disconnect();
       Object(dogoblock_api["y" /* logout */])().catch(function () {});
@@ -3575,8 +4057,8 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         favoriteProjects: [],
         error: null
       }, function () {
-        if (_this7.state.route.name === 'projects') {
-          _this7.loadRouteData({
+        if (_this6.state.route.name === 'projects') {
+          _this6.loadRouteData({
             name: 'projects'
           });
         } else {
@@ -3613,7 +4095,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "setupNotifications",
     value: function setupNotifications() {
-      var _this8 = this;
+      var _this7 = this;
       if (this._notificationsManager) this._notificationsManager.disconnect();
       if (!this.props.user) {
         this.setState({
@@ -3626,7 +4108,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         return;
       }
       Object(dogoblock_api["r" /* getUnreadCount */])().then(function (result) {
-        return _this8.setState({
+        return _this7.setState({
           unreadCount: result.unreadCount || 0
         });
       }).catch(function () {});
@@ -3638,13 +4120,13 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "showToast",
     value: function showToast(notification) {
-      var _this9 = this;
+      var _this8 = this;
       if (this._toastTimer) clearTimeout(this._toastTimer);
       this.setState({
         toastNotification: notification
       });
       this._toastTimer = setTimeout(function () {
-        _this9.setState({
+        _this8.setState({
           toastNotification: null
         });
       }, TOAST_DISMISS_MS);
@@ -3660,14 +4142,14 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleLoadNotifications",
     value: function handleLoadNotifications() {
-      var _this0 = this;
+      var _this9 = this;
       if (!this.props.user) return;
       this.setState({
         notificationsLoading: true,
         notificationsPage: 1
       });
       Object(dogoblock_api["u" /* listNotifications */])(1, NOTIFICATIONS_PAGE_SIZE).then(function (result) {
-        return _this0.setState({
+        return _this9.setState({
           notifications: result.notifications || [],
           unreadCount: result.unreadCount || 0,
           notificationsPage: 1,
@@ -3675,7 +4157,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           notificationsLoading: false
         });
       }).catch(function (error) {
-        return _this0.setState({
+        return _this9.setState({
           error: error.message,
           notificationsLoading: false
         });
@@ -3684,7 +4166,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleLoadMoreNotifications",
     value: function handleLoadMoreNotifications() {
-      var _this1 = this;
+      var _this0 = this;
       if (!this.props.user || this.state.notificationsLoadingMore) return;
       var nextPage = this.state.notificationsPage + 1;
       this.setState({
@@ -3692,7 +4174,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       });
       Object(dogoblock_api["u" /* listNotifications */])(nextPage, NOTIFICATIONS_PAGE_SIZE).then(function (result) {
         var newItems = result.notifications || [];
-        _this1.setState(function (prevState) {
+        _this0.setState(function (prevState) {
           return {
             notifications: [].concat(_toConsumableArray(prevState.notifications), _toConsumableArray(newItems.filter(function (n) {
               return !prevState.notifications.find(function (e) {
@@ -3705,7 +4187,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           };
         });
       }).catch(function (error) {
-        return _this1.setState({
+        return _this0.setState({
           error: error.message,
           notificationsLoadingMore: false
         });
@@ -3714,7 +4196,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleOpenNotification",
     value: function handleOpenNotification(notification) {
-      var _this10 = this;
+      var _this1 = this;
       var navigateToProject = function navigateToProject() {
         if (notification.projectId) {
           dogoblock_web_app_navigate("/projects/".concat(notification.projectId));
@@ -3722,7 +4204,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       };
       if (!notification.readAt) {
         Object(dogoblock_api["A" /* markNotificationRead */])(notification.id).then(function (updated) {
-          _this10.setState(function (prevState) {
+          _this1.setState(function (prevState) {
             return {
               notifications: prevState.notifications.map(function (item) {
                 return item.id === notification.id ? Object.assign({}, item, updated) : item;
@@ -3741,9 +4223,9 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleDeleteNotification",
     value: function handleDeleteNotification(notification) {
-      var _this11 = this;
+      var _this10 = this;
       Object(dogoblock_api["d" /* deleteNotification */])(notification.id).then(function () {
-        _this11.setState(function (prevState) {
+        _this10.setState(function (prevState) {
           return {
             notifications: prevState.notifications.filter(function (item) {
               return item.id !== notification.id;
@@ -3752,7 +4234,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           };
         });
       }).catch(function (error) {
-        return _this11.setState({
+        return _this10.setState({
           error: error.message
         });
       });
@@ -3760,10 +4242,10 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleMarkAllNotificationsRead",
     value: function handleMarkAllNotificationsRead() {
-      var _this12 = this;
+      var _this11 = this;
       if (!this.props.user || this.state.unreadCount === 0) return;
       Object(dogoblock_api["z" /* markAllNotificationsRead */])().then(function (result) {
-        return _this12.setState(function (prevState) {
+        return _this11.setState(function (prevState) {
           return {
             unreadCount: 0,
             notifications: prevState.notifications.map(function (item) {
@@ -3774,7 +4256,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           };
         });
       }).catch(function (error) {
-        return _this12.setState({
+        return _this11.setState({
           error: error.message
         });
       });
@@ -3805,17 +4287,17 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleCopyProjectLink",
     value: function handleCopyProjectLink() {
-      var _this13 = this;
+      var _this12 = this;
       var project = this.state.projectDetails;
       if (!project) return;
       var link = getProjectPublicUrl(project);
       var onCopied = function onCopied() {
-        if (_this13.copyLinkTimer) clearTimeout(_this13.copyLinkTimer);
-        _this13.setState({
+        if (_this12.copyLinkTimer) clearTimeout(_this12.copyLinkTimer);
+        _this12.setState({
           copyLinkFeedback: true
         });
-        _this13.copyLinkTimer = setTimeout(function () {
-          return _this13.setState({
+        _this12.copyLinkTimer = setTimeout(function () {
+          return _this12.setState({
             copyLinkFeedback: false
           });
         }, 2200);
@@ -3838,7 +4320,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleDeleteProject",
     value: function handleDeleteProject() {
-      var _this14 = this;
+      var _this13 = this;
       if (!this.props.user) {
         dogoblock_web_app_navigate(loginRouteFor());
         return;
@@ -3855,7 +4337,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         dogoblock_web_app_navigate('/projects');
       }).catch(function (error) {
         dogoblock_web_app_trackEvent('delete project error', 'details');
-        _this14.setState({
+        _this13.setState({
           error: error.message,
           loading: false
         });
@@ -3864,7 +4346,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleDeleteProjectFromCard",
     value: function handleDeleteProjectFromCard(event) {
-      var _this15 = this;
+      var _this14 = this;
       event.preventDefault();
       event.stopPropagation();
       if (!this.props.user) {
@@ -3879,7 +4361,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         error: null
       });
       Object(dogoblock_api["e" /* deleteProject */])(id).then(function () {
-        return _this15.setState(function (prevState) {
+        return _this14.setState(function (prevState) {
           return {
             projects: prevState.projects.filter(function (project) {
               return project.id !== id;
@@ -3895,7 +4377,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         });
       }).catch(function (error) {
         dogoblock_web_app_trackEvent('delete project error', 'card');
-        _this15.setState({
+        _this14.setState({
           error: error.message,
           loading: false
         });
@@ -3945,7 +4427,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleUpdateVisibility",
     value: function handleUpdateVisibility(visibility) {
-      var _this16 = this;
+      var _this15 = this;
       var project = this.state.projectDetails;
       if (!this.props.user || !project) {
         dogoblock_web_app_navigate(loginRouteFor());
@@ -3955,18 +4437,18 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         loading: true,
         error: null
       });
-      Object(dogoblock_api["L" /* updateProjectVisibility */])(project.id, visibility).then(function () {
+      Object(dogoblock_api["M" /* updateProjectVisibility */])(project.id, visibility).then(function () {
         return Object(dogoblock_api["p" /* getProjectDetails */])(project.id);
       }).then(function (projectDetails) {
         dogoblock_web_app_trackEvent('update project visibility success', visibility);
-        _this16.setState({
+        _this15.setState({
           projectDetails: projectDetails,
           loading: false,
           error: null
         });
       }).catch(function (error) {
         dogoblock_web_app_trackEvent('update project visibility error', visibility);
-        _this16.setState({
+        _this15.setState({
           error: error.message,
           loading: false
         });
@@ -3995,7 +4477,8 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleNavigateLogin",
     value: function handleNavigateLogin() {
-      dogoblock_web_app_navigate('/login');
+      var next = this.state.route.name === 'register' && this.state.route.next;
+      dogoblock_web_app_navigate(next ? loginRouteFor(next) : '/login');
     }
   }, {
     key: "handleNavigateProfile",
@@ -4005,7 +4488,8 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleNavigateRegister",
     value: function handleNavigateRegister() {
-      dogoblock_web_app_navigate('/register');
+      var next = this.state.route.name === 'login' && this.state.route.next;
+      dogoblock_web_app_navigate(next ? "/register?next=".concat(encodeURIComponent(next)) : '/register');
     }
   }, {
     key: "handleRequestLoginToSave",
@@ -4027,7 +4511,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleForgotPassword",
     value: function handleForgotPassword(event) {
-      var _this17 = this;
+      var _this16 = this;
       event.preventDefault();
       var form = new FormData(event.currentTarget);
       this.setState({
@@ -4036,12 +4520,12 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         forgotPasswordSuccess: false
       });
       Object(dogoblock_api["k" /* forgotPassword */])(form.get('email')).then(function () {
-        return _this17.setState({
+        return _this16.setState({
           forgotPasswordSuccess: true,
           loading: false
         });
       }).catch(function (error) {
-        return _this17.setState({
+        return _this16.setState({
           error: error.message,
           loading: false
         });
@@ -4050,7 +4534,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleResetPassword",
     value: function handleResetPassword(event) {
-      var _this18 = this;
+      var _this17 = this;
       event.preventDefault();
       var form = new FormData(event.currentTarget);
       var password = form.get('password');
@@ -4067,12 +4551,12 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         resetPasswordSuccess: false
       });
       Object(dogoblock_api["F" /* resetPassword */])(this.state.route.token, password).then(function () {
-        return _this18.setState({
+        return _this17.setState({
           resetPasswordSuccess: true,
           loading: false
         });
       }).catch(function (error) {
-        return _this18.setState({
+        return _this17.setState({
           error: error.message,
           loading: false
         });
@@ -4097,7 +4581,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdLike",
     value: function handlePdLike() {
-      var _this19 = this;
+      var _this18 = this;
       var project = this.state.projectDetails;
       if (!project) return;
       if (!this.props.user) {
@@ -4111,12 +4595,12 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           pdLikeCount: prevState.pdLikeCount + (wasLiked ? -1 : 1)
         };
       });
-      var action = wasLiked ? dogoblock_api["I" /* unlikeProject */] : dogoblock_api["s" /* likeProject */];
+      var action = wasLiked ? dogoblock_api["J" /* unlikeProject */] : dogoblock_api["s" /* likeProject */];
       action(project.id).then(function () {
         dogoblock_web_app_trackEvent(wasLiked ? 'unlike project' : 'like project', 'project details');
       }).catch(function () {
         // rollback on error
-        _this19.setState(function (prevState) {
+        _this18.setState(function (prevState) {
           return {
             pdLiked: wasLiked,
             pdLikeCount: prevState.pdLikeCount + (wasLiked ? 1 : -1)
@@ -4127,7 +4611,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdFavorite",
     value: function handlePdFavorite() {
-      var _this20 = this;
+      var _this19 = this;
       var project = this.state.projectDetails;
       if (!project) return;
       if (!this.props.user) {
@@ -4141,11 +4625,11 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           pdStarCount: prevState.pdStarCount + (wasFavorited ? -1 : 1)
         };
       });
-      var action = wasFavorited ? dogoblock_api["H" /* unfavoriteProject */] : dogoblock_api["j" /* favoriteProject */];
+      var action = wasFavorited ? dogoblock_api["I" /* unfavoriteProject */] : dogoblock_api["j" /* favoriteProject */];
       action(project.id).then(function () {
         dogoblock_web_app_trackEvent(wasFavorited ? 'unfavorite project' : 'favorite project', 'project details');
       }).catch(function () {
-        _this20.setState(function (prevState) {
+        _this19.setState(function (prevState) {
           return {
             pdFavorited: wasFavorited,
             pdStarCount: prevState.pdStarCount + (wasFavorited ? 1 : -1)
@@ -4156,7 +4640,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdRemix",
     value: function handlePdRemix() {
-      var _this21 = this;
+      var _this20 = this;
       var project = this.state.projectDetails;
       if (!project) return;
       if (!this.props.user) {
@@ -4170,13 +4654,13 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       });
       Object(dogoblock_api["E" /* remixProject */])(project.id).then(function (result) {
         dogoblock_web_app_trackEvent('remix project success', 'project details');
-        _this21.setState({
+        _this20.setState({
           pdRemixing: false
         });
         dogoblock_web_app_navigate("/editor/".concat(result.id));
       }).catch(function (err) {
         dogoblock_web_app_trackEvent('remix project error', 'project details');
-        _this21.setState({
+        _this20.setState({
           pdRemixing: false,
           error: err.message || 'Erro ao replicar projeto'
         });
@@ -4185,7 +4669,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdSaveDetails",
     value: function handlePdSaveDetails() {
-      var _this22 = this;
+      var _this21 = this;
       var project = this.state.projectDetails;
       if (!project || !this.props.user) return;
       var _this$state = this.state,
@@ -4195,25 +4679,25 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         pdSavingDetails: true,
         error: null
       });
-      Object(dogoblock_api["K" /* updateProjectDetails */])(project.id, {
+      Object(dogoblock_api["L" /* updateProjectDetails */])(project.id, {
         instructions: pdInstructions,
         notesAndCredits: pdCredits
       }).then(function (updated) {
-        _this22.setState(function (prevState) {
+        _this21.setState(function (prevState) {
           return {
             pdSavingDetails: false,
             pdSaveDetailsFeedback: true,
             projectDetails: Object.assign({}, prevState.projectDetails, updated)
           };
         });
-        if (_this22.pdSaveFeedbackTimer) clearTimeout(_this22.pdSaveFeedbackTimer);
-        _this22.pdSaveFeedbackTimer = setTimeout(function () {
-          return _this22.setState({
+        if (_this21.pdSaveFeedbackTimer) clearTimeout(_this21.pdSaveFeedbackTimer);
+        _this21.pdSaveFeedbackTimer = setTimeout(function () {
+          return _this21.setState({
             pdSaveDetailsFeedback: false
           });
         }, 2500);
       }).catch(function (err) {
-        return _this22.setState({
+        return _this21.setState({
           pdSavingDetails: false,
           error: err.message
         });
@@ -4243,7 +4727,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdCommentSubmit",
     value: function handlePdCommentSubmit() {
-      var _this23 = this;
+      var _this22 = this;
       var project = this.state.projectDetails;
       if (!project || !this.props.user) {
         dogoblock_web_app_navigate(loginRouteFor());
@@ -4256,7 +4740,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       });
       Object(dogoblock_api["B" /* postComment */])(project.id, content).then(function (comment) {
         dogoblock_web_app_trackEvent('comment project success', 'project details');
-        _this23.setState(function (prevState) {
+        _this22.setState(function (prevState) {
           return {
             pdComments: [comment].concat(_toConsumableArray(prevState.pdComments)),
             pdCommentText: '',
@@ -4265,7 +4749,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         });
       }).catch(function (err) {
         dogoblock_web_app_trackEvent('comment project error', 'project details');
-        _this23.setState({
+        _this22.setState({
           pdCommentsLoading: false,
           error: err.message
         });
@@ -4281,12 +4765,12 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdDeleteComment",
     value: function handlePdDeleteComment(event) {
-      var _this24 = this;
+      var _this23 = this;
       var commentId = event.currentTarget.dataset.commentId;
       var project = this.state.projectDetails;
       if (!project || !commentId) return;
       Object(dogoblock_api["c" /* deleteComment */])(project.id, commentId).then(function () {
-        _this24.setState(function (prevState) {
+        _this23.setState(function (prevState) {
           return {
             pdComments: prevState.pdComments.filter(function (c) {
               return String(c.id) !== String(commentId);
@@ -4294,7 +4778,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           };
         });
       }).catch(function (err) {
-        return _this24.setState({
+        return _this23.setState({
           error: err.message
         });
       });
@@ -4326,7 +4810,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdReplySubmit",
     value: function handlePdReplySubmit() {
-      var _this25 = this;
+      var _this24 = this;
       var project = this.state.projectDetails;
       var _this$state2 = this.state,
         pdReplyToId = _this$state2.pdReplyToId,
@@ -4342,11 +4826,11 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       });
       Object(dogoblock_api["B" /* postComment */])(project.id, content, pdReplyToId).then(function (reply) {
         dogoblock_web_app_trackEvent('reply comment success', 'project details');
-        _this25.setState(function (prevState) {
+        _this24.setState(function (prevState) {
           return {
             pdComments: prevState.pdComments.map(function (c) {
               if (String(c.id) !== String(pdReplyToId)) return c;
-              return _objectSpread(_objectSpread({}, c), {}, {
+              return dogoblock_web_app_objectSpread(dogoblock_web_app_objectSpread({}, c), {}, {
                 replies: [].concat(_toConsumableArray(c.replies || []), [reply])
               });
             }),
@@ -4357,7 +4841,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         });
       }).catch(function (err) {
         dogoblock_web_app_trackEvent('reply comment error', 'project details');
-        _this25.setState({
+        _this24.setState({
           pdReplyLoading: false,
           error: err.message
         });
@@ -4366,17 +4850,17 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdDeleteReply",
     value: function handlePdDeleteReply(event) {
-      var _this26 = this;
+      var _this25 = this;
       var replyId = event.currentTarget.dataset.replyId;
       var parentId = event.currentTarget.dataset.parentId;
       var project = this.state.projectDetails;
       if (!project || !replyId) return;
       Object(dogoblock_api["c" /* deleteComment */])(project.id, replyId).then(function () {
-        _this26.setState(function (prevState) {
+        _this25.setState(function (prevState) {
           return {
             pdComments: prevState.pdComments.map(function (c) {
               if (String(c.id) !== String(parentId)) return c;
-              return _objectSpread(_objectSpread({}, c), {}, {
+              return dogoblock_web_app_objectSpread(dogoblock_web_app_objectSpread({}, c), {}, {
                 replies: (c.replies || []).filter(function (r) {
                   return String(r.id) !== String(replyId);
                 })
@@ -4385,7 +4869,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           };
         });
       }).catch(function (err) {
-        return _this26.setState({
+        return _this25.setState({
           error: err.message
         });
       });
@@ -4393,22 +4877,22 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handlePdCoverChange",
     value: function handlePdCoverChange(event) {
-      var _this27 = this;
+      var _this26 = this;
       var file = event.target.files && event.target.files[0];
       var project = this.state.projectDetails;
       if (!file || !project) return;
       this.setState({
         pdUploadingCover: true
       });
-      Object(dogoblock_api["M" /* uploadProjectCover */])(project.id, file).then(function (updated) {
-        _this27.setState(function (prevState) {
+      Object(dogoblock_api["N" /* uploadProjectCover */])(project.id, file).then(function (updated) {
+        _this26.setState(function (prevState) {
           return {
             pdUploadingCover: false,
             projectDetails: Object.assign({}, prevState.projectDetails, updated)
           };
         });
       }).catch(function (err) {
-        return _this27.setState({
+        return _this26.setState({
           pdUploadingCover: false,
           error: err.message
         });
@@ -4419,36 +4903,37 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "handleProfileSubmit",
     value: function handleProfileSubmit(event) {
-      var _this28 = this;
+      var _this27 = this;
       event.preventDefault();
       var form = new FormData(event.currentTarget);
       this.setState({
         loading: true,
         error: null
       });
-      Object(dogoblock_api["J" /* updateMyProfile */])({
+      var changes = {
         name: form.get('name'),
         username: form.get('username'),
-        email: form.get('email'),
         bio: form.get('bio'),
         workingOn: form.get('workingOn')
-      }).then(function (profile) {
+      };
+      if (!this.state.profile || !this.state.profile.emailVerifiedAt) changes.email = form.get('email');
+      Object(dogoblock_api["K" /* updateMyProfile */])(changes).then(function (profile) {
         var session = Object(auth_session["c" /* readAuthSession */])();
         if (session && session.accessToken) {
           var nextSession = Object.assign({}, session, {
             user: Object.assign({}, session.user, profile)
           });
           Object(auth_session["d" /* writeAuthSession */])(nextSession);
-          _this28.props.onLoginSuccess(nextSession);
+          _this27.props.onLoginSuccess(nextSession);
         }
-        _this28.setState({
+        _this27.setState({
           profile: profile,
           profileTab: 'overview',
           loading: false,
           error: null
         });
       }).catch(function (error) {
-        return _this28.setState({
+        return _this27.setState({
           error: error.message,
           loading: false
         });
@@ -4512,15 +4997,20 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       }, /*#__PURE__*/react_default.a.createElement(log_out["a" /* default */], {
         "aria-hidden": "true",
         size: 13
-      }), 'Sair da Conta')) : /*#__PURE__*/react_default.a.createElement("button", {
+      }), 'Sair da Conta')) : /*#__PURE__*/react_default.a.createElement(react_default.a.Fragment, null, /*#__PURE__*/react_default.a.createElement("button", {
+        className: "".concat(dogoblock_web_app_default.a.navLink, " ").concat(dogoblock_web_app_default.a.navLogin),
+        type: "button",
+        onClick: this.handleNavigateLogin
+      }, 'Entrar'), /*#__PURE__*/react_default.a.createElement("button", {
         className: dogoblock_web_app_default.a.navBtnCriarConta,
+        type: "button",
         onClick: this.handleNavigateRegister
-      }, 'Criar Conta'))));
+      }, 'Criar Conta')))));
     }
   }, {
     key: "renderHome",
     value: function renderHome() {
-      var _this29 = this;
+      var _this28 = this;
       var featured = (this.state.projects || []).slice(0, 4);
       return /*#__PURE__*/react_default.a.createElement("div", {
         className: dogoblock_web_app_default.a.homePage
@@ -4561,7 +5051,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           className: dogoblock_web_app_default.a.featuredCard,
           "data-project-id": project.id,
           key: project.id,
-          onClick: _this29.handleOpenProjectDetails
+          onClick: _this28.handleOpenProjectDetails
         }, /*#__PURE__*/react_default.a.createElement("div", {
           className: dogoblock_web_app_default.a.featuredThumbnail
         }, dogoblock_web_app_renderProjectThumbnail(project)), /*#__PURE__*/react_default.a.createElement("div", {
@@ -4666,75 +5156,18 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "renderRegister",
     value: function renderRegister() {
-      return /*#__PURE__*/react_default.a.createElement("div", {
-        className: dogoblock_web_app_default.a.authSection
-      }, /*#__PURE__*/react_default.a.createElement("div", {
-        className: dogoblock_web_app_default.a.authCardWrap
-      }, /*#__PURE__*/react_default.a.createElement("form", {
-        className: dogoblock_web_app_default.a.panel,
-        onSubmit: this.handleRegister
-      }, /*#__PURE__*/react_default.a.createElement("h1", null, 'Cadastrar'), this.state.error ? /*#__PURE__*/react_default.a.createElement("div", {
-        className: dogoblock_web_app_default.a.error
-      }, this.state.error) : null, /*#__PURE__*/react_default.a.createElement("label", {
-        className: dogoblock_web_app_default.a.field
-      }, 'Nome', /*#__PURE__*/react_default.a.createElement("input", {
-        required: true,
-        name: "name",
-        type: "text"
-      })), /*#__PURE__*/react_default.a.createElement("label", {
-        className: dogoblock_web_app_default.a.field
-      }, 'Usuario', /*#__PURE__*/react_default.a.createElement("input", {
-        required: true,
-        minLength: "3",
-        name: "username",
-        type: "text"
-      })), /*#__PURE__*/react_default.a.createElement("label", {
-        className: dogoblock_web_app_default.a.field
-      }, 'Email', /*#__PURE__*/react_default.a.createElement("input", {
-        required: true,
-        name: "email",
-        type: "email"
-      })), /*#__PURE__*/react_default.a.createElement("label", {
-        className: dogoblock_web_app_default.a.field
-      }, 'Senha', /*#__PURE__*/react_default.a.createElement("input", {
-        required: true,
-        minLength: "8",
-        name: "password",
-        type: "password"
-      })), /*#__PURE__*/react_default.a.createElement("label", {
-        className: dogoblock_web_app_default.a.legalConsent
-      }, /*#__PURE__*/react_default.a.createElement("input", {
-        required: true,
-        name: "legalConsent",
-        type: "checkbox"
-      }), /*#__PURE__*/react_default.a.createElement("span", null, 'Li e concordo com os ', /*#__PURE__*/react_default.a.createElement("a", {
-        href: "#/termos-de-uso",
-        rel: "noopener noreferrer",
-        target: "_blank"
-      }, 'Termos de Uso'), ' e a ', /*#__PURE__*/react_default.a.createElement("a", {
-        href: "#/politica-de-privacidade",
-        rel: "noopener noreferrer",
-        target: "_blank"
-      }, 'Política de Privacidade'), '. Declaro ter 18 anos ou autorização do meu responsável legal.')), /*#__PURE__*/react_default.a.createElement("button", {
-        className: dogoblock_web_app_default.a.primaryButton
-      }, /*#__PURE__*/react_default.a.createElement(dogoblock_web_app_Icon, null, /*#__PURE__*/react_default.a.createElement(user_plus["a" /* default */], {
-        size: 16
-      })), this.state.loading ? 'Cadastrando...' : 'Cadastrar'), /*#__PURE__*/react_default.a.createElement("p", {
-        className: dogoblock_web_app_default.a.formHint
-      }, 'Ja tem conta? ', /*#__PURE__*/react_default.a.createElement("button", {
-        className: dogoblock_web_app_default.a.inlineButton,
-        type: "button",
-        onClick: this.handleNavigateLogin
-      }, /*#__PURE__*/react_default.a.createElement(log_in["a" /* default */], {
-        "aria-hidden": "true",
-        className: dogoblock_web_app_default.a.inlineIcon
-      }), 'Entrar')))));
+      return /*#__PURE__*/react_default.a.createElement(registration_registration_onboarding, {
+        onComplete: this.handleRegistrationComplete,
+        onLogin: this.handleNavigateLogin
+      });
     }
   }, {
     key: "renderProjects",
     value: function renderProjects() {
       var publicList = !this.props.user || this.state.route.name === 'explore';
       var _this$state3 = this.state,
+        error = _this$state3.error,
+        loading = _this$state3.loading,
         searchQuery = _this$state3.searchQuery,
         projects = _this$state3.projects;
       var filteredProjects = projects.filter(function (project) {
@@ -4771,16 +5204,16 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         onClick: this.handleNewProject
       }, /*#__PURE__*/react_default.a.createElement(dogoblock_web_app_Icon, null, /*#__PURE__*/react_default.a.createElement(plus["a" /* default */], {
         size: 16
-      })), 'Criar Projeto'))), this.state.error ? /*#__PURE__*/react_default.a.createElement("div", {
+      })), 'Criar Projeto'))), error ? /*#__PURE__*/react_default.a.createElement("div", {
         className: dogoblock_web_app_default.a.error
-      }, this.state.error) : null, this.state.loading ? /*#__PURE__*/react_default.a.createElement("p", null, 'Carregando...') : null, this.renderProjectCards(filteredProjects, !publicList), !this.state.loading && !filteredProjects.length ? /*#__PURE__*/react_default.a.createElement("div", {
+      }, error) : null, loading ? /*#__PURE__*/react_default.a.createElement("p", null, 'Carregando...') : null, !loading && !error && filteredProjects.length > 0 ? this.renderProjectCards(filteredProjects, !publicList) : null, !loading && !error && !filteredProjects.length ? /*#__PURE__*/react_default.a.createElement("div", {
         className: dogoblock_web_app_default.a.emptyState
       }, publicList ? 'Nenhum projeto publico encontrado.' : 'Voce ainda nao criou projetos.') : null);
     }
   }, {
     key: "renderProjectCards",
     value: function renderProjectCards(projects, canDeleteProjects) {
-      var _this30 = this;
+      var _this29 = this;
       return /*#__PURE__*/react_default.a.createElement("div", {
         className: dogoblock_web_app_default.a.projectGrid
       }, projects.map(function (project) {
@@ -4790,7 +5223,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         }, /*#__PURE__*/react_default.a.createElement("button", {
           className: dogoblock_web_app_default.a.projectCard,
           "data-project-id": project.id,
-          onClick: _this30.handleOpenProjectDetails
+          onClick: _this29.handleOpenProjectDetails
         }, /*#__PURE__*/react_default.a.createElement("div", {
           className: dogoblock_web_app_default.a.projectThumbnail
         }, dogoblock_web_app_renderProjectThumbnail(project)), /*#__PURE__*/react_default.a.createElement("div", {
@@ -4811,7 +5244,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           "data-project-id": project.id,
           title: "Excluir projeto",
           "aria-label": "Excluir projeto ".concat(project.title),
-          onClick: _this30.handleDeleteProjectFromCard
+          onClick: _this29.handleDeleteProjectFromCard
         }, /*#__PURE__*/react_default.a.createElement(trash_2["a" /* default */], {
           "aria-hidden": "true",
           size: 15
@@ -4926,10 +5359,11 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         type: "text"
       })), /*#__PURE__*/react_default.a.createElement("label", {
         className: dogoblock_web_app_default.a.field
-      }, 'Email', /*#__PURE__*/react_default.a.createElement("input", {
+      }, profile.emailVerifiedAt ? 'E-mail confirmado' : 'E-mail', /*#__PURE__*/react_default.a.createElement("input", {
         defaultValue: profile.email || '',
         maxLength: "120",
         name: "email",
+        readOnly: Boolean(profile.emailVerifiedAt),
         type: "email"
       })), /*#__PURE__*/react_default.a.createElement("label", {
         className: dogoblock_web_app_default.a.field
@@ -4981,7 +5415,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "renderProjectDetails",
     value: function renderProjectDetails() {
-      var _this31 = this;
+      var _this30 = this;
       var _this$state4 = this.state,
         projectDetails = _this$state4.projectDetails,
         loading = _this$state4.loading,
@@ -5202,13 +5636,13 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
         }, /*#__PURE__*/react_default.a.createElement("button", {
           className: dogoblock_web_app_default.a.pdCommentItemAuthorLink,
           "data-username": commentUsername,
-          onClick: _this31.handleNavigatePublicProfile
+          onClick: _this30.handleNavigatePublicProfile
         }, "@".concat(commentAuthor)), /*#__PURE__*/react_default.a.createElement("p", {
           className: dogoblock_web_app_default.a.pdCommentItemText
         }, comment.content), user ? /*#__PURE__*/react_default.a.createElement("button", {
           className: dogoblock_web_app_default.a.pdCommentReplyBtn,
           "data-comment-id": comment.id,
-          onClick: isReplying ? _this31.handlePdReplyCancel : _this31.handlePdReplyOpen
+          onClick: isReplying ? _this30.handlePdReplyCancel : _this30.handlePdReplyOpen
         }, /*#__PURE__*/react_default.a.createElement(message_circle["a" /* default */], {
           "aria-hidden": "true",
           size: 12
@@ -5233,16 +5667,16 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           placeholder: "Respondendo a @".concat(commentAuthor, "..."),
           rows: 2,
           value: pdReplyText,
-          onChange: _this31.handlePdReplyChange
+          onChange: _this30.handlePdReplyChange
         }), /*#__PURE__*/react_default.a.createElement("div", {
           className: dogoblock_web_app_default.a.pdCommentActions
         }, /*#__PURE__*/react_default.a.createElement("button", {
           className: dogoblock_web_app_default.a.pdBtnPublish,
           disabled: pdReplyLoading || !pdReplyText.trim(),
-          onClick: _this31.handlePdReplySubmit
+          onClick: _this30.handlePdReplySubmit
         }, pdReplyLoading ? 'Enviando...' : 'Responder'), /*#__PURE__*/react_default.a.createElement("button", {
           className: dogoblock_web_app_default.a.pdBtnCancel,
-          onClick: _this31.handlePdReplyCancel
+          onClick: _this30.handlePdReplyCancel
         }, 'Cancelar')))) : null, comment.replies && comment.replies.length > 0 ? /*#__PURE__*/react_default.a.createElement("ul", {
           className: dogoblock_web_app_default.a.pdReplyList
         }, comment.replies.map(function (reply) {
@@ -5262,7 +5696,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           }, /*#__PURE__*/react_default.a.createElement("button", {
             className: dogoblock_web_app_default.a.pdCommentItemAuthorLink,
             "data-username": replyUsername,
-            onClick: _this31.handleNavigatePublicProfile
+            onClick: _this30.handleNavigatePublicProfile
           }, "@".concat(replyAuthor)), /*#__PURE__*/react_default.a.createElement("p", {
             className: dogoblock_web_app_default.a.pdCommentItemText
           }, reply.content)), canDeleteReply ? /*#__PURE__*/react_default.a.createElement("button", {
@@ -5270,7 +5704,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
             className: dogoblock_web_app_default.a.pdCommentItemDelete,
             "data-reply-id": reply.id,
             "data-parent-id": comment.id,
-            onClick: _this31.handlePdDeleteReply
+            onClick: _this30.handlePdDeleteReply
           }, /*#__PURE__*/react_default.a.createElement(trash_2["a" /* default */], {
             "aria-hidden": "true",
             size: 14
@@ -5279,7 +5713,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
           "aria-label": "Excluir coment\xE1rio",
           className: dogoblock_web_app_default.a.pdCommentItemDelete,
           "data-comment-id": comment.id,
-          onClick: _this31.handlePdDeleteComment
+          onClick: _this30.handlePdDeleteComment
         }, /*#__PURE__*/react_default.a.createElement(trash_2["a" /* default */], {
           "aria-hidden": "true",
           size: 14
@@ -5476,7 +5910,7 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
   }, {
     key: "render",
     value: function render() {
-      var _this32 = this;
+      var _this31 = this;
       var route = this.state.route;
       var editor = route.name === 'editor';
       return /*#__PURE__*/react_default.a.createElement("div", {
@@ -5490,8 +5924,8 @@ var dogoblock_web_app_DogoblockWebApp = /*#__PURE__*/function (_React$Component)
       }, /*#__PURE__*/react_default.a.createElement(notifications_notification_toast, {
         notification: this.state.toastNotification,
         onClick: function onClick() {
-          _this32.handleDismissToast();
-          _this32.handleOpenNotification(_this32.state.toastNotification);
+          _this31.handleDismissToast();
+          _this31.handleOpenNotification(_this31.state.toastNotification);
         },
         onDismiss: this.handleDismissToast
       })) : null);
@@ -5530,7 +5964,7 @@ var dogoblock_web_app_mapDispatchToProps = function mapDispatchToProps(dispatch)
 };
 /* harmony default export */ var playground_dogoblock_web_app = (Object(react_redux_es["b" /* connect */])(dogoblock_web_app_mapStateToProps, dogoblock_web_app_mapDispatchToProps)(dogoblock_web_app_DogoblockWebApp));
 // EXTERNAL MODULE: ./src/lib/hash-parser-hoc.jsx
-var hash_parser_hoc = __webpack_require__(324);
+var hash_parser_hoc = __webpack_require__(325);
 
 // EXTERNAL MODULE: ./src/lib/log.js
 var log = __webpack_require__(58);
@@ -5679,7 +6113,7 @@ var render_gui_handleShowMessageBox = function handleShowMessageBox(type, messag
 
 /***/ }),
 
-/***/ 2169:
+/***/ 2171:
 /***/ (function(module, __webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -5687,16 +6121,16 @@ var render_gui_handleShowMessageBox = function handleShowMessageBox(type, messag
 __webpack_require__.r(__webpack_exports__);
 
 // EXTERNAL MODULE: ./node_modules/es6-object-assign/auto.js
-var auto = __webpack_require__(1286);
+var auto = __webpack_require__(1287);
 
 // EXTERNAL MODULE: ./node_modules/core-js/fn/array/includes.js
-var includes = __webpack_require__(1288);
+var includes = __webpack_require__(1289);
 
 // EXTERNAL MODULE: ./node_modules/core-js/fn/promise/finally.js
-var promise_finally = __webpack_require__(1300);
+var promise_finally = __webpack_require__(1301);
 
 // EXTERNAL MODULE: ./node_modules/intl/index.js
-var intl = __webpack_require__(1317);
+var intl = __webpack_require__(1318);
 
 // EXTERNAL MODULE: ./node_modules/react/index.js
 var react = __webpack_require__(0);
@@ -5710,7 +6144,7 @@ var react_dom_default = /*#__PURE__*/__webpack_require__.n(react_dom);
 var analytics = __webpack_require__(123);
 
 // EXTERNAL MODULE: ./src/lib/sentry.js
-var sentry = __webpack_require__(286);
+var sentry = __webpack_require__(287);
 
 // EXTERNAL MODULE: ./src/lib/log.js
 var log = __webpack_require__(58);
@@ -5742,19 +6176,19 @@ var register_service_worker_registerServiceWorker = function registerServiceWork
 };
 /* harmony default export */ var register_service_worker = (register_service_worker_registerServiceWorker);
 // EXTERNAL MODULE: ./src/lib/pwa-install.js
-var pwa_install = __webpack_require__(409);
+var pwa_install = __webpack_require__(410);
 
 // EXTERNAL MODULE: ./src/lib/app-state-hoc.jsx + 1 modules
 var app_state_hoc = __webpack_require__(235);
 
 // EXTERNAL MODULE: ./src/components/browser-modal/browser-modal.jsx
-var browser_modal = __webpack_require__(454);
+var browser_modal = __webpack_require__(455);
 
 // EXTERNAL MODULE: ./src/lib/supported-browser.js
-var supported_browser = __webpack_require__(455);
+var supported_browser = __webpack_require__(456);
 
 // EXTERNAL MODULE: ./src/playground/index.css
-var playground = __webpack_require__(1029);
+var playground = __webpack_require__(1030);
 var playground_default = /*#__PURE__*/__webpack_require__.n(playground);
 
 // CONCATENATED MODULE: ./src/playground/index.jsx
@@ -5800,7 +6234,7 @@ document.body.appendChild(appTarget);
 if (Object(supported_browser["a" /* default */])()) {
   // require needed here to avoid importing unsupported browser-crashing code
   // at the top level
-  __webpack_require__(2160).default(appTarget);
+  __webpack_require__(2162).default(appTarget);
 } else {
   browser_modal["a" /* default */].setAppElement(appTarget);
   var WrappedBrowserModalComponent = Object(app_state_hoc["a" /* default */])(browser_modal["a" /* default */], true /* localesOnly */);
@@ -5814,32 +6248,6 @@ if (Object(supported_browser["a" /* default */])()) {
 /***/ }),
 
 /***/ 246:
-/***/ (function(module, exports, __webpack_require__) {
-
-
-var content = __webpack_require__(2143);
-
-if(typeof content === 'string') content = [[module.i, content, '']];
-
-var transform;
-var insertInto;
-
-
-
-var options = {"hmr":true}
-
-options.transform = transform
-options.insertInto = undefined;
-
-var update = __webpack_require__(22)(content, options);
-
-if(content.locals) module.exports = content.locals;
-
-if(false) {}
-
-/***/ }),
-
-/***/ 247:
 /***/ (function(module, exports, __webpack_require__) {
 
 
@@ -5865,7 +6273,7 @@ if(false) {}
 
 /***/ }),
 
-/***/ 35:
+/***/ 247:
 /***/ (function(module, exports, __webpack_require__) {
 
 
@@ -5889,6 +6297,58 @@ if(content.locals) module.exports = content.locals;
 
 if(false) {}
 
+/***/ }),
+
+/***/ 263:
+/***/ (function(module, exports, __webpack_require__) {
+
+
+var content = __webpack_require__(2149);
+
+if(typeof content === 'string') content = [[module.i, content, '']];
+
+var transform;
+var insertInto;
+
+
+
+var options = {"hmr":true}
+
+options.transform = transform
+options.insertInto = undefined;
+
+var update = __webpack_require__(22)(content, options);
+
+if(content.locals) module.exports = content.locals;
+
+if(false) {}
+
+/***/ }),
+
+/***/ 35:
+/***/ (function(module, exports, __webpack_require__) {
+
+
+var content = __webpack_require__(2150);
+
+if(typeof content === 'string') content = [[module.i, content, '']];
+
+var transform;
+var insertInto;
+
+
+
+var options = {"hmr":true}
+
+options.transform = transform
+options.insertInto = undefined;
+
+var update = __webpack_require__(22)(content, options);
+
+if(content.locals) module.exports = content.locals;
+
+if(false) {}
+
 /***/ })
 
-},[[2169,0]]]);
+},[[2171,0]]]);
