@@ -27,6 +27,7 @@ import NotificationsBell from '../components/notifications/notifications-bell.js
 import InstallAppButton from '../components/install-app-button/install-app-button.jsx';
 import NotificationToast from '../components/notifications/notification-toast.jsx';
 import LegalPage from '../components/legal-page/legal-page.jsx';
+import RegistrationOnboarding from './registration/registration-onboarding.jsx';
 import ProjectPageContainer from '../containers/project-page.jsx';
 import MessageBoxType from '../lib/message-box.js';
 import analytics from '../lib/analytics';
@@ -46,7 +47,6 @@ import {
     logout as apiLogout,
     markAllNotificationsRead,
     markNotificationRead,
-    register,
     forgotPassword,
     resetPassword,
     setAuthSessionChangeHandler,
@@ -265,7 +265,7 @@ class DogoblockWebApp extends React.Component {
         };
         this.handleHashChange = this.handleHashChange.bind(this);
         this.handleLogin = this.handleLogin.bind(this);
-        this.handleRegister = this.handleRegister.bind(this);
+        this.handleRegistrationComplete = this.handleRegistrationComplete.bind(this);
         this.handleLogout = this.handleLogout.bind(this);
         this.handleAuthSessionChange = this.handleAuthSessionChange.bind(this);
         this.handleImportProject = this.handleImportProject.bind(this);
@@ -513,25 +513,11 @@ class DogoblockWebApp extends React.Component {
             });
     }
 
-    handleRegister (event) {
-        event.preventDefault();
-        const form = new FormData(event.currentTarget);
-        this.setState({error: null, loading: true});
-        register({
-            name: form.get('name'),
-            username: form.get('username'),
-            email: form.get('email'),
-            password: form.get('password')
-        })
-            .then(session => {
-                trackEvent('register success', 'email');
-                this.props.onLoginSuccess(session);
-                navigate(this.state.route.next || '/projects');
-            })
-            .catch(error => {
-                trackEvent('register error', 'email');
-                this.setState({error: error.message, loading: false});
-            });
+    handleRegistrationComplete (session) {
+        writeAuthSession(session);
+        trackEvent('register success', 'email');
+        this.props.onLoginSuccess(session);
+        navigate(this.state.route.next || '/projects');
     }
 
     handleLogout () {
@@ -871,7 +857,8 @@ class DogoblockWebApp extends React.Component {
     }
 
     handleNavigateLogin () {
-        navigate('/login');
+        const next = this.state.route.name === 'register' && this.state.route.next;
+        navigate(next ? loginRouteFor(next) : '/login');
     }
 
     handleNavigateProfile () {
@@ -879,7 +866,8 @@ class DogoblockWebApp extends React.Component {
     }
 
     handleNavigateRegister () {
-        navigate('/register');
+        const next = this.state.route.name === 'login' && this.state.route.next;
+        navigate(next ? `/register?next=${encodeURIComponent(next)}` : '/register');
     }
 
     handleRequestLoginToSave () {
@@ -1151,13 +1139,14 @@ class DogoblockWebApp extends React.Component {
         event.preventDefault();
         const form = new FormData(event.currentTarget);
         this.setState({loading: true, error: null});
-        updateMyProfile({
+        const changes = {
             name: form.get('name'),
             username: form.get('username'),
-            email: form.get('email'),
             bio: form.get('bio'),
             workingOn: form.get('workingOn')
-        })
+        };
+        if (!this.state.profile || !this.state.profile.emailVerifiedAt) changes.email = form.get('email');
+        updateMyProfile(changes)
             .then(profile => {
                 const session = readAuthSession();
                 if (session && session.accessToken) {
@@ -1249,12 +1238,22 @@ class DogoblockWebApp extends React.Component {
                                 </button>
                             </React.Fragment>
                         ) : (
-                            <button
-                                className={styles.navBtnCriarConta}
-                                onClick={this.handleNavigateRegister}
-                            >
-                                {'Criar Conta'}
-                            </button>
+                            <React.Fragment>
+                                <button
+                                    className={`${styles.navLink} ${styles.navLogin}`}
+                                    type="button"
+                                    onClick={this.handleNavigateLogin}
+                                >
+                                    {'Entrar'}
+                                </button>
+                                <button
+                                    className={styles.navBtnCriarConta}
+                                    type="button"
+                                    onClick={this.handleNavigateRegister}
+                                >
+                                    {'Criar Conta'}
+                                </button>
+                            </React.Fragment>
                         )}
                     </div>
                 </div>
@@ -1465,91 +1464,10 @@ class DogoblockWebApp extends React.Component {
 
     renderRegister () {
         return (
-            <div className={styles.authSection}>
-                <div className={styles.authCardWrap}>
-                    <form
-                        className={styles.panel}
-                        onSubmit={this.handleRegister}
-                    >
-                        <h1>{'Cadastrar'}</h1>
-                        {this.state.error ? <div className={styles.error}>{this.state.error}</div> : null}
-                        <label className={styles.field}>
-                            {'Nome'}
-                            <input
-                                required
-                                name="name"
-                                type="text"
-                            />
-                        </label>
-                        <label className={styles.field}>
-                            {'Usuario'}
-                            <input
-                                required
-                                minLength="3"
-                                name="username"
-                                type="text"
-                            />
-                        </label>
-                        <label className={styles.field}>
-                            {'Email'}
-                            <input
-                                required
-                                name="email"
-                                type="email"
-                            />
-                        </label>
-                        <label className={styles.field}>
-                            {'Senha'}
-                            <input
-                                required
-                                minLength="8"
-                                name="password"
-                                type="password"
-                            />
-                        </label>
-                        <label className={styles.legalConsent}>
-                            <input
-                                required
-                                name="legalConsent"
-                                type="checkbox"
-                            />
-                            <span>
-                                {'Li e concordo com os '}
-                                <a
-                                    href="#/termos-de-uso"
-                                    rel="noopener noreferrer"
-                                    target="_blank"
-                                >{'Termos de Uso'}</a>
-                                {' e a '}
-                                <a
-                                    href="#/politica-de-privacidade"
-                                    rel="noopener noreferrer"
-                                    target="_blank"
-                                >{'Política de Privacidade'}</a>
-                                {'. Declaro ter 18 anos ou autorização do meu responsável legal.'}
-                            </span>
-                        </label>
-                        <button className={styles.primaryButton}>
-                            <Icon><UserPlus size={16} /></Icon>
-                            {this.state.loading ? 'Cadastrando...' : 'Cadastrar'}
-                        </button>
-                        <p className={styles.formHint}>
-                            {'Ja tem conta? '}
-                            <button
-                                className={styles.inlineButton}
-                                type="button"
-                                onClick={this.handleNavigateLogin}
-                            >
-                                <LogIn
-                                    aria-hidden="true"
-                                    className={styles.inlineIcon}
-                                />
-                                {'Entrar'}
-                            </button>
-                        </p>
-                    </form>
-                </div>
-            </div>
+            <RegistrationOnboarding
+                onComplete={this.handleRegistrationComplete}
+                onLogin={this.handleNavigateLogin}
+            />
         );
     }
 
@@ -1813,11 +1731,12 @@ class DogoblockWebApp extends React.Component {
                             />
                         </label>
                         <label className={styles.field}>
-                            {'Email'}
+                            {profile.emailVerifiedAt ? 'E-mail confirmado' : 'E-mail'}
                             <input
                                 defaultValue={profile.email || ''}
                                 maxLength="120"
                                 name="email"
+                                readOnly={Boolean(profile.emailVerifiedAt)}
                                 type="email"
                             />
                         </label>

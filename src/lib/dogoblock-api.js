@@ -34,7 +34,11 @@ const createResponseError = response => parseJson(response)
     .catch(() => null)
     .then(body => {
         const message = body && body.message ? body.message : `HTTP ${response.status}`;
-        return new ApiError(Array.isArray(message) ? message.join(', ') : message, response.status);
+        const error = new ApiError(Array.isArray(message) ? message.join(', ') : message, response.status);
+        if (response.status === 429 && body && Number.isFinite(body.retryAfterSeconds)) {
+            error.retryAfterSeconds = body.retryAfterSeconds;
+        }
+        return error;
     });
 
 const fetchApi = (path, options = {}) => {
@@ -158,14 +162,18 @@ const login = credentials => request('/auth/login', {
     return session;
 });
 
+const startRegistration = email => request('/auth/register/start', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({email}),
+    skipAuth: true
+});
+
 const register = data => request('/auth/register', {
     method: 'POST',
     headers: {'Content-Type': 'application/json'},
     body: JSON.stringify(data),
     skipAuth: true
-}).then(session => {
-    writeAuthSession(session);
-    return session;
 });
 
 const logout = () => {
@@ -359,6 +367,7 @@ export {
     logout,
     me,
     projectHost,
+    startRegistration,
     register,
     forgotPassword,
     resetPassword,

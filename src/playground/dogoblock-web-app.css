@@ -1238,7 +1238,8 @@ h1.profile-name {
     }
 }
 
-@media (max-width: 640px) {
+/* Keep the account actions clear of the centered navigation on narrower windows. */
+@media (max-width: 900px) {
     .topbar {
         padding: 0.55rem 0 0.65rem;
     }
@@ -1261,6 +1262,7 @@ h1.profile-name {
 
     .logo {
         width: 6.75rem;
+        max-width: 100%;
     }
 
     .nav-center {
@@ -1301,7 +1303,9 @@ h1.profile-name {
     .nav-btn-app span {
         display: none;
     }
+}
 
+@media (max-width: 640px) {
     .page {
         width: min(100% - 1.25rem, 74rem);
         padding-top: 1.5rem;
@@ -1364,6 +1368,10 @@ h1.profile-name {
 
 .nav-link:hover {
     opacity: 0.8;
+}
+
+.nav-login {
+    min-height: 2rem;
 }
 
 /* Botão "</> Editor" — borda amarela */
