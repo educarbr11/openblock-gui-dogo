@@ -1,6 +1,6 @@
 {
   "name": "openblock-gui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "GraphicaL User Interface for creating and running OpenBlock projects",
   "main": "./main/scratch-gui.js",
   "openblockVmRevision": "2272c785",
