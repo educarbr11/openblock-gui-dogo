@@ -469,6 +469,51 @@ Blockly.Arduino['arduino_serial_serialPrint'] = function(block) {
 };
 `;
 
+    const eepromGenerators = String.raw`
+Blockly.Arduino.addReservedWords(
+    'EEPROM,dogoblockEepromValidAddress,dogoblockEepromUpdate,dogoblockEepromRead');
+
+Blockly.Arduino.includeEeprom_ = function() {
+  Blockly.Arduino.includes_['include_eeprom'] = '#include <EEPROM.h>';
+  Blockly.Arduino.definitions_['eeprom_valid_address'] = [
+    'static bool dogoblockEepromValidAddress(double address) {',
+    '  return address >= 0 && address < EEPROM.length() && address == static_cast<int>(address);',
+    '}'
+  ].join('\n');
+};
+
+Blockly.Arduino['arduino_data_eepromUpdate'] = function(block) {
+  var address = Blockly.Arduino.valueToCode(block, 'ADDRESS', Blockly.Arduino.ORDER_ASSIGNMENT) || '0';
+  var value = Blockly.Arduino.valueToCode(block, 'VALUE', Blockly.Arduino.ORDER_ASSIGNMENT) || '0';
+
+  Blockly.Arduino.includeEeprom_();
+  Blockly.Arduino.definitions_['eeprom_update'] = [
+    'static void dogoblockEepromUpdate(double address, double value) {',
+    '  if (dogoblockEepromValidAddress(address) && value >= 0 && value <= 255 &&',
+    '      value == static_cast<uint8_t>(value)) {',
+    '    EEPROM.update(static_cast<int>(address), static_cast<uint8_t>(value));',
+    '  }',
+    '}'
+  ].join('\n');
+  return 'dogoblockEepromUpdate(' + address + ', ' + value + ');\n';
+};
+
+Blockly.Arduino['arduino_data_eepromRead'] = function(block) {
+  var address = Blockly.Arduino.valueToCode(block, 'ADDRESS', Blockly.Arduino.ORDER_ASSIGNMENT) || '0';
+
+  Blockly.Arduino.includeEeprom_();
+  Blockly.Arduino.definitions_['eeprom_read'] = [
+    'static int dogoblockEepromRead(double address) {',
+    '  if (!dogoblockEepromValidAddress(address)) {',
+    '    return -1;',
+    '  }',
+    '  return EEPROM.read(static_cast<int>(address));',
+    '}'
+  ].join('\n');
+  return ['dogoblockEepromRead(' + address + ')', Blockly.Arduino.ORDER_ATOMIC];
+};
+`;
+
     const serialReadDataGenerators = `
 
 Blockly.Arduino['arduino_serial_serialReadData'] = function() {
@@ -779,6 +824,9 @@ Blockly.Arduino.__dogoblockSerialCharacterComparison = true;
     }
     if (!after.includes('arduino_serial_serialReadAByte')) {
         after += serialReadAByteGenerator;
+    }
+    if (!after.includes('dogoblockEepromUpdate') || !after.includes('dogoblockEepromRead')) {
+        after += eepromGenerators;
     }
     if (!after.includes('__dogoblockSerialNumericVariables')) {
         after += serialNumericVariableBundlePatch;
