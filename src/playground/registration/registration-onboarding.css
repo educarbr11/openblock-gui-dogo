@@ -1,0 +1,67 @@
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.35rem;
+    list-style: none;
+    margin: 0 0 1.25rem;
+    padding: 0;
+}
+
+.steps li {
+    padding: 0.5rem 0.2rem;
+    border-bottom: 0.2rem solid #d7e0f5;
+    color: #4d5d88;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.steps [aria-current="step"] {
+    border-color: #243f8f;
+    color: #243f8f;
+    background: #edf2ff;
+}
+
+.step-title {
+    margin: 0 0 1rem;
+    color: #243f8f;
+    font-size: 1rem;
+}
+
+.fields {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 0.2rem;
+}
+
+.actions button {
+    min-height: 2.75rem;
+}
+
+.actions button:disabled,
+.actions ~ p button:disabled {
+    opacity: 0.65;
+    cursor: default;
+    transform: none;
+}
+
+.change-email {
+    display: inline-block;
+    margin: 0 0 0.8rem;
+}
+
+.hint {
+    margin: 0 0 0.8rem;
+    color: #344473;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
